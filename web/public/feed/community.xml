@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:38:39 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:52:49 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Kumo Engine: 수동 피처 엔지니어링 없이도 여러 테이블에서 바로 GNN 예측 모델을 학습하는 NVIDIA 라이브러리</title>
+      <link>https://discuss.pytorch.kr/t/kumo-engine-gnn-nvidia/12690</link>
+      <description>핵심 요약 Kumo Engine 은 여러 테이블과 키 관계를 디스크 위 그래프로 바꾸고, PREDICT ... FOR EACH ... 형식의 예측 쿼리 한 줄에서 학습 데이터 생성과 그래프 신경망(GNN) 학습, 배치 예측까지 이어 주는 NVIDIA의 Python 라이브러리입니다.</description>
+      <pubDate>Sun, 29 Nov 2026 11:30:54 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/kumo-engine-gnn-nvidia/12690">PyTorch Korea</source>
+      <guid isPermaLink="false">878b788902263ecf9ccc08d2695b8715</guid>
+    </item>
     <item>
       <title>fast-anything: 앱 전체 대신 느린 함수만 코딩 에이전트로 Rust로 다시 직성하고 검증하는 도구</title>
       <link>https://discuss.pytorch.kr/t/fast-anything-rust/12655</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/rtx-4090-vram/12500">PyTorch Korea</source>
       <guid isPermaLink="false">db2ab4fe41bbfd88fc9f11205ff037a4</guid>
-    </item>
-    <item>
-      <title>Google, 에이전트가 텍스트 대신 네이티브 화면으로 답하게 하는 생성형 UI 프로토콜 A2UI 1.0 공개 (feat. MCP Apps)</title>
-      <link>https://discuss.pytorch.kr/t/google-ui-a2ui-1-0-feat-mcp-apps/12496</link>
-      <description>핵심 요약 Google A2UI 팀이 2026년 11월 11일 A2UI 1.0 발표 글 에서 생성형 UI 오픈 프로토콜 A2UI의 첫 안정 버전을 공개했습니다. 에이전트는 보여 줄 화면을 데이터로 설명하고, 앱은 자기가 등록한 네이티브 컴포넌트로만 그 화면을 그립니다.</description>
-      <pubDate>Fri, 13 Nov 2026 11:30:53 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/google-ui-a2ui-1-0-feat-mcp-apps/12496">PyTorch Korea</source>
-      <guid isPermaLink="false">3a871d71e32213e78fcee577672b6a40</guid>
     </item>
   </channel>
 </rss>
