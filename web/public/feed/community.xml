@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:27:07 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:37:58 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>DFly2: 타깃 모델의 KV 캐시와 top-k 선택을 통해 긴 컨텍스트의 추측 디코딩을 가속하는 초안 모델(Drafter)</title>
+      <link>https://discuss.pytorch.kr/t/dfly2-kv-top-k-drafter/12673</link>
+      <description>핵심 요약 Tencent Hy AI Infra 팀의 DFly2 논문 은 추측 디코딩(Speculative Decoding)의 초안 모델(drafter)에 자기 KV 캐시를 두지 않는 연구입니다. 대신 희소 어텐션 타깃 모델이 이미 저장한 KV 캐시를, 타깃의 인덱서가 고른 top-k 위치에서 그대로 읽습니다.</description>
+      <pubDate>Sun, 29 Nov 2026 19:00:42 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/dfly2-kv-top-k-drafter/12673">PyTorch Korea</source>
+      <guid isPermaLink="false">4d03a8ccc5108604b3b2ef0e442e3318</guid>
+    </item>
     <item>
       <title>Kumo Engine: 수동 피처 엔지니어링 없이도 여러 테이블에서 바로 GNN 예측 모델을 학습하는 NVIDIA 라이브러리</title>
       <link>https://discuss.pytorch.kr/t/kumo-engine-gnn-nvidia/12690</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/arete-27b-sft-22-0-9-qwen3-8-27b-feat-nousresearch/12493">PyTorch Korea</source>
       <guid isPermaLink="false">1943340f957e21cd3e7386722a8e6b4d</guid>
-    </item>
-    <item>
-      <title>RTX 4090 한 장에서 오픈 모델 속도, VRAM, 정확도, 라이선스를 재서 공개한 사이트를 만들었습니다</title>
-      <link>https://discuss.pytorch.kr/t/rtx-4090-vram/12500</link>
-      <description>안녕하세요. 제가 만든 사이트입니다. https://modelsthatrun.dev 광고 없고, 가입 없고, 수익화 계획도 없습니다.</description>
-      <pubDate>Fri, 13 Nov 2026 15:38:31 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/rtx-4090-vram/12500">PyTorch Korea</source>
-      <guid isPermaLink="false">db2ab4fe41bbfd88fc9f11205ff037a4</guid>
     </item>
   </channel>
 </rss>
