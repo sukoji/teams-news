@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T12:27:07.358239+09:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T12:54:25.602453+09:00",
   "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
   "item_count": 7,
   "sections": [
@@ -10,49 +10,59 @@
       "title": "📄 Papers",
       "items": [
         {
-          "id": "e993f432f97e04903c22a8ea9c6340a4",
+          "id": "c77e0de6c8810a65c91443867185ec78",
           "index": 1,
-          "title": "🤖 AI Agents Weekly: GLM-5.4, Recursive Collective Intelligence, Shirudo, SWE-2.1, Speculative Encoding, Claude Ship, Messages API Moves to Rust, and More",
-          "title_ko": "🤖 AI Agents Weekly: GLM-5.4, Recursive Collective Intelligence, Shirudo, SWE-2.1, Speculative Encoding, Claude Ship, Messages API Moves to Rust, and More",
-          "summary": "GLM-5.4, Recursive Collective Intelligence, Shirudo, SWE-2.1, Speculative Encoding, Claude Ship, Messages API Moves to Rust, and More",
-          "summary_ko": "GLM-5.4, Recursive Collective Intelligence, Shirudo, SWE-2.1, Speculative Encoding, Claude Ship, Messages API Moves to Rust, and More",
-          "url": "https://nlp.elvissaravia.com/p/ai-agents-weekly-glm-54-recursive",
-          "source": "Elvis AI Newsletter",
+          "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+          "title_ko": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+          "summary": "RoboHarness-RL improves compact open-weight vision-language models for robot manipulation through agentic reinforcement learning with tool calls and hierarchical memory, raising success rates on manipulation benchmarks.",
+          "summary_ko": "RoboHarness-RL improves compact open-weight vision-language models for robot manipulation through agentic reinforcement learning with tool calls and hierarchical memory, raising s…",
+          "url": "https://huggingface.co/papers/2611.32016",
+          "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-11-29T01:42:12+09:00",
-          "popularity": 100,
-          "upvotes": 0,
-          "score": 22.76,
-          "importance_score": 15.52,
+          "published_at": "2026-11-30T09:00:00+09:00",
+          "popularity": 28,
+          "upvotes": 6,
+          "score": 30.29,
+          "importance_score": 18.47,
           "matched_keywords": [
             "ai",
             "agent",
-            "claude"
+            "reinforcement learning",
+            "vlm",
+            "benchmark",
+            "open-weight"
           ],
-          "engagement": null
+          "engagement": {
+            "label": "Upvotes",
+            "value": 6
+          }
         },
         {
-          "id": "ef10a1fd0d9f36ee8cc630763b57bdf8",
+          "id": "15b82289b5b6fcff2d644176a2c56a16",
           "index": 2,
-          "title": "Top 10 RSI Papers of 2026",
-          "title_ko": "Top 10 RSI Papers of 2026",
-          "summary": "Ten of my top papers from this year on how AI systems improve themselves, and how to verify those improvements.",
-          "summary_ko": "Ten of my top papers from this year on how AI systems improve themselves, and how to verify those improvements.",
-          "url": "https://nlp.elvissaravia.com/p/top-10-rsi-papers-of-2026",
-          "source": "Elvis AI Newsletter",
+          "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+          "title_ko": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+          "summary": "BaseRSI internalizes harness improvements into a base model's weights through training-free, block-wise activation-guided edits, enabling recursive self-improvement that improves vision-language reasoning.",
+          "summary_ko": "BaseRSI internalizes harness improvements into a base model's weights through training-free, block-wise activation-guided edits, enabling recursive self-improvement that improves…",
+          "url": "https://huggingface.co/papers/2611.24578",
+          "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-11-27T02:28:05+09:00",
-          "popularity": 99,
-          "upvotes": 0,
-          "score": 17.9,
-          "importance_score": 9.9,
+          "published_at": "2026-11-30T09:00:00+09:00",
+          "popularity": 50,
+          "upvotes": 17,
+          "score": 25.98,
+          "importance_score": 20.17,
           "matched_keywords": [
             "ai",
-            "paper"
+            "reasoning",
+            "training"
           ],
-          "engagement": null
+          "engagement": {
+            "label": "Upvotes",
+            "value": 17
+          }
         }
       ]
     },
@@ -61,47 +71,50 @@
       "title": "📰 News",
       "items": [
         {
-          "id": "2f872f6498109b86dcb24c0281ae91be",
+          "id": "f34b9e8712ebd38b350e9f7fdc8744ba",
           "index": 3,
-          "title": "12초에 오렌지 1개…24시간 과일 수확하는 'AI 드론'",
+          "title": "챗GPT 등장 4년…AI 개발기간 단축·직접 행동 모델로 진화",
           "title_ko": null,
-          "summary": "공중을 날아다니며 스스로 과일을 수확하는 AI 드론이 눈길을 끌고 있습니다. 이스라엘 농업 로봇 기업 테벨(Tevel)이 개발한 이 드론은 최근 이탈리아 라임부르크 연구센터에서 시연됐습니다. 카메라와 AI로 과일의 위치와 숙성도를 파악하고, 흡착 장치로 잘 익은 과일을 수확합니다.",
+          "summary": "2022년 11월 30일, 챗GPT가 등장한 이후 4년 만에 인공지능(AI) 기술은 질문에 답하는 생성형 AI 중심에서 스스로 판단하고 업무를 수행하는 에이전틱 AI로 진화했다. 특히 차세대 AI 연구개발(R&D)에 기여할 정도로 발전했다.",
           "summary_ko": null,
-          "url": "https://www.etnews.com/20261127000321",
+          "url": "https://www.etnews.com/20261127000229",
           "source": "전자신문 IT",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-11-29T10:30:00+09:00",
-          "popularity": 97,
+          "published_at": "2026-11-29T16:00:00+09:00",
+          "popularity": 73,
           "upvotes": 0,
-          "score": 22.29,
-          "importance_score": 18.89,
+          "score": 21.94,
+          "importance_score": 8.59,
           "matched_keywords": [
             "ai",
-            "연구"
+            "gpt",
+            "연구",
+            "모델"
           ],
           "engagement": null
         },
         {
-          "id": "04e5bb9e09f20bf67b875af1a297d421",
+          "id": "e4ac455836e83948161f5e4314c2122c",
           "index": 4,
-          "title": "운영자의 시간을 아끼는 AI 에이전트 2부 - MCP 부터 Agent 설계까지",
+          "title": "태니엄, AI 가시성 솔루션 '에이전트사이트' 출시…숨은 에이전트 포착",
           "title_ko": null,
-          "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ 발표 내용 운영 문의가 들어오면 운영자는 로그와 메트릭, 과거 사례를 직접 살펴보고 답변해야 합니다. 업무 시간 밖에 들어온 문의는 첫 답변을 받기까지 약 13시간이 걸리기도 했습니다.",
+          "summary": "[지디넷코리아]태니엄(Tanium)이 17일(현지시간) 기업 기기에서 실행되는 인공지능(AI) 에이전트와 AI 모델을 찾아내는 '에이전트사이트(AgentSight)'를 출시했다고 30일 밝혔다.태니엄은 미국 라스베이거스에서 열린 연례 콘퍼런스 '태니엄 컨버지(Tanium Converge)'에서 에이전트사이트를 공개했다.코딩 어시스턴트, 모델 콘텍스트 프로토콜(MCP) 서버, 로컬 AI 모델…",
           "summary_ko": null,
-          "url": "https://d2.naver.com/helloworld/5073599",
-          "source": "NAVER D2",
+          "url": "https://zdnet.co.kr/view/?no=20261130115529",
+          "source": "ZDNet Korea",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-11-25T16:01:41+09:00",
-          "popularity": 99,
+          "published_at": "2026-11-30T11:55:29+09:00",
+          "popularity": 98,
           "upvotes": 0,
-          "score": 20.9,
-          "importance_score": 9.9,
+          "score": 28.6,
+          "importance_score": 19.39,
           "matched_keywords": [
             "ai",
             "agent",
-            "mcp"
+            "mcp",
+            "모델"
           ],
           "engagement": null
         }
@@ -122,11 +135,11 @@
           "source": "GitHub Trending",
           "section": "🔥 Trending",
           "section_id": "trending",
-          "published_at": "2026-11-29T03:24:45+09:00",
-          "popularity": 3066,
-          "upvotes": 3066,
-          "score": 41.62,
-          "importance_score": 30.73,
+          "published_at": "2026-11-30T04:35:30+09:00",
+          "popularity": 3782,
+          "upvotes": 3782,
+          "score": 41.77,
+          "importance_score": 31.04,
           "matched_keywords": [
             "ai",
             "llm",
@@ -135,7 +148,7 @@
           ],
           "engagement": {
             "label": "Stars",
-            "value": 3066
+            "value": 3782
           }
         },
         {
@@ -150,10 +163,10 @@
           "section": "🔥 Trending",
           "section_id": "trending",
           "published_at": "2026-11-24T20:13:51+09:00",
-          "popularity": 253,
-          "upvotes": 253,
-          "score": 36.38,
-          "importance_score": 19.38,
+          "popularity": 308,
+          "upvotes": 308,
+          "score": 37.07,
+          "importance_score": 20.07,
           "matched_keywords": [
             "ai",
             "llm",
@@ -163,7 +176,7 @@
           ],
           "engagement": {
             "label": "Stars",
-            "value": 253
+            "value": 308
           }
         }
       ]
@@ -173,22 +186,24 @@
       "title": "💬 Community",
       "items": [
         {
-          "id": "878b788902263ecf9ccc08d2695b8715",
+          "id": "313bfbd178e7937405e795daf03c163d",
           "index": 7,
-          "title": "Kumo Engine: 수동 피처 엔지니어링 없이도 여러 테이블에서 바로 GNN 예측 모델을 학습하는 NVIDIA 라이브러리",
+          "title": "[2026/11/23 ~ 29] 이번 주에 살펴볼 만한 AI/ML 논문 모음",
           "title_ko": null,
-          "summary": "핵심 요약 Kumo Engine 은 여러 테이블과 키 관계를 디스크 위 그래프로 바꾸고, PREDICT ... FOR EACH ... 형식의 예측 쿼리 한 줄에서 학습 데이터 생성과 그래프 신경망(GNN) 학습, 배치 예측까지 이어 주는 NVIDIA의 Python 라이브러리입니다.",
+          "summary": "PyTorchKR​ 이번 주에 선정된 10편의 논문들을 살펴본 결과, 다음과 같은 3가지 주요한 트렌드를 발견할 수 있었습니다: 루프형 아키텍처의 도약: 파라미터 확장 대신 재귀 연산과 추론 효율의 최적화 : 이번 주 논문 중 세 편이 공유 레이어를 반복 적용하는 루프형 언어 모델(Looped Language Model)의 구조적·학습적·추론적 한계를 정면으로 돌파하고 있습니다.",
           "summary_ko": null,
-          "url": "https://discuss.pytorch.kr/t/kumo-engine-gnn-nvidia/12690",
+          "url": "https://discuss.pytorch.kr/t/2026-11-23-29-ai-ml/12694",
           "source": "PyTorch Korea",
           "section": "💬 Community",
           "section_id": "community",
-          "published_at": "2026-11-29T11:30:54+09:00",
-          "popularity": 100,
+          "published_at": "2026-11-30T06:30:06+09:00",
+          "popularity": 98,
           "upvotes": 0,
-          "score": 19.8,
-          "importance_score": 19.61,
+          "score": 24.47,
+          "importance_score": 17.13,
           "matched_keywords": [
+            "ai",
+            "추론",
             "모델"
           ],
           "engagement": null
@@ -198,92 +213,105 @@
   ],
   "items": [
     {
-      "id": "e993f432f97e04903c22a8ea9c6340a4",
+      "id": "c77e0de6c8810a65c91443867185ec78",
       "index": 1,
-      "title": "🤖 AI Agents Weekly: GLM-5.4, Recursive Collective Intelligence, Shirudo, SWE-2.1, Speculative Encoding, Claude Ship, Messages API Moves to Rust, and More",
-      "title_ko": "🤖 AI Agents Weekly: GLM-5.4, Recursive Collective Intelligence, Shirudo, SWE-2.1, Speculative Encoding, Claude Ship, Messages API Moves to Rust, and More",
-      "summary": "GLM-5.4, Recursive Collective Intelligence, Shirudo, SWE-2.1, Speculative Encoding, Claude Ship, Messages API Moves to Rust, and More",
-      "summary_ko": "GLM-5.4, Recursive Collective Intelligence, Shirudo, SWE-2.1, Speculative Encoding, Claude Ship, Messages API Moves to Rust, and More",
-      "url": "https://nlp.elvissaravia.com/p/ai-agents-weekly-glm-54-recursive",
-      "source": "Elvis AI Newsletter",
+      "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+      "title_ko": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+      "summary": "RoboHarness-RL improves compact open-weight vision-language models for robot manipulation through agentic reinforcement learning with tool calls and hierarchical memory, raising success rates on manipulation benchmarks.",
+      "summary_ko": "RoboHarness-RL improves compact open-weight vision-language models for robot manipulation through agentic reinforcement learning with tool calls and hierarchical memory, raising s…",
+      "url": "https://huggingface.co/papers/2611.32016",
+      "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-11-29T01:42:12+09:00",
-      "popularity": 100,
-      "upvotes": 0,
-      "score": 22.76,
-      "importance_score": 15.52,
+      "published_at": "2026-11-30T09:00:00+09:00",
+      "popularity": 28,
+      "upvotes": 6,
+      "score": 30.29,
+      "importance_score": 18.47,
       "matched_keywords": [
         "ai",
         "agent",
-        "claude"
+        "reinforcement learning",
+        "vlm",
+        "benchmark",
+        "open-weight"
       ],
-      "engagement": null
+      "engagement": {
+        "label": "Upvotes",
+        "value": 6
+      }
     },
     {
-      "id": "ef10a1fd0d9f36ee8cc630763b57bdf8",
+      "id": "15b82289b5b6fcff2d644176a2c56a16",
       "index": 2,
-      "title": "Top 10 RSI Papers of 2026",
-      "title_ko": "Top 10 RSI Papers of 2026",
-      "summary": "Ten of my top papers from this year on how AI systems improve themselves, and how to verify those improvements.",
-      "summary_ko": "Ten of my top papers from this year on how AI systems improve themselves, and how to verify those improvements.",
-      "url": "https://nlp.elvissaravia.com/p/top-10-rsi-papers-of-2026",
-      "source": "Elvis AI Newsletter",
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "title_ko": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "summary": "BaseRSI internalizes harness improvements into a base model's weights through training-free, block-wise activation-guided edits, enabling recursive self-improvement that improves vision-language reasoning.",
+      "summary_ko": "BaseRSI internalizes harness improvements into a base model's weights through training-free, block-wise activation-guided edits, enabling recursive self-improvement that improves…",
+      "url": "https://huggingface.co/papers/2611.24578",
+      "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-11-27T02:28:05+09:00",
-      "popularity": 99,
-      "upvotes": 0,
-      "score": 17.9,
-      "importance_score": 9.9,
+      "published_at": "2026-11-30T09:00:00+09:00",
+      "popularity": 50,
+      "upvotes": 17,
+      "score": 25.98,
+      "importance_score": 20.17,
       "matched_keywords": [
         "ai",
-        "paper"
+        "reasoning",
+        "training"
       ],
-      "engagement": null
+      "engagement": {
+        "label": "Upvotes",
+        "value": 17
+      }
     },
     {
-      "id": "2f872f6498109b86dcb24c0281ae91be",
+      "id": "f34b9e8712ebd38b350e9f7fdc8744ba",
       "index": 3,
-      "title": "12초에 오렌지 1개…24시간 과일 수확하는 'AI 드론'",
+      "title": "챗GPT 등장 4년…AI 개발기간 단축·직접 행동 모델로 진화",
       "title_ko": null,
-      "summary": "공중을 날아다니며 스스로 과일을 수확하는 AI 드론이 눈길을 끌고 있습니다. 이스라엘 농업 로봇 기업 테벨(Tevel)이 개발한 이 드론은 최근 이탈리아 라임부르크 연구센터에서 시연됐습니다. 카메라와 AI로 과일의 위치와 숙성도를 파악하고, 흡착 장치로 잘 익은 과일을 수확합니다.",
+      "summary": "2022년 11월 30일, 챗GPT가 등장한 이후 4년 만에 인공지능(AI) 기술은 질문에 답하는 생성형 AI 중심에서 스스로 판단하고 업무를 수행하는 에이전틱 AI로 진화했다. 특히 차세대 AI 연구개발(R&D)에 기여할 정도로 발전했다.",
       "summary_ko": null,
-      "url": "https://www.etnews.com/20261127000321",
+      "url": "https://www.etnews.com/20261127000229",
       "source": "전자신문 IT",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-11-29T10:30:00+09:00",
-      "popularity": 97,
+      "published_at": "2026-11-29T16:00:00+09:00",
+      "popularity": 73,
       "upvotes": 0,
-      "score": 22.29,
-      "importance_score": 18.89,
+      "score": 21.94,
+      "importance_score": 8.59,
       "matched_keywords": [
         "ai",
-        "연구"
+        "gpt",
+        "연구",
+        "모델"
       ],
       "engagement": null
     },
     {
-      "id": "04e5bb9e09f20bf67b875af1a297d421",
+      "id": "e4ac455836e83948161f5e4314c2122c",
       "index": 4,
-      "title": "운영자의 시간을 아끼는 AI 에이전트 2부 - MCP 부터 Agent 설계까지",
+      "title": "태니엄, AI 가시성 솔루션 '에이전트사이트' 출시…숨은 에이전트 포착",
       "title_ko": null,
-      "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ 발표 내용 운영 문의가 들어오면 운영자는 로그와 메트릭, 과거 사례를 직접 살펴보고 답변해야 합니다. 업무 시간 밖에 들어온 문의는 첫 답변을 받기까지 약 13시간이 걸리기도 했습니다.",
+      "summary": "[지디넷코리아]태니엄(Tanium)이 17일(현지시간) 기업 기기에서 실행되는 인공지능(AI) 에이전트와 AI 모델을 찾아내는 '에이전트사이트(AgentSight)'를 출시했다고 30일 밝혔다.태니엄은 미국 라스베이거스에서 열린 연례 콘퍼런스 '태니엄 컨버지(Tanium Converge)'에서 에이전트사이트를 공개했다.코딩 어시스턴트, 모델 콘텍스트 프로토콜(MCP) 서버, 로컬 AI 모델…",
       "summary_ko": null,
-      "url": "https://d2.naver.com/helloworld/5073599",
-      "source": "NAVER D2",
+      "url": "https://zdnet.co.kr/view/?no=20261130115529",
+      "source": "ZDNet Korea",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-11-25T16:01:41+09:00",
-      "popularity": 99,
+      "published_at": "2026-11-30T11:55:29+09:00",
+      "popularity": 98,
       "upvotes": 0,
-      "score": 20.9,
-      "importance_score": 9.9,
+      "score": 28.6,
+      "importance_score": 19.39,
       "matched_keywords": [
         "ai",
         "agent",
-        "mcp"
+        "mcp",
+        "모델"
       ],
       "engagement": null
     },
@@ -298,11 +326,11 @@
       "source": "GitHub Trending",
       "section": "🔥 Trending",
       "section_id": "trending",
-      "published_at": "2026-11-29T03:24:45+09:00",
-      "popularity": 3066,
-      "upvotes": 3066,
-      "score": 41.62,
-      "importance_score": 30.73,
+      "published_at": "2026-11-30T04:35:30+09:00",
+      "popularity": 3782,
+      "upvotes": 3782,
+      "score": 41.77,
+      "importance_score": 31.04,
       "matched_keywords": [
         "ai",
         "llm",
@@ -311,7 +339,7 @@
       ],
       "engagement": {
         "label": "Stars",
-        "value": 3066
+        "value": 3782
       }
     },
     {
@@ -326,10 +354,10 @@
       "section": "🔥 Trending",
       "section_id": "trending",
       "published_at": "2026-11-24T20:13:51+09:00",
-      "popularity": 253,
-      "upvotes": 253,
-      "score": 36.38,
-      "importance_score": 19.38,
+      "popularity": 308,
+      "upvotes": 308,
+      "score": 37.07,
+      "importance_score": 20.07,
       "matched_keywords": [
         "ai",
         "llm",
@@ -339,26 +367,28 @@
       ],
       "engagement": {
         "label": "Stars",
-        "value": 253
+        "value": 308
       }
     },
     {
-      "id": "878b788902263ecf9ccc08d2695b8715",
+      "id": "313bfbd178e7937405e795daf03c163d",
       "index": 7,
-      "title": "Kumo Engine: 수동 피처 엔지니어링 없이도 여러 테이블에서 바로 GNN 예측 모델을 학습하는 NVIDIA 라이브러리",
+      "title": "[2026/11/23 ~ 29] 이번 주에 살펴볼 만한 AI/ML 논문 모음",
       "title_ko": null,
-      "summary": "핵심 요약 Kumo Engine 은 여러 테이블과 키 관계를 디스크 위 그래프로 바꾸고, PREDICT ... FOR EACH ... 형식의 예측 쿼리 한 줄에서 학습 데이터 생성과 그래프 신경망(GNN) 학습, 배치 예측까지 이어 주는 NVIDIA의 Python 라이브러리입니다.",
+      "summary": "PyTorchKR​ 이번 주에 선정된 10편의 논문들을 살펴본 결과, 다음과 같은 3가지 주요한 트렌드를 발견할 수 있었습니다: 루프형 아키텍처의 도약: 파라미터 확장 대신 재귀 연산과 추론 효율의 최적화 : 이번 주 논문 중 세 편이 공유 레이어를 반복 적용하는 루프형 언어 모델(Looped Language Model)의 구조적·학습적·추론적 한계를 정면으로 돌파하고 있습니다.",
       "summary_ko": null,
-      "url": "https://discuss.pytorch.kr/t/kumo-engine-gnn-nvidia/12690",
+      "url": "https://discuss.pytorch.kr/t/2026-11-23-29-ai-ml/12694",
       "source": "PyTorch Korea",
       "section": "💬 Community",
       "section_id": "community",
-      "published_at": "2026-11-29T11:30:54+09:00",
-      "popularity": 100,
+      "published_at": "2026-11-30T06:30:06+09:00",
+      "popularity": 98,
       "upvotes": 0,
-      "score": 19.8,
-      "importance_score": 19.61,
+      "score": 24.47,
+      "importance_score": 17.13,
       "matched_keywords": [
+        "ai",
+        "추론",
         "모델"
       ],
       "engagement": null
