@@ -5,9 +5,27 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:02:48 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:30:03 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>[2026/11/23 ~ 29] 이번 주에 살펴볼 만한 AI/ML 논문 모음</title>
+      <link>https://discuss.pytorch.kr/t/2026-11-23-29-ai-ml/12694</link>
+      <description>PyTorchKR​ 이번 주에 선정된 10편의 논문들을 살펴본 결과, 다음과 같은 3가지 주요한 트렌드를 발견할 수 있었습니다: 루프형 아키텍처의 도약: 파라미터 확장 대신 재귀 연산과 추론 효율의 최적화 : 이번 주 논문 중 세 편이 공유 레이어를 반복 적용하는 루프형 언어 모델(Looped Language Model)의 구조적·학습적·추론적 한계를 정면으로 돌파하고 있습니다.</description>
+      <pubDate>Mon, 30 Nov 2026 06:30:06 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/2026-11-23-29-ai-ml/12694">PyTorch Korea</source>
+      <guid isPermaLink="false">313bfbd178e7937405e795daf03c163d</guid>
+    </item>
+    <item>
+      <title>MoLT(Mixture-of-Loops Transformer): 루프 사이에 잔차 대신 KV를 넘기는 루프 트랜스포머</title>
+      <link>https://discuss.pytorch.kr/t/molt-mixture-of-loops-transformer-kv/12688</link>
+      <description>핵심 요약 화중과기대(HUST), ByteDance Seed, 토론토대 연구팀이 Mixture-of-Loops Transformer(MoLT) 논문 을 공개했습니다. 루프 트랜스포머(looped Transformer)가 루프 사이에 넘기는 정보를 잔차 상태(residual state)에서 키와 값(KV)으로 바꾼 아키텍처 계열입니다.</description>
+      <pubDate>Mon, 30 Nov 2026 08:30:03 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/molt-mixture-of-loops-transformer-kv/12688">PyTorch Korea</source>
+      <guid isPermaLink="false">fbf3a282962522a2555fa1c53c83560a</guid>
+    </item>
     <item>
       <title>DFly2: 타깃 모델의 KV 캐시와 top-k 선택을 통해 긴 컨텍스트의 추측 디코딩을 가속하는 초안 모델(Drafter)</title>
       <link>https://discuss.pytorch.kr/t/dfly2-kv-top-k-drafter/12673</link>
@@ -439,24 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/tang-flashattention-rust/12502">PyTorch Korea</source>
       <guid isPermaLink="false">4e7796e0ed09f9a2884401f61f163766</guid>
-    </item>
-    <item>
-      <title>Global Weather Model Leaderboard: 전 세계 기상 예측 모델을 매일 같은 조건으로 채점하는 공개 리더보드 공개</title>
-      <link>https://discuss.pytorch.kr/t/global-weather-model-leaderboard/12506</link>
-      <description>소개 VIDRAFT가 Hugging Face에 기상 예측 관련 공개물 두 가지를 올렸습니다. 하나는 전 세계 주요 예보 모델의 정확도를 매일 채점하는 Global Weather Model Leaderboard 이고, 다른 하나는 여러 전 지구 예보를 융합하는 예측 시스템 Darwin-Prediction-Weather 입니다.</description>
-      <pubDate>Fri, 13 Nov 2026 19:57:35 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/global-weather-model-leaderboard/12506">PyTorch Korea</source>
-      <guid isPermaLink="false">af9058f84d84b0a51dcac1a9f5d4fc78</guid>
-    </item>
-    <item>
-      <title>Arete-27B: SFT만으로 중국 정부의 정치적 입장을 대변하는 답변을 22% → 0.9%로 개선한 Qwen3.8-27B 기반 모델 (feat. NousResearch)</title>
-      <link>https://discuss.pytorch.kr/t/arete-27b-sft-22-0-9-qwen3-8-27b-feat-nousresearch/12493</link>
-      <description>핵심 요약 Nous Research 가 Arete-27B 소개 글 에서 Alibaba의 Qwen3.8-27B를 지도 미세조정(SFT)만으로 다시 학습한 Arete-27B를 Apache 2.0으로 공개했습니다. 정치적으로 민감한 질문에서 중국 정부의 시각을 그대로 따르는 답변을 줄이는 것이 목표입니다.</description>
-      <pubDate>Fri, 13 Nov 2026 16:30:56 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/arete-27b-sft-22-0-9-qwen3-8-27b-feat-nousresearch/12493">PyTorch Korea</source>
-      <guid isPermaLink="false">1943340f957e21cd3e7386722a8e6b4d</guid>
     </item>
   </channel>
 </rss>
