@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T12:54:25.602453+09:00",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T20:26:38.839036+09:00",
   "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
   "item_count": 7,
   "sections": [
@@ -10,58 +10,57 @@
       "title": "📄 Papers",
       "items": [
         {
-          "id": "c77e0de6c8810a65c91443867185ec78",
+          "id": "986c695437a60caa15e84b7d3da8e70e",
           "index": 1,
-          "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
-          "title_ko": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
-          "summary": "RoboHarness-RL improves compact open-weight vision-language models for robot manipulation through agentic reinforcement learning with tool calls and hierarchical memory, raising success rates on manipulation benchmarks.",
-          "summary_ko": "RoboHarness-RL improves compact open-weight vision-language models for robot manipulation through agentic reinforcement learning with tool calls and hierarchical memory, raising s…",
-          "url": "https://huggingface.co/papers/2611.32016",
+          "title": "When Does Temporal Grounding Help Video Reasoning?",
+          "title_ko": "When Does Temporal Grounding Help Video Reasoning?",
+          "summary": "A new benchmark and metric show that temporally grounded reasoning models often underuse their predicted evidence spans, but training with necessary evidence annotations and grounding-focused reinforcement learning impr…",
+          "summary_ko": "A new benchmark and metric show that temporally grounded reasoning models often underuse their predicted evidence spans, but training with necessary evidence annotations and groun…",
+          "url": "https://huggingface.co/papers/2611.37452",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-11-30T09:00:00+09:00",
-          "popularity": 28,
-          "upvotes": 6,
-          "score": 30.29,
-          "importance_score": 18.47,
+          "published_at": "2026-12-01T09:00:00+09:00",
+          "popularity": 82,
+          "upvotes": 29,
+          "score": 29.87,
+          "importance_score": 18.49,
           "matched_keywords": [
             "ai",
-            "agent",
             "reinforcement learning",
-            "vlm",
-            "benchmark",
-            "open-weight"
-          ],
-          "engagement": {
-            "label": "Upvotes",
-            "value": 6
-          }
-        },
-        {
-          "id": "15b82289b5b6fcff2d644176a2c56a16",
-          "index": 2,
-          "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
-          "title_ko": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
-          "summary": "BaseRSI internalizes harness improvements into a base model's weights through training-free, block-wise activation-guided edits, enabling recursive self-improvement that improves vision-language reasoning.",
-          "summary_ko": "BaseRSI internalizes harness improvements into a base model's weights through training-free, block-wise activation-guided edits, enabling recursive self-improvement that improves…",
-          "url": "https://huggingface.co/papers/2611.24578",
-          "source": "Hugging Face Papers",
-          "section": "📄 Papers",
-          "section_id": "papers",
-          "published_at": "2026-11-30T09:00:00+09:00",
-          "popularity": 50,
-          "upvotes": 17,
-          "score": 25.98,
-          "importance_score": 20.17,
-          "matched_keywords": [
-            "ai",
             "reasoning",
+            "benchmark",
             "training"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 17
+            "value": 29
+          }
+        },
+        {
+          "id": "1f3b07740de5d9108ec124e25bd2f4dc",
+          "index": 2,
+          "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+          "title_ko": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+          "summary": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes.",
+          "summary_ko": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term re…",
+          "url": "https://huggingface.co/papers/2611.40972",
+          "source": "Hugging Face Papers",
+          "section": "📄 Papers",
+          "section_id": "papers",
+          "published_at": "2026-12-01T09:00:00+09:00",
+          "popularity": 110,
+          "upvotes": 41,
+          "score": 26.74,
+          "importance_score": 19.36,
+          "matched_keywords": [
+            "ai",
+            "reasoning",
+            "vlm"
+          ],
+          "engagement": {
+            "label": "Upvotes",
+            "value": 41
           }
         }
       ]
@@ -71,50 +70,46 @@
       "title": "📰 News",
       "items": [
         {
-          "id": "f34b9e8712ebd38b350e9f7fdc8744ba",
+          "id": "0baa03940f3c8439bd9e68ff2ce61fff",
           "index": 3,
-          "title": "챗GPT 등장 4년…AI 개발기간 단축·직접 행동 모델로 진화",
+          "title": "AI 에이전트 확산 시대, 기업 운영부터 SW 구독 모델까지 바뀐다",
           "title_ko": null,
-          "summary": "2022년 11월 30일, 챗GPT가 등장한 이후 4년 만에 인공지능(AI) 기술은 질문에 답하는 생성형 AI 중심에서 스스로 판단하고 업무를 수행하는 에이전틱 AI로 진화했다. 특히 차세대 AI 연구개발(R&D)에 기여할 정도로 발전했다.",
+          "summary": "인공지능(AI) 에이전트가 기업의 핵심 업무를 맡으면서 이를 안전하게 운영하는 능력이 기업 경쟁력을 좌우할 것이라는 전망이 나왔다. 에이전트 확산으로 기업용 소프트웨어(SW)의 구독형 수익 모델도 달라질 것으로 예상됐다. 1일 서울 삼성동 코엑스에서 '2027 SW산업전망 컨퍼런스'가 열렸다.",
           "summary_ko": null,
-          "url": "https://www.etnews.com/20261127000229",
+          "url": "https://www.etnews.com/20261201000322",
           "source": "전자신문 IT",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-11-29T16:00:00+09:00",
-          "popularity": 73,
+          "published_at": "2026-12-01T17:30:00+09:00",
+          "popularity": 100,
           "upvotes": 0,
-          "score": 21.94,
-          "importance_score": 8.59,
+          "score": 22.39,
+          "importance_score": 18.77,
           "matched_keywords": [
             "ai",
-            "gpt",
-            "연구",
             "모델"
           ],
           "engagement": null
         },
         {
-          "id": "e4ac455836e83948161f5e4314c2122c",
+          "id": "88b90b66c0866cb6fdd0806297129d0a",
           "index": 4,
-          "title": "태니엄, AI 가시성 솔루션 '에이전트사이트' 출시…숨은 에이전트 포착",
+          "title": "[6G 비전페스트, 미래를 열다]〈3〉AI·클라우드로 진화하는 6G…국산 기술 확보 속도",
           "title_ko": null,
-          "summary": "[지디넷코리아]태니엄(Tanium)이 17일(현지시간) 기업 기기에서 실행되는 인공지능(AI) 에이전트와 AI 모델을 찾아내는 '에이전트사이트(AgentSight)'를 출시했다고 30일 밝혔다.태니엄은 미국 라스베이거스에서 열린 연례 콘퍼런스 '태니엄 컨버지(Tanium Converge)'에서 에이전트사이트를 공개했다.코딩 어시스턴트, 모델 콘텍스트 프로토콜(MCP) 서버, 로컬 AI 모델…",
+          "summary": "인공지능(AI)과 클라우드가 6G 네트워크의 핵심 기술로 자리 잡고 있다. 국내 통신 소프트웨어 기업들은 여러 클라우드를 활용해 통신 서비스의 안정성을 높이고 AI로 네트워크 자원을 통합 관리하는 기술을 개발 중이다. 6G 비전페스트에서는 차세대 핵심망 운영 기술과 함께 시제품 개발, 상용화 등 국내 기업의 연구개발 성과를 확인할 수 있다.",
           "summary_ko": null,
-          "url": "https://zdnet.co.kr/view/?no=20261130115529",
-          "source": "ZDNet Korea",
+          "url": "https://www.etnews.com/20261201000415",
+          "source": "전자신문 IT",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-11-30T11:55:29+09:00",
-          "popularity": 98,
+          "published_at": "2026-12-01T16:38:28+09:00",
+          "popularity": 91,
           "upvotes": 0,
-          "score": 28.6,
-          "importance_score": 19.39,
+          "score": 21.31,
+          "importance_score": 17.52,
           "matched_keywords": [
             "ai",
-            "agent",
-            "mcp",
-            "모델"
+            "연구"
           ],
           "engagement": null
         }
@@ -135,11 +130,11 @@
           "source": "GitHub Trending",
           "section": "🔥 Trending",
           "section_id": "trending",
-          "published_at": "2026-11-30T04:35:30+09:00",
-          "popularity": 3782,
-          "upvotes": 3782,
-          "score": 41.77,
-          "importance_score": 31.04,
+          "published_at": "2026-12-01T07:36:07+09:00",
+          "popularity": 4408,
+          "upvotes": 4408,
+          "score": 40.82,
+          "importance_score": 29.15,
           "matched_keywords": [
             "ai",
             "llm",
@@ -148,35 +143,32 @@
           ],
           "engagement": {
             "label": "Stars",
-            "value": 3782
+            "value": 4408
           }
         },
         {
-          "id": "4652dab3360be3d86cb22dcbcee74875",
+          "id": "ca1feee6288773ebd70f9ba9fd049e68",
           "index": 6,
-          "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning — Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy",
-          "title_ko": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning — Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy",
-          "summary": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-          "summary_ko": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-          "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+          "title": "Red2076-arch/waifu2x-image-upscaler-windows — Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn ne",
+          "title_ko": "Red2076-arch/waifu2x-image-upscaler-windows — Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn ne",
+          "summary": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+          "summary_ko": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+          "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
           "source": "GitHub Trending",
           "section": "🔥 Trending",
           "section_id": "trending",
-          "published_at": "2026-11-24T20:13:51+09:00",
-          "popularity": 308,
-          "upvotes": 308,
-          "score": 37.07,
-          "importance_score": 20.07,
+          "published_at": "2026-11-28T00:19:42+09:00",
+          "popularity": 1687,
+          "upvotes": 1687,
+          "score": 32.5,
+          "importance_score": 24.5,
           "matched_keywords": [
             "ai",
-            "llm",
-            "agent",
-            "neural",
-            "reinforcement learning"
+            "neural"
           ],
           "engagement": {
             "label": "Stars",
-            "value": 308
+            "value": 1687
           }
         }
       ]
@@ -186,24 +178,23 @@
       "title": "💬 Community",
       "items": [
         {
-          "id": "313bfbd178e7937405e795daf03c163d",
+          "id": "52a6607aec2d1c9f04a03c30c56a223d",
           "index": 7,
-          "title": "[2026/11/23 ~ 29] 이번 주에 살펴볼 만한 AI/ML 논문 모음",
+          "title": "인터넷 없이 ARM CPU에서 동작하는 음성 통역 파이프라인: 음성 인식 - 받아쓰기 - 번역 - 음성 합성의 4가지 공개 모델을 하나의 기기에서",
           "title_ko": null,
-          "summary": "PyTorchKR​ 이번 주에 선정된 10편의 논문들을 살펴본 결과, 다음과 같은 3가지 주요한 트렌드를 발견할 수 있었습니다: 루프형 아키텍처의 도약: 파라미터 확장 대신 재귀 연산과 추론 효율의 최적화 : 이번 주 논문 중 세 편이 공유 레이어를 반복 적용하는 루프형 언어 모델(Looped Language Model)의 구조적·학습적·추론적 한계를 정면으로 돌파하고 있습니다.",
+          "summary": "핵심 요약 Arm이 Hugging Face에 올린 Edge AI in wonderland 글은 인터넷 없이 동작하는 음성 통역 데모를 소개합니다. 음성 감지, 받아쓰기, 번역, 음성 합성을 각각 다른 오픈 모델이 맡습니다. 번역은 Tencent의 Hy-MT2 1.8B를 2비트로 양자화한 모델이 맡습니다.",
           "summary_ko": null,
-          "url": "https://discuss.pytorch.kr/t/2026-11-23-29-ai-ml/12694",
+          "url": "https://discuss.pytorch.kr/t/arm-cpu-4/12701",
           "source": "PyTorch Korea",
           "section": "💬 Community",
           "section_id": "community",
-          "published_at": "2026-11-30T06:30:06+09:00",
-          "popularity": 98,
+          "published_at": "2026-12-01T19:30:58+09:00",
+          "popularity": 100,
           "upvotes": 0,
-          "score": 24.47,
-          "importance_score": 17.13,
+          "score": 22.81,
+          "importance_score": 19.61,
           "matched_keywords": [
             "ai",
-            "추론",
             "모델"
           ],
           "engagement": null
@@ -213,105 +204,100 @@
   ],
   "items": [
     {
-      "id": "c77e0de6c8810a65c91443867185ec78",
+      "id": "986c695437a60caa15e84b7d3da8e70e",
       "index": 1,
-      "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
-      "title_ko": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
-      "summary": "RoboHarness-RL improves compact open-weight vision-language models for robot manipulation through agentic reinforcement learning with tool calls and hierarchical memory, raising success rates on manipulation benchmarks.",
-      "summary_ko": "RoboHarness-RL improves compact open-weight vision-language models for robot manipulation through agentic reinforcement learning with tool calls and hierarchical memory, raising s…",
-      "url": "https://huggingface.co/papers/2611.32016",
+      "title": "When Does Temporal Grounding Help Video Reasoning?",
+      "title_ko": "When Does Temporal Grounding Help Video Reasoning?",
+      "summary": "A new benchmark and metric show that temporally grounded reasoning models often underuse their predicted evidence spans, but training with necessary evidence annotations and grounding-focused reinforcement learning impr…",
+      "summary_ko": "A new benchmark and metric show that temporally grounded reasoning models often underuse their predicted evidence spans, but training with necessary evidence annotations and groun…",
+      "url": "https://huggingface.co/papers/2611.37452",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-11-30T09:00:00+09:00",
-      "popularity": 28,
-      "upvotes": 6,
-      "score": 30.29,
-      "importance_score": 18.47,
+      "published_at": "2026-12-01T09:00:00+09:00",
+      "popularity": 82,
+      "upvotes": 29,
+      "score": 29.87,
+      "importance_score": 18.49,
       "matched_keywords": [
         "ai",
-        "agent",
         "reinforcement learning",
-        "vlm",
-        "benchmark",
-        "open-weight"
-      ],
-      "engagement": {
-        "label": "Upvotes",
-        "value": 6
-      }
-    },
-    {
-      "id": "15b82289b5b6fcff2d644176a2c56a16",
-      "index": 2,
-      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
-      "title_ko": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
-      "summary": "BaseRSI internalizes harness improvements into a base model's weights through training-free, block-wise activation-guided edits, enabling recursive self-improvement that improves vision-language reasoning.",
-      "summary_ko": "BaseRSI internalizes harness improvements into a base model's weights through training-free, block-wise activation-guided edits, enabling recursive self-improvement that improves…",
-      "url": "https://huggingface.co/papers/2611.24578",
-      "source": "Hugging Face Papers",
-      "section": "📄 Papers",
-      "section_id": "papers",
-      "published_at": "2026-11-30T09:00:00+09:00",
-      "popularity": 50,
-      "upvotes": 17,
-      "score": 25.98,
-      "importance_score": 20.17,
-      "matched_keywords": [
-        "ai",
         "reasoning",
+        "benchmark",
         "training"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 17
+        "value": 29
       }
     },
     {
-      "id": "f34b9e8712ebd38b350e9f7fdc8744ba",
+      "id": "1f3b07740de5d9108ec124e25bd2f4dc",
+      "index": 2,
+      "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+      "title_ko": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+      "summary": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes.",
+      "summary_ko": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term re…",
+      "url": "https://huggingface.co/papers/2611.40972",
+      "source": "Hugging Face Papers",
+      "section": "📄 Papers",
+      "section_id": "papers",
+      "published_at": "2026-12-01T09:00:00+09:00",
+      "popularity": 110,
+      "upvotes": 41,
+      "score": 26.74,
+      "importance_score": 19.36,
+      "matched_keywords": [
+        "ai",
+        "reasoning",
+        "vlm"
+      ],
+      "engagement": {
+        "label": "Upvotes",
+        "value": 41
+      }
+    },
+    {
+      "id": "0baa03940f3c8439bd9e68ff2ce61fff",
       "index": 3,
-      "title": "챗GPT 등장 4년…AI 개발기간 단축·직접 행동 모델로 진화",
+      "title": "AI 에이전트 확산 시대, 기업 운영부터 SW 구독 모델까지 바뀐다",
       "title_ko": null,
-      "summary": "2022년 11월 30일, 챗GPT가 등장한 이후 4년 만에 인공지능(AI) 기술은 질문에 답하는 생성형 AI 중심에서 스스로 판단하고 업무를 수행하는 에이전틱 AI로 진화했다. 특히 차세대 AI 연구개발(R&D)에 기여할 정도로 발전했다.",
+      "summary": "인공지능(AI) 에이전트가 기업의 핵심 업무를 맡으면서 이를 안전하게 운영하는 능력이 기업 경쟁력을 좌우할 것이라는 전망이 나왔다. 에이전트 확산으로 기업용 소프트웨어(SW)의 구독형 수익 모델도 달라질 것으로 예상됐다. 1일 서울 삼성동 코엑스에서 '2027 SW산업전망 컨퍼런스'가 열렸다.",
       "summary_ko": null,
-      "url": "https://www.etnews.com/20261127000229",
+      "url": "https://www.etnews.com/20261201000322",
       "source": "전자신문 IT",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-11-29T16:00:00+09:00",
-      "popularity": 73,
+      "published_at": "2026-12-01T17:30:00+09:00",
+      "popularity": 100,
       "upvotes": 0,
-      "score": 21.94,
-      "importance_score": 8.59,
+      "score": 22.39,
+      "importance_score": 18.77,
       "matched_keywords": [
         "ai",
-        "gpt",
-        "연구",
         "모델"
       ],
       "engagement": null
     },
     {
-      "id": "e4ac455836e83948161f5e4314c2122c",
+      "id": "88b90b66c0866cb6fdd0806297129d0a",
       "index": 4,
-      "title": "태니엄, AI 가시성 솔루션 '에이전트사이트' 출시…숨은 에이전트 포착",
+      "title": "[6G 비전페스트, 미래를 열다]〈3〉AI·클라우드로 진화하는 6G…국산 기술 확보 속도",
       "title_ko": null,
-      "summary": "[지디넷코리아]태니엄(Tanium)이 17일(현지시간) 기업 기기에서 실행되는 인공지능(AI) 에이전트와 AI 모델을 찾아내는 '에이전트사이트(AgentSight)'를 출시했다고 30일 밝혔다.태니엄은 미국 라스베이거스에서 열린 연례 콘퍼런스 '태니엄 컨버지(Tanium Converge)'에서 에이전트사이트를 공개했다.코딩 어시스턴트, 모델 콘텍스트 프로토콜(MCP) 서버, 로컬 AI 모델…",
+      "summary": "인공지능(AI)과 클라우드가 6G 네트워크의 핵심 기술로 자리 잡고 있다. 국내 통신 소프트웨어 기업들은 여러 클라우드를 활용해 통신 서비스의 안정성을 높이고 AI로 네트워크 자원을 통합 관리하는 기술을 개발 중이다. 6G 비전페스트에서는 차세대 핵심망 운영 기술과 함께 시제품 개발, 상용화 등 국내 기업의 연구개발 성과를 확인할 수 있다.",
       "summary_ko": null,
-      "url": "https://zdnet.co.kr/view/?no=20261130115529",
-      "source": "ZDNet Korea",
+      "url": "https://www.etnews.com/20261201000415",
+      "source": "전자신문 IT",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-11-30T11:55:29+09:00",
-      "popularity": 98,
+      "published_at": "2026-12-01T16:38:28+09:00",
+      "popularity": 91,
       "upvotes": 0,
-      "score": 28.6,
-      "importance_score": 19.39,
+      "score": 21.31,
+      "importance_score": 17.52,
       "matched_keywords": [
         "ai",
-        "agent",
-        "mcp",
-        "모델"
+        "연구"
       ],
       "engagement": null
     },
@@ -326,11 +312,11 @@
       "source": "GitHub Trending",
       "section": "🔥 Trending",
       "section_id": "trending",
-      "published_at": "2026-11-30T04:35:30+09:00",
-      "popularity": 3782,
-      "upvotes": 3782,
-      "score": 41.77,
-      "importance_score": 31.04,
+      "published_at": "2026-12-01T07:36:07+09:00",
+      "popularity": 4408,
+      "upvotes": 4408,
+      "score": 40.82,
+      "importance_score": 29.15,
       "matched_keywords": [
         "ai",
         "llm",
@@ -339,56 +325,52 @@
       ],
       "engagement": {
         "label": "Stars",
-        "value": 3782
+        "value": 4408
       }
     },
     {
-      "id": "4652dab3360be3d86cb22dcbcee74875",
+      "id": "ca1feee6288773ebd70f9ba9fd049e68",
       "index": 6,
-      "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning — Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy",
-      "title_ko": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning — Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy",
-      "summary": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-      "summary_ko": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "title": "Red2076-arch/waifu2x-image-upscaler-windows — Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn ne",
+      "title_ko": "Red2076-arch/waifu2x-image-upscaler-windows — Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn ne",
+      "summary": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+      "summary_ko": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+      "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
       "source": "GitHub Trending",
       "section": "🔥 Trending",
       "section_id": "trending",
-      "published_at": "2026-11-24T20:13:51+09:00",
-      "popularity": 308,
-      "upvotes": 308,
-      "score": 37.07,
-      "importance_score": 20.07,
+      "published_at": "2026-11-28T00:19:42+09:00",
+      "popularity": 1687,
+      "upvotes": 1687,
+      "score": 32.5,
+      "importance_score": 24.5,
       "matched_keywords": [
         "ai",
-        "llm",
-        "agent",
-        "neural",
-        "reinforcement learning"
+        "neural"
       ],
       "engagement": {
         "label": "Stars",
-        "value": 308
+        "value": 1687
       }
     },
     {
-      "id": "313bfbd178e7937405e795daf03c163d",
+      "id": "52a6607aec2d1c9f04a03c30c56a223d",
       "index": 7,
-      "title": "[2026/11/23 ~ 29] 이번 주에 살펴볼 만한 AI/ML 논문 모음",
+      "title": "인터넷 없이 ARM CPU에서 동작하는 음성 통역 파이프라인: 음성 인식 - 받아쓰기 - 번역 - 음성 합성의 4가지 공개 모델을 하나의 기기에서",
       "title_ko": null,
-      "summary": "PyTorchKR​ 이번 주에 선정된 10편의 논문들을 살펴본 결과, 다음과 같은 3가지 주요한 트렌드를 발견할 수 있었습니다: 루프형 아키텍처의 도약: 파라미터 확장 대신 재귀 연산과 추론 효율의 최적화 : 이번 주 논문 중 세 편이 공유 레이어를 반복 적용하는 루프형 언어 모델(Looped Language Model)의 구조적·학습적·추론적 한계를 정면으로 돌파하고 있습니다.",
+      "summary": "핵심 요약 Arm이 Hugging Face에 올린 Edge AI in wonderland 글은 인터넷 없이 동작하는 음성 통역 데모를 소개합니다. 음성 감지, 받아쓰기, 번역, 음성 합성을 각각 다른 오픈 모델이 맡습니다. 번역은 Tencent의 Hy-MT2 1.8B를 2비트로 양자화한 모델이 맡습니다.",
       "summary_ko": null,
-      "url": "https://discuss.pytorch.kr/t/2026-11-23-29-ai-ml/12694",
+      "url": "https://discuss.pytorch.kr/t/arm-cpu-4/12701",
       "source": "PyTorch Korea",
       "section": "💬 Community",
       "section_id": "community",
-      "published_at": "2026-11-30T06:30:06+09:00",
-      "popularity": 98,
+      "published_at": "2026-12-01T19:30:58+09:00",
+      "popularity": 100,
       "upvotes": 0,
-      "score": 24.47,
-      "importance_score": 17.13,
+      "score": 22.81,
+      "importance_score": 19.61,
       "matched_keywords": [
         "ai",
-        "추론",
         "모델"
       ],
       "engagement": null
