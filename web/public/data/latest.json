@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T02:58:49.832126+09:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T06:57:41.049829+09:00",
   "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
   "item_count": 7,
   "sections": [
@@ -10,57 +10,57 @@
       "title": "📄 Papers",
       "items": [
         {
-          "id": "551b062c7aa7fffb78a552e902f296c8",
+          "id": "e02c7707b04859291f1b3e7202348027",
           "index": 1,
-          "title": "LoopVGGT: Training-Free Looped Vision Geometry Transformers",
-          "title_ko": "LoopVGGT: Training-Free Looped Vision Geometry Transformers",
-          "summary": "Training-free looped inference with architecture-aware damped updates and cache mechanisms improves geometric predictions of pretrained feed-forward foundation models without retraining or fine-tuning.",
-          "summary_ko": "Training-free looped inference with architecture-aware damped updates and cache mechanisms improves geometric predictions of pretrained feed-forward foundation models without retr…",
-          "url": "https://huggingface.co/papers/2611.38227",
+          "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+          "title_ko": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+          "summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and contex…",
+          "summary_ko": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and…",
+          "url": "https://huggingface.co/papers/2612.01618",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-02T09:00:00+09:00",
-          "popularity": 34,
-          "upvotes": 7,
-          "score": 27.92,
-          "importance_score": 13.17,
+          "published_at": "2026-12-03T09:00:00+09:00",
+          "popularity": 110,
+          "upvotes": 47,
+          "score": 28.55,
+          "importance_score": 14.98,
           "matched_keywords": [
             "ai",
             "transformer",
-            "fine-tuning",
+            "multimodal",
             "foundation model",
-            "inference",
             "training"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 7
+            "value": 47
           }
         },
         {
-          "id": "fd875f1e8d29576adedbf95425fe7b2c",
+          "id": "9b3ad16dd82197f277d369e3f91cd99e",
           "index": 2,
-          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-          "title_ko": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-          "summary": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow…",
-          "summary_ko": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and fro…",
-          "url": "https://huggingface.co/papers/2612.02442",
+          "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+          "title_ko": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+          "summary": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the rec…",
+          "summary_ko": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and defor…",
+          "url": "https://huggingface.co/papers/2612.04209",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-02T09:00:00+09:00",
-          "popularity": 295,
-          "upvotes": 135,
-          "score": 26.33,
-          "importance_score": 19.58,
+          "published_at": "2026-12-03T09:00:00+09:00",
+          "popularity": 93739,
+          "upvotes": 11,
+          "score": 28.42,
+          "importance_score": 18.85,
           "matched_keywords": [
             "ai",
-            "agent"
+            "rag",
+            "inference"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 135
+            "value": 11
           }
         }
       ]
@@ -70,21 +70,21 @@
       "title": "📰 News",
       "items": [
         {
-          "id": "31893542a6d3aad0b307397879d57ca1",
+          "id": "e88def70d79ee36f35f50df3302a8d65",
           "index": 3,
-          "title": "구글, '셀젬마' 공개…100만회 가상 실험으로 암 치료 후보 발굴",
+          "title": "[CAIO 포럼] 에이전틱 AI 시대, 책임·리더십 중요해진다…운영단 출범·외연 확대 본격화",
           "title_ko": null,
-          "summary": "구글 딥마인드가 약물이나 유전자 변화에 따른 인간 세포의 반응을 예측하는 AI 모델을 공개했다.",
+          "summary": "에이전틱 인공지능(AI) 시대를 맞아 기업 경쟁력을 결정짓는 핵심 요소가 생산성에서 책임과 리더십으로 전환되고 있다는 진단이 나왔다. AI 모델이 점차 고도화되고 인간 질문에 답하는 수준을 넘어 스스로 판단하고 업무를 완수하는 단계로 진화하며 생산성과 지능의 희소성이 낮아질 것이라는 이유에서다.",
           "summary_ko": null,
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218025",
-          "source": "AI Times",
+          "url": "https://www.etnews.com/20261203000274",
+          "source": "전자신문 IT",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-02T18:15:55+09:00",
-          "popularity": 100,
+          "published_at": "2026-12-03T18:00:00+09:00",
+          "popularity": 95,
           "upvotes": 0,
-          "score": 21.18,
-          "importance_score": 16.37,
+          "score": 19.8,
+          "importance_score": 14.1,
           "matched_keywords": [
             "ai",
             "모델"
@@ -92,24 +92,24 @@
           "engagement": null
         },
         {
-          "id": "ee35c457a093a62f93be702b90408a66",
+          "id": "589711807508b3fb56f332b0ae6d5404",
           "index": 4,
-          "title": "[소프트웨이브 2026] SW R&D 우수과제 선정…리벨리온·엘비에스테크 등 장관상",
+          "title": "JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기",
           "title_ko": null,
-          "summary": "국산 인공지능(AI) 반도체를 구동하는 소프트웨어(SW), 휠체어 이용자의 안전한 이동을 돕는 내비게이션 등 올해의 SW 연구개발(R&D) 우수성과 7건이 선정됐다. 2일 과학기술정보통신부와 정보통신기획평가원(IITP)은 서울 삼성동 코엑스에서 '2026년도 SW R&D 우수성과 시상식 및 기술성과 교류회'를 열었다.",
+          "summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다.",
           "summary_ko": null,
-          "url": "https://www.etnews.com/20261202000243",
-          "source": "전자신문 IT",
+          "url": "https://d2.naver.com/helloworld/9583491",
+          "source": "NAVER D2",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-02T17:00:00+09:00",
-          "popularity": 93,
+          "published_at": "2026-12-03T16:45:58+09:00",
+          "popularity": 100,
           "upvotes": 0,
-          "score": 20.22,
-          "importance_score": 15.14,
+          "score": 20.04,
+          "importance_score": 14.09,
           "matched_keywords": [
             "ai",
-            "연구"
+            "모델"
           ],
           "engagement": null
         }
@@ -120,54 +120,58 @@
       "title": "🔥 Trending",
       "items": [
         {
-          "id": "862e26eb43268a4523decdb3118062c0",
+          "id": "356c2ae2722e7f792e7a58f6843d1bf0",
           "index": 5,
-          "title": "eliseorobles/claude-research-guard — Detect & fix silent ML training sabotage, CLAUDE.md/memory drift, and broken eval gates. Includes th",
-          "title_ko": "eliseorobles/claude-research-guard — Detect & fix silent ML training sabotage, CLAUDE.md/memory drift, and broken eval gates. Includes th",
-          "summary": "Detect & fix silent ML training sabotage, CLAUDE.md/memory drift, and broken eval gates. Includes the Claude Code DoNotSabotage skill + offline Python AST checks + Gemini & Codex cross-checks.",
-          "summary_ko": "Detect & fix silent ML training sabotage, CLAUDE.md/memory drift, and broken eval gates.",
-          "url": "https://github.com/eliseorobles/claude-research-guard",
+          "title": "DicSeek/gemlatch — Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antig",
+          "title_ko": "DicSeek/gemlatch — Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antig",
+          "summary": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成…",
+          "summary_ko": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, san…",
+          "url": "https://github.com/DicSeek/gemlatch",
           "source": "GitHub Trending",
           "section": "🔥 Trending",
           "section_id": "trending",
-          "published_at": "2026-11-29T03:01:21+09:00",
-          "popularity": 28,
-          "upvotes": 28,
-          "score": 25.79,
-          "importance_score": 11.79,
+          "published_at": "2026-12-03T12:04:46+09:00",
+          "popularity": 44,
+          "upvotes": 44,
+          "score": 31.39,
+          "importance_score": 15.46,
           "matched_keywords": [
             "ai",
+            "agent",
             "claude",
             "gemini",
+            "mcp"
+          ],
+          "engagement": {
+            "label": "Stars",
+            "value": 44
+          }
+        },
+        {
+          "id": "4113df222bde8421901ee83e559cb999",
+          "index": 6,
+          "title": "NandhaKishorM/sthiti — A training method beyond fine-tuning: models that keep learning in use, with every change checked. A",
+          "title_ko": "NandhaKishorM/sthiti — A training method beyond fine-tuning: models that keep learning in use, with every change checked. A",
+          "summary": "A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.",
+          "summary_ko": "A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.",
+          "url": "https://github.com/NandhaKishorM/sthiti",
+          "source": "GitHub Trending",
+          "section": "🔥 Trending",
+          "section_id": "trending",
+          "published_at": "2026-12-03T03:59:05+09:00",
+          "popularity": 119,
+          "upvotes": 119,
+          "score": 30.76,
+          "importance_score": 16.76,
+          "matched_keywords": [
+            "ai",
+            "fine-tuning",
+            "embedding",
             "training"
           ],
           "engagement": {
             "label": "Stars",
-            "value": 28
-          }
-        },
-        {
-          "id": "29d2157ca1ef7da356309bcb99ad3dc3",
-          "index": 6,
-          "title": "seleniumartifact/t2i-fp8 — T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
-          "title_ko": "seleniumartifact/t2i-fp8 — T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
-          "summary": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
-          "summary_ko": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
-          "url": "https://github.com/seleniumartifact/t2i-fp8",
-          "source": "GitHub Trending",
-          "section": "🔥 Trending",
-          "section_id": "trending",
-          "published_at": "2026-11-30T12:57:32+09:00",
-          "popularity": 279,
-          "upvotes": 279,
-          "score": 24.72,
-          "importance_score": 19.72,
-          "matched_keywords": [
-            "ai"
-          ],
-          "engagement": {
-            "label": "Stars",
-            "value": 279
+            "value": 119
           }
         }
       ]
@@ -177,25 +181,24 @@
       "title": "💬 Community",
       "items": [
         {
-          "id": "fa3491ca1703af66431be2f30c834c7c",
+          "id": "af1ccb1b361c7e051ceacc6f9a709f2b",
           "index": 7,
-          "title": "Inkling 2 Mini 및 GLM-5.4 모델에 적용된 Looped Transformer의 구조를 소형 모델로 직접 학습하고 설명한 연구 소개",
+          "title": "e-means: Meta FAIR가 공개한, k-means의 25 epoch 오차를 10분의 1 epoch로 따라잡는 미니배치 클러스터링 기법에 대한 연구",
           "title_ko": null,
-          "summary": "핵심 요약 Hugging Face의 David Louapre가 Looped transformers 글 (2026년 11월 25일)에서 Inkling 2 Mini와 GLM-5.4가 쓰는 루프 구조를 설명했습니다. 저자는 파라미터 63만~202만 개짜리 트랜스포머를 직접 학습해 그 원리를 시험했습니다. 원문 그림에 쓰인 실행에는 A10G GPU 약 3.5시간이 들었습니다.",
+          "summary": "핵심 요약 Meta FAIR 연구진이 e-means 논문 에서 미니배치와 지수 이동 평균(EMA)으로 중심점을 갱신하는 k-means 학습 방법을 발표했습니다. 임베딩 데이터셋에서 Lloyd k-means가 25 epoch에 도달하는 테스트 오차를 0.7~1.6 epoch 만에 넘었고, GPU에서는 Flash-KMeans 대비 13.4~102.1배 빨랐다고 보고합니다(논문 v2 기준).",
           "summary_ko": null,
-          "url": "https://discuss.pytorch.kr/t/inkling-2-mini-glm-5-4-looped-transformer/12700",
+          "url": "https://discuss.pytorch.kr/t/e-means-meta-fair-k-means-25-epoch-10-1-epoch/12726",
           "source": "PyTorch Korea",
           "section": "💬 Community",
           "section_id": "community",
-          "published_at": "2026-12-02T11:30:34+09:00",
-          "popularity": 98,
+          "published_at": "2026-12-03T20:00:50+09:00",
+          "popularity": 99,
           "upvotes": 0,
-          "score": 22.58,
-          "importance_score": 13.35,
+          "score": 20.62,
+          "importance_score": 15.34,
           "matched_keywords": [
-            "transformer",
-            "연구",
-            "모델"
+            "ai",
+            "연구"
           ],
           "engagement": null
         }
@@ -204,174 +207,177 @@
   ],
   "items": [
     {
-      "id": "551b062c7aa7fffb78a552e902f296c8",
+      "id": "e02c7707b04859291f1b3e7202348027",
       "index": 1,
-      "title": "LoopVGGT: Training-Free Looped Vision Geometry Transformers",
-      "title_ko": "LoopVGGT: Training-Free Looped Vision Geometry Transformers",
-      "summary": "Training-free looped inference with architecture-aware damped updates and cache mechanisms improves geometric predictions of pretrained feed-forward foundation models without retraining or fine-tuning.",
-      "summary_ko": "Training-free looped inference with architecture-aware damped updates and cache mechanisms improves geometric predictions of pretrained feed-forward foundation models without retr…",
-      "url": "https://huggingface.co/papers/2611.38227",
+      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+      "title_ko": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+      "summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and contex…",
+      "summary_ko": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and…",
+      "url": "https://huggingface.co/papers/2612.01618",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-02T09:00:00+09:00",
-      "popularity": 34,
-      "upvotes": 7,
-      "score": 27.92,
-      "importance_score": 13.17,
+      "published_at": "2026-12-03T09:00:00+09:00",
+      "popularity": 110,
+      "upvotes": 47,
+      "score": 28.55,
+      "importance_score": 14.98,
       "matched_keywords": [
         "ai",
         "transformer",
-        "fine-tuning",
+        "multimodal",
         "foundation model",
-        "inference",
         "training"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 7
+        "value": 47
       }
     },
     {
-      "id": "fd875f1e8d29576adedbf95425fe7b2c",
+      "id": "9b3ad16dd82197f277d369e3f91cd99e",
       "index": 2,
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "title_ko": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "summary": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow…",
-      "summary_ko": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and fro…",
-      "url": "https://huggingface.co/papers/2612.02442",
+      "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+      "title_ko": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+      "summary": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the rec…",
+      "summary_ko": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and defor…",
+      "url": "https://huggingface.co/papers/2612.04209",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-02T09:00:00+09:00",
-      "popularity": 295,
-      "upvotes": 135,
-      "score": 26.33,
-      "importance_score": 19.58,
+      "published_at": "2026-12-03T09:00:00+09:00",
+      "popularity": 93739,
+      "upvotes": 11,
+      "score": 28.42,
+      "importance_score": 18.85,
       "matched_keywords": [
         "ai",
-        "agent"
+        "rag",
+        "inference"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 135
+        "value": 11
       }
     },
     {
-      "id": "31893542a6d3aad0b307397879d57ca1",
+      "id": "e88def70d79ee36f35f50df3302a8d65",
       "index": 3,
-      "title": "구글, '셀젬마' 공개…100만회 가상 실험으로 암 치료 후보 발굴",
+      "title": "[CAIO 포럼] 에이전틱 AI 시대, 책임·리더십 중요해진다…운영단 출범·외연 확대 본격화",
       "title_ko": null,
-      "summary": "구글 딥마인드가 약물이나 유전자 변화에 따른 인간 세포의 반응을 예측하는 AI 모델을 공개했다.",
+      "summary": "에이전틱 인공지능(AI) 시대를 맞아 기업 경쟁력을 결정짓는 핵심 요소가 생산성에서 책임과 리더십으로 전환되고 있다는 진단이 나왔다. AI 모델이 점차 고도화되고 인간 질문에 답하는 수준을 넘어 스스로 판단하고 업무를 완수하는 단계로 진화하며 생산성과 지능의 희소성이 낮아질 것이라는 이유에서다.",
       "summary_ko": null,
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218025",
-      "source": "AI Times",
-      "section": "📰 News",
-      "section_id": "news",
-      "published_at": "2026-12-02T18:15:55+09:00",
-      "popularity": 100,
-      "upvotes": 0,
-      "score": 21.18,
-      "importance_score": 16.37,
-      "matched_keywords": [
-        "ai",
-        "모델"
-      ],
-      "engagement": null
-    },
-    {
-      "id": "ee35c457a093a62f93be702b90408a66",
-      "index": 4,
-      "title": "[소프트웨이브 2026] SW R&D 우수과제 선정…리벨리온·엘비에스테크 등 장관상",
-      "title_ko": null,
-      "summary": "국산 인공지능(AI) 반도체를 구동하는 소프트웨어(SW), 휠체어 이용자의 안전한 이동을 돕는 내비게이션 등 올해의 SW 연구개발(R&D) 우수성과 7건이 선정됐다. 2일 과학기술정보통신부와 정보통신기획평가원(IITP)은 서울 삼성동 코엑스에서 '2026년도 SW R&D 우수성과 시상식 및 기술성과 교류회'를 열었다.",
-      "summary_ko": null,
-      "url": "https://www.etnews.com/20261202000243",
+      "url": "https://www.etnews.com/20261203000274",
       "source": "전자신문 IT",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-02T17:00:00+09:00",
-      "popularity": 93,
+      "published_at": "2026-12-03T18:00:00+09:00",
+      "popularity": 95,
       "upvotes": 0,
-      "score": 20.22,
-      "importance_score": 15.14,
+      "score": 19.8,
+      "importance_score": 14.1,
       "matched_keywords": [
         "ai",
-        "연구"
+        "모델"
       ],
       "engagement": null
     },
     {
-      "id": "862e26eb43268a4523decdb3118062c0",
+      "id": "589711807508b3fb56f332b0ae6d5404",
+      "index": 4,
+      "title": "JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기",
+      "title_ko": null,
+      "summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다.",
+      "summary_ko": null,
+      "url": "https://d2.naver.com/helloworld/9583491",
+      "source": "NAVER D2",
+      "section": "📰 News",
+      "section_id": "news",
+      "published_at": "2026-12-03T16:45:58+09:00",
+      "popularity": 100,
+      "upvotes": 0,
+      "score": 20.04,
+      "importance_score": 14.09,
+      "matched_keywords": [
+        "ai",
+        "모델"
+      ],
+      "engagement": null
+    },
+    {
+      "id": "356c2ae2722e7f792e7a58f6843d1bf0",
       "index": 5,
-      "title": "eliseorobles/claude-research-guard — Detect & fix silent ML training sabotage, CLAUDE.md/memory drift, and broken eval gates. Includes th",
-      "title_ko": "eliseorobles/claude-research-guard — Detect & fix silent ML training sabotage, CLAUDE.md/memory drift, and broken eval gates. Includes th",
-      "summary": "Detect & fix silent ML training sabotage, CLAUDE.md/memory drift, and broken eval gates. Includes the Claude Code DoNotSabotage skill + offline Python AST checks + Gemini & Codex cross-checks.",
-      "summary_ko": "Detect & fix silent ML training sabotage, CLAUDE.md/memory drift, and broken eval gates.",
-      "url": "https://github.com/eliseorobles/claude-research-guard",
+      "title": "DicSeek/gemlatch — Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antig",
+      "title_ko": "DicSeek/gemlatch — Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antig",
+      "summary": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成…",
+      "summary_ko": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, san…",
+      "url": "https://github.com/DicSeek/gemlatch",
       "source": "GitHub Trending",
       "section": "🔥 Trending",
       "section_id": "trending",
-      "published_at": "2026-11-29T03:01:21+09:00",
-      "popularity": 28,
-      "upvotes": 28,
-      "score": 25.79,
-      "importance_score": 11.79,
+      "published_at": "2026-12-03T12:04:46+09:00",
+      "popularity": 44,
+      "upvotes": 44,
+      "score": 31.39,
+      "importance_score": 15.46,
       "matched_keywords": [
         "ai",
+        "agent",
         "claude",
         "gemini",
+        "mcp"
+      ],
+      "engagement": {
+        "label": "Stars",
+        "value": 44
+      }
+    },
+    {
+      "id": "4113df222bde8421901ee83e559cb999",
+      "index": 6,
+      "title": "NandhaKishorM/sthiti — A training method beyond fine-tuning: models that keep learning in use, with every change checked. A",
+      "title_ko": "NandhaKishorM/sthiti — A training method beyond fine-tuning: models that keep learning in use, with every change checked. A",
+      "summary": "A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.",
+      "summary_ko": "A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.",
+      "url": "https://github.com/NandhaKishorM/sthiti",
+      "source": "GitHub Trending",
+      "section": "🔥 Trending",
+      "section_id": "trending",
+      "published_at": "2026-12-03T03:59:05+09:00",
+      "popularity": 119,
+      "upvotes": 119,
+      "score": 30.76,
+      "importance_score": 16.76,
+      "matched_keywords": [
+        "ai",
+        "fine-tuning",
+        "embedding",
         "training"
       ],
       "engagement": {
         "label": "Stars",
-        "value": 28
+        "value": 119
       }
     },
     {
-      "id": "29d2157ca1ef7da356309bcb99ad3dc3",
-      "index": 6,
-      "title": "seleniumartifact/t2i-fp8 — T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
-      "title_ko": "seleniumartifact/t2i-fp8 — T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
-      "summary": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
-      "summary_ko": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
-      "url": "https://github.com/seleniumartifact/t2i-fp8",
-      "source": "GitHub Trending",
-      "section": "🔥 Trending",
-      "section_id": "trending",
-      "published_at": "2026-11-30T12:57:32+09:00",
-      "popularity": 279,
-      "upvotes": 279,
-      "score": 24.72,
-      "importance_score": 19.72,
-      "matched_keywords": [
-        "ai"
-      ],
-      "engagement": {
-        "label": "Stars",
-        "value": 279
-      }
-    },
-    {
-      "id": "fa3491ca1703af66431be2f30c834c7c",
+      "id": "af1ccb1b361c7e051ceacc6f9a709f2b",
       "index": 7,
-      "title": "Inkling 2 Mini 및 GLM-5.4 모델에 적용된 Looped Transformer의 구조를 소형 모델로 직접 학습하고 설명한 연구 소개",
+      "title": "e-means: Meta FAIR가 공개한, k-means의 25 epoch 오차를 10분의 1 epoch로 따라잡는 미니배치 클러스터링 기법에 대한 연구",
       "title_ko": null,
-      "summary": "핵심 요약 Hugging Face의 David Louapre가 Looped transformers 글 (2026년 11월 25일)에서 Inkling 2 Mini와 GLM-5.4가 쓰는 루프 구조를 설명했습니다. 저자는 파라미터 63만~202만 개짜리 트랜스포머를 직접 학습해 그 원리를 시험했습니다. 원문 그림에 쓰인 실행에는 A10G GPU 약 3.5시간이 들었습니다.",
+      "summary": "핵심 요약 Meta FAIR 연구진이 e-means 논문 에서 미니배치와 지수 이동 평균(EMA)으로 중심점을 갱신하는 k-means 학습 방법을 발표했습니다. 임베딩 데이터셋에서 Lloyd k-means가 25 epoch에 도달하는 테스트 오차를 0.7~1.6 epoch 만에 넘었고, GPU에서는 Flash-KMeans 대비 13.4~102.1배 빨랐다고 보고합니다(논문 v2 기준).",
       "summary_ko": null,
-      "url": "https://discuss.pytorch.kr/t/inkling-2-mini-glm-5-4-looped-transformer/12700",
+      "url": "https://discuss.pytorch.kr/t/e-means-meta-fair-k-means-25-epoch-10-1-epoch/12726",
       "source": "PyTorch Korea",
       "section": "💬 Community",
       "section_id": "community",
-      "published_at": "2026-12-02T11:30:34+09:00",
-      "popularity": 98,
+      "published_at": "2026-12-03T20:00:50+09:00",
+      "popularity": 99,
       "upvotes": 0,
-      "score": 22.58,
-      "importance_score": 13.35,
+      "score": 20.62,
+      "importance_score": 15.34,
       "matched_keywords": [
-        "transformer",
-        "연구",
-        "모델"
+        "ai",
+        "연구"
       ],
       "engagement": null
     }
