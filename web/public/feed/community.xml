@@ -5,9 +5,45 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:34:20 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:55:00 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>e-means: Meta FAIR가 공개한, k-means의 25 epoch 오차를 10분의 1 epoch로 따라잡는 미니배치 클러스터링 기법에 대한 연구</title>
+      <link>https://discuss.pytorch.kr/t/e-means-meta-fair-k-means-25-epoch-10-1-epoch/12726</link>
+      <description>핵심 요약 Meta FAIR 연구진이 e-means 논문 에서 미니배치와 지수 이동 평균(EMA)으로 중심점을 갱신하는 k-means 학습 방법을 발표했습니다. 임베딩 데이터셋에서 Lloyd k-means가 25 epoch에 도달하는 테스트 오차를 0.7~1.6 epoch 만에 넘었고, GPU에서는 Flash-KMeans 대비 13.4~102.1배 빨랐다고 보고합니다(논문 v2 기준).</description>
+      <pubDate>Thu, 03 Dec 2026 20:00:50 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/e-means-meta-fair-k-means-25-epoch-10-1-epoch/12726">PyTorch Korea</source>
+      <guid isPermaLink="false">af1ccb1b361c7e051ceacc6f9a709f2b</guid>
+    </item>
+    <item>
+      <title>CellGemma: Google DeepMind가 공개한, Gemma 4 E4B 기반 세포 반응 예측 모델</title>
+      <link>https://discuss.pytorch.kr/t/cellgemma-google-deepmind-gemma-4-e4b/12724</link>
+      <description>핵심 요약 Google DeepMind가 세포의 약물, 유전자 반응을 예측하는 모델 CellGemma 를 2026년 12월 1일 Apache 2.0으로 공개했습니다. Gemma 4 E4B의 명령어 튜닝 체크포인트(유효 매개변수 45억 개)를 미세조정(Fine-tuning)한 모델입니다.</description>
+      <pubDate>Thu, 03 Dec 2026 13:00:00 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/cellgemma-google-deepmind-gemma-4-e4b/12724">PyTorch Korea</source>
+      <guid isPermaLink="false">0fe83196c640f54c3c7c3dad51a7d41f</guid>
+    </item>
+    <item>
+      <title>작은 모델 기반의 멀티 에이전트 군집 학습: Qwen3-0.6B 에이전트 4개가 RL로 소통을 배워 성공률 6.6% → 82.3%</title>
+      <link>https://discuss.pytorch.kr/t/qwen3-0-6b-4-rl-6-6-82-3/12671</link>
+      <description>핵심 요약 Hugging Face가 멀티 에이전트 스웜 구축, 학습, 평가 시리즈의 1편 을 공개했습니다. Qwen3-0.6B 하나를 공유하는 에이전트 4개가 강화학습으로 서로 메시지를 주고받는 법을 배우는 실험입니다. 75번의 업데이트 동안 학습 배치의 팀 성공률은 6.6%에서 82.3%로 올랐고, 팀당 생성 토큰은 37.4% 줄었습니다.</description>
+      <pubDate>Thu, 03 Dec 2026 16:30:22 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/qwen3-0-6b-4-rl-6-6-82-3/12671">PyTorch Korea</source>
+      <guid isPermaLink="false">12640ac4b4e166d3fe35eb430ad4dc9f</guid>
+    </item>
+    <item>
+      <title>Motifcode: 국산 오픈 웨이트 모델 Motif-3의 도구 호출 특성에 맞춰 만든 터미널 코딩 에이전트</title>
+      <link>https://discuss.pytorch.kr/t/motifcode-motif-3/12715</link>
+      <description>핵심 요약 Motifcode 는 모티프테크놀로지스의 오픈 웨이트 모델 Motif-3 하나만을 대상으로 도구 호출 복구, 프롬프트 배치, 실패 처리를 설계한 터미널 코딩 에이전트입니다.</description>
+      <pubDate>Thu, 03 Dec 2026 08:30:37 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/motifcode-motif-3/12715">PyTorch Korea</source>
+      <guid isPermaLink="false">599e02a46ffecee250b302a40cfbc702</guid>
+    </item>
     <item>
       <title>Inkling 2 Mini 및 GLM-5.4 모델에 적용된 Looped Transformer의 구조를 소형 모델로 직접 학습하고 설명한 연구 소개</title>
       <link>https://discuss.pytorch.kr/t/inkling-2-mini-glm-5-4-looped-transformer/12700</link>
@@ -421,42 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/sevren-10b-a1b-embla-1-feat-embla-metal/12556">PyTorch Korea</source>
       <guid isPermaLink="false">d80932a08f545ae77c6f901bea0c181f</guid>
-    </item>
-    <item>
-      <title>Qwen, 새로운 구조로 이전보다 토큰과 API 가격을 줄인 2.4T 규모 플래그십 모델 Qwen4-Max 출시 (소형 모델은 가중치 공개 예정)</title>
-      <link>https://discuss.pytorch.kr/t/qwen-api-2-4t-qwen4-max/12557</link>
-      <description>핵심 요약 Qwen 팀이 2026년 11월 16일 Qwen4-Max 발표 글 에서 2.4T 백본(토큰당 활성 71B)과 1M 토큰 컨텍스트를 갖춘 새 플래그십 모델을 출시했습니다. 어텐션, 잔차 연결, 임베딩 세 부분을 새로 설계했습니다.</description>
-      <pubDate>Tue, 17 Nov 2026 19:30:23 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/qwen-api-2-4t-qwen4-max/12557">PyTorch Korea</source>
-      <guid isPermaLink="false">8f2765e8e6e1b0a55166878d5633410c</guid>
-    </item>
-    <item>
-      <title>GPU 한 장에 안 들어가는 GLM-5.3 753B 모델을 DGX Station 2대에 나눠 vLLM으로 서빙하기</title>
-      <link>https://discuss.pytorch.kr/t/gpu-glm-5-3-753b-dgx-station-2-vllm/12537</link>
-      <description>핵심 요약 NVIDIA는 기술 블로그 에서 약 464GB인 GLM-5.3 NVFP4 체크포인트를 GB300 GPU 2장에 나눠 CPU 오프로드 없이 API 하나로 서빙하는 절차를 공개했습니다.</description>
-      <pubDate>Tue, 17 Nov 2026 11:30:45 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/gpu-glm-5-3-753b-dgx-station-2-vllm/12537">PyTorch Korea</source>
-      <guid isPermaLink="false">970bff939c38074d1cdcc7a6e59a07d2</guid>
-    </item>
-    <item>
-      <title>OpenMAIC: 주제나 문서를 AI 교사와 AI 동료 학생이 함께하는 인터랙티브 수업으로 바꿔주는 플랫폼</title>
-      <link>https://discuss.pytorch.kr/t/openmaic-ai-ai/12553</link>
-      <description>핵심 요약 OpenMAIC 은 주제 한 줄이나 PDF 같은 자료를 넣으면 슬라이드, 퀴즈, 인터랙티브 시뮬레이션, 프로젝트 기반 학습(PBL)으로 구성된 수업을 만들고, AI 교사와 AI 동료 학생이 음성과 화이트보드로 그 수업을 진행하는 오픈소스 플랫폼입니다.</description>
-      <pubDate>Tue, 17 Nov 2026 16:30:11 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/openmaic-ai-ai/12553">PyTorch Korea</source>
-      <guid isPermaLink="false">0c4a1f5349e001994a5eb5144bbb2b9c</guid>
-    </item>
-    <item>
-      <title>[2026/11/09 ~ 15] 이번 주에 살펴볼 만한 AI/ML 논문 모음</title>
-      <link>https://discuss.pytorch.kr/t/2026-11-09-15-ai-ml/12522</link>
-      <description>PyTorchKR​ 이번 주 선정된 10편의 논문들을 분석한 결과, 대규모 언어 모델(LLM)과 에이전트(Agent)가 직면한 실질적인 한계를 극복하고 효율성을 극대화하기 위한 3가지 주요 트렌드 를 발견할 수 있었습니다: 에이전트(Agent)의 반복적 자기 개선 및 실행 전 검증 : 일회성 생성에 그치던 기존 방식을 넘어, 피드백을 통해 스스로 문제를 개선하고 안전하게 실행하는 에이전트…</description>
-      <pubDate>Tue, 17 Nov 2026 06:30:32 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/2026-11-09-15-ai-ml/12522">PyTorch Korea</source>
-      <guid isPermaLink="false">a6b1ffd693b03b3219e673ee6e4e316f</guid>
     </item>
   </channel>
 </rss>
