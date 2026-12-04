@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:24:39 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:39:03 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>VLM-Loc: 자연어 설명으로 3D Point Cloud Map에서 위치 찾기</title>
+      <link>https://discuss.pytorch.kr/t/vlm-loc-3d-point-cloud-map/12746</link>
+      <description>“I am locating on top of a road, south of a beige sidewalk, and west of a green pillar.” 논문에 나오는 위치 설명 하나를 짧게 옮긴 문장입니다. 지도를 보면서 이 사람을 찾는다면 어디부터 볼까요? 먼저 초록색 기둥을 찾을 것 같습니다.</description>
+      <pubDate>Fri, 04 Dec 2026 19:36:03 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/vlm-loc-3d-point-cloud-map/12746">PyTorch Korea</source>
+      <guid isPermaLink="false">06bab7378cb5359d284ff2a217cf9209</guid>
+    </item>
     <item>
       <title>AutoFA: NVIDIA가 공개한, 코딩 에이전트로 평가 기록을 읽어 실패 원인을 찾아 탐지기 코드로 남기는 도구 프로젝트 (feat. Failure Taxonomy)</title>
       <link>https://discuss.pytorch.kr/t/autofa-nvidia-feat-failure-taxonomy/12699</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/ecc-claude-code-codex-everything-claude-code/12585">PyTorch Korea</source>
       <guid isPermaLink="false">29d6d59f45556b72c69d3a1bfcf474a3</guid>
-    </item>
-    <item>
-      <title>멀티모달 모델의 비전 인코더(Vision Encoder), 사전 학습보다 전용 파라미터가 중요하다는 통제 실험 연구</title>
-      <link>https://discuss.pytorch.kr/t/vision-encoder/12558</link>
-      <description>핵심 요약 Meta FAIR와 뉴욕대학교(NYU) 연구진의 Unbundling Multimodal Vision Encoding 논문은 멀티모달 언어 모델의 비전 인코더를 다룬 통제 실험 연구입니다. 비전 인코더에 함께 묶여 있는 설계 선택 세 가지(별도 사전 학습, 비전 전용 파라미터, 백본 앞 배치)를 하나씩 분리해 비교했습니다.</description>
-      <pubDate>Wed, 18 Nov 2026 17:00:04 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/vision-encoder/12558">PyTorch Korea</source>
-      <guid isPermaLink="false">439d614ea70c440c7e5b4afe1ffc867c</guid>
     </item>
   </channel>
 </rss>
