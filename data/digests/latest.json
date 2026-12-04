@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T06:57:41.049829+09:00",
+  "generated_at": "2026-12-04T20:24:38.594770+09:00",
   "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
   "item_count": 7,
   "sections": [
@@ -10,57 +10,56 @@
       "title": "📄 Papers",
       "items": [
         {
-          "id": "e02c7707b04859291f1b3e7202348027",
+          "id": "89e8c244c292011b28c315ad9348f5d0",
           "index": 1,
-          "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-          "title_ko": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-          "summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and contex…",
-          "summary_ko": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and…",
-          "url": "https://huggingface.co/papers/2612.01618",
+          "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+          "title_ko": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+          "summary": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning.",
+          "summary_ko": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning.",
+          "url": "https://huggingface.co/papers/2612.06090",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-03T09:00:00+09:00",
-          "popularity": 110,
-          "upvotes": 47,
-          "score": 28.55,
-          "importance_score": 14.98,
+          "published_at": "2026-12-04T09:00:00+09:00",
+          "popularity": 591,
+          "upvotes": 3,
+          "score": 32.62,
+          "importance_score": 23.25,
           "matched_keywords": [
             "ai",
-            "transformer",
-            "multimodal",
+            "reasoning",
             "foundation model",
             "training"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 47
+            "value": 3
           }
         },
         {
-          "id": "9b3ad16dd82197f277d369e3f91cd99e",
+          "id": "173f908ccd833cced8a3569ca66efa8a",
           "index": 2,
-          "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
-          "title_ko": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
-          "summary": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the rec…",
-          "summary_ko": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and defor…",
-          "url": "https://huggingface.co/papers/2612.04209",
+          "title": "TensorLean: Formal Verification of Production GPU Kernels",
+          "title_ko": "TensorLean: Formal Verification of Production GPU Kernels",
+          "summary": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk.",
+          "summary_ko": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk.",
+          "url": "https://huggingface.co/papers/2612.05654",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-03T09:00:00+09:00",
-          "popularity": 93739,
-          "upvotes": 11,
-          "score": 28.42,
-          "importance_score": 18.85,
+          "published_at": "2026-12-04T09:00:00+09:00",
+          "popularity": 199,
+          "upvotes": 10,
+          "score": 28.52,
+          "importance_score": 21.14,
           "matched_keywords": [
             "ai",
-            "rag",
-            "inference"
+            "inference",
+            "training"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 11
+            "value": 10
           }
         }
       ]
@@ -70,23 +69,24 @@
       "title": "📰 News",
       "items": [
         {
-          "id": "e88def70d79ee36f35f50df3302a8d65",
+          "id": "f06612293785cb08e566f6db7eaebd92",
           "index": 3,
-          "title": "[CAIO 포럼] 에이전틱 AI 시대, 책임·리더십 중요해진다…운영단 출범·외연 확대 본격화",
+          "title": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시",
           "title_ko": null,
-          "summary": "에이전틱 인공지능(AI) 시대를 맞아 기업 경쟁력을 결정짓는 핵심 요소가 생산성에서 책임과 리더십으로 전환되고 있다는 진단이 나왔다. AI 모델이 점차 고도화되고 인간 질문에 답하는 수준을 넘어 스스로 판단하고 업무를 완수하는 단계로 진화하며 생산성과 지능의 희소성이 낮아질 것이라는 이유에서다.",
+          "summary": "앤트로픽이 \\'클로드\\'를 활용해 약 90년간 해결되지 않은 수학 난제에 반례를 제시했다.",
           "summary_ko": null,
-          "url": "https://www.etnews.com/20261203000274",
-          "source": "전자신문 IT",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218102",
+          "source": "AI Times",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-03T18:00:00+09:00",
-          "popularity": 95,
+          "published_at": "2026-12-04T17:49:43+09:00",
+          "popularity": 100,
           "upvotes": 0,
-          "score": 19.8,
-          "importance_score": 14.1,
+          "score": 25.46,
+          "importance_score": 18.92,
           "matched_keywords": [
             "ai",
+            "연구",
             "모델"
           ],
           "engagement": null
@@ -102,11 +102,11 @@
           "source": "NAVER D2",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-03T16:45:58+09:00",
+          "published_at": "2026-12-04T14:25:14+09:00",
           "popularity": 100,
           "upvotes": 0,
-          "score": 20.04,
-          "importance_score": 14.09,
+          "score": 21.75,
+          "importance_score": 17.5,
           "matched_keywords": [
             "ai",
             "모델"
@@ -130,11 +130,11 @@
           "source": "GitHub Trending",
           "section": "🔥 Trending",
           "section_id": "trending",
-          "published_at": "2026-12-03T12:04:46+09:00",
-          "popularity": 44,
-          "upvotes": 44,
-          "score": 31.39,
-          "importance_score": 15.46,
+          "published_at": "2026-12-04T19:52:37+09:00",
+          "popularity": 47,
+          "upvotes": 47,
+          "score": 35.44,
+          "importance_score": 23.33,
           "matched_keywords": [
             "ai",
             "agent",
@@ -144,34 +144,32 @@
           ],
           "engagement": {
             "label": "Stars",
-            "value": 44
+            "value": 47
           }
         },
         {
-          "id": "4113df222bde8421901ee83e559cb999",
+          "id": "64be7372f01c36bdef068129aa3156f3",
           "index": 6,
-          "title": "NandhaKishorM/sthiti — A training method beyond fine-tuning: models that keep learning in use, with every change checked. A",
-          "title_ko": "NandhaKishorM/sthiti — A training method beyond fine-tuning: models that keep learning in use, with every change checked. A",
-          "summary": "A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.",
-          "summary_ko": "A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.",
-          "url": "https://github.com/NandhaKishorM/sthiti",
+          "title": "l0K1ngg/how-to-train-your-gpt-zh — How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+          "title_ko": "l0K1ngg/how-to-train-your-gpt-zh — How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+          "summary": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+          "summary_ko": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+          "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
           "source": "GitHub Trending",
           "section": "🔥 Trending",
           "section_id": "trending",
-          "published_at": "2026-12-03T03:59:05+09:00",
-          "popularity": 119,
-          "upvotes": 119,
-          "score": 30.76,
-          "importance_score": 16.76,
+          "published_at": "2026-12-04T17:29:01+09:00",
+          "popularity": 348,
+          "upvotes": 348,
+          "score": 32.88,
+          "importance_score": 29.27,
           "matched_keywords": [
             "ai",
-            "fine-tuning",
-            "embedding",
-            "training"
+            "gpt"
           ],
           "engagement": {
             "label": "Stars",
-            "value": 119
+            "value": 348
           }
         }
       ]
@@ -181,21 +179,21 @@
       "title": "💬 Community",
       "items": [
         {
-          "id": "af1ccb1b361c7e051ceacc6f9a709f2b",
+          "id": "03ddbf9dda1413b6b8628f967c755997",
           "index": 7,
-          "title": "e-means: Meta FAIR가 공개한, k-means의 25 epoch 오차를 10분의 1 epoch로 따라잡는 미니배치 클러스터링 기법에 대한 연구",
+          "title": "AutoFA: NVIDIA가 공개한, 코딩 에이전트로 평가 기록을 읽어 실패 원인을 찾아 탐지기 코드로 남기는 도구 프로젝트 (feat. Failure Taxonomy)",
           "title_ko": null,
-          "summary": "핵심 요약 Meta FAIR 연구진이 e-means 논문 에서 미니배치와 지수 이동 평균(EMA)으로 중심점을 갱신하는 k-means 학습 방법을 발표했습니다. 임베딩 데이터셋에서 Lloyd k-means가 25 epoch에 도달하는 테스트 오차를 0.7~1.6 epoch 만에 넘었고, GPU에서는 Flash-KMeans 대비 13.4~102.1배 빨랐다고 보고합니다(논문 v2 기준).",
+          "summary": "핵심 요약 NVIDIA가 AutoFA 소개 블로그 에서 평가 실행(Evaluation Run)의 실패 기록을 읽고 실패 원인을 설명하는 오픈소스 도구 AutoFA를 공개했습니다. 현재 버전은 0.1.0이며 연구 미리보기(Research Preview) 단계입니다. 두 가지 분석을 함께 씁니다.",
           "summary_ko": null,
-          "url": "https://discuss.pytorch.kr/t/e-means-meta-fair-k-means-25-epoch-10-1-epoch/12726",
+          "url": "https://discuss.pytorch.kr/t/autofa-nvidia-feat-failure-taxonomy/12699",
           "source": "PyTorch Korea",
           "section": "💬 Community",
           "section_id": "community",
-          "published_at": "2026-12-03T20:00:50+09:00",
-          "popularity": 99,
+          "published_at": "2026-12-04T11:30:39+09:00",
+          "popularity": 97,
           "upvotes": 0,
-          "score": 20.62,
-          "importance_score": 15.34,
+          "score": 20.85,
+          "importance_score": 15.99,
           "matched_keywords": [
             "ai",
             "연구"
@@ -207,77 +205,77 @@
   ],
   "items": [
     {
-      "id": "e02c7707b04859291f1b3e7202348027",
+      "id": "89e8c244c292011b28c315ad9348f5d0",
       "index": 1,
-      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-      "title_ko": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-      "summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and contex…",
-      "summary_ko": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and…",
-      "url": "https://huggingface.co/papers/2612.01618",
+      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+      "title_ko": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+      "summary": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning.",
+      "summary_ko": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning.",
+      "url": "https://huggingface.co/papers/2612.06090",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-03T09:00:00+09:00",
-      "popularity": 110,
-      "upvotes": 47,
-      "score": 28.55,
-      "importance_score": 14.98,
+      "published_at": "2026-12-04T09:00:00+09:00",
+      "popularity": 591,
+      "upvotes": 3,
+      "score": 32.62,
+      "importance_score": 23.25,
       "matched_keywords": [
         "ai",
-        "transformer",
-        "multimodal",
+        "reasoning",
         "foundation model",
         "training"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 47
+        "value": 3
       }
     },
     {
-      "id": "9b3ad16dd82197f277d369e3f91cd99e",
+      "id": "173f908ccd833cced8a3569ca66efa8a",
       "index": 2,
-      "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
-      "title_ko": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
-      "summary": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the rec…",
-      "summary_ko": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and defor…",
-      "url": "https://huggingface.co/papers/2612.04209",
+      "title": "TensorLean: Formal Verification of Production GPU Kernels",
+      "title_ko": "TensorLean: Formal Verification of Production GPU Kernels",
+      "summary": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk.",
+      "summary_ko": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk.",
+      "url": "https://huggingface.co/papers/2612.05654",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-03T09:00:00+09:00",
-      "popularity": 93739,
-      "upvotes": 11,
-      "score": 28.42,
-      "importance_score": 18.85,
+      "published_at": "2026-12-04T09:00:00+09:00",
+      "popularity": 199,
+      "upvotes": 10,
+      "score": 28.52,
+      "importance_score": 21.14,
       "matched_keywords": [
         "ai",
-        "rag",
-        "inference"
+        "inference",
+        "training"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 11
+        "value": 10
       }
     },
     {
-      "id": "e88def70d79ee36f35f50df3302a8d65",
+      "id": "f06612293785cb08e566f6db7eaebd92",
       "index": 3,
-      "title": "[CAIO 포럼] 에이전틱 AI 시대, 책임·리더십 중요해진다…운영단 출범·외연 확대 본격화",
+      "title": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시",
       "title_ko": null,
-      "summary": "에이전틱 인공지능(AI) 시대를 맞아 기업 경쟁력을 결정짓는 핵심 요소가 생산성에서 책임과 리더십으로 전환되고 있다는 진단이 나왔다. AI 모델이 점차 고도화되고 인간 질문에 답하는 수준을 넘어 스스로 판단하고 업무를 완수하는 단계로 진화하며 생산성과 지능의 희소성이 낮아질 것이라는 이유에서다.",
+      "summary": "앤트로픽이 \\'클로드\\'를 활용해 약 90년간 해결되지 않은 수학 난제에 반례를 제시했다.",
       "summary_ko": null,
-      "url": "https://www.etnews.com/20261203000274",
-      "source": "전자신문 IT",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218102",
+      "source": "AI Times",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-03T18:00:00+09:00",
-      "popularity": 95,
+      "published_at": "2026-12-04T17:49:43+09:00",
+      "popularity": 100,
       "upvotes": 0,
-      "score": 19.8,
-      "importance_score": 14.1,
+      "score": 25.46,
+      "importance_score": 18.92,
       "matched_keywords": [
         "ai",
+        "연구",
         "모델"
       ],
       "engagement": null
@@ -293,11 +291,11 @@
       "source": "NAVER D2",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-03T16:45:58+09:00",
+      "published_at": "2026-12-04T14:25:14+09:00",
       "popularity": 100,
       "upvotes": 0,
-      "score": 20.04,
-      "importance_score": 14.09,
+      "score": 21.75,
+      "importance_score": 17.5,
       "matched_keywords": [
         "ai",
         "모델"
@@ -315,11 +313,11 @@
       "source": "GitHub Trending",
       "section": "🔥 Trending",
       "section_id": "trending",
-      "published_at": "2026-12-03T12:04:46+09:00",
-      "popularity": 44,
-      "upvotes": 44,
-      "score": 31.39,
-      "importance_score": 15.46,
+      "published_at": "2026-12-04T19:52:37+09:00",
+      "popularity": 47,
+      "upvotes": 47,
+      "score": 35.44,
+      "importance_score": 23.33,
       "matched_keywords": [
         "ai",
         "agent",
@@ -329,52 +327,50 @@
       ],
       "engagement": {
         "label": "Stars",
-        "value": 44
+        "value": 47
       }
     },
     {
-      "id": "4113df222bde8421901ee83e559cb999",
+      "id": "64be7372f01c36bdef068129aa3156f3",
       "index": 6,
-      "title": "NandhaKishorM/sthiti — A training method beyond fine-tuning: models that keep learning in use, with every change checked. A",
-      "title_ko": "NandhaKishorM/sthiti — A training method beyond fine-tuning: models that keep learning in use, with every change checked. A",
-      "summary": "A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.",
-      "summary_ko": "A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.",
-      "url": "https://github.com/NandhaKishorM/sthiti",
+      "title": "l0K1ngg/how-to-train-your-gpt-zh — How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "title_ko": "l0K1ngg/how-to-train-your-gpt-zh — How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "summary": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "summary_ko": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
       "source": "GitHub Trending",
       "section": "🔥 Trending",
       "section_id": "trending",
-      "published_at": "2026-12-03T03:59:05+09:00",
-      "popularity": 119,
-      "upvotes": 119,
-      "score": 30.76,
-      "importance_score": 16.76,
+      "published_at": "2026-12-04T17:29:01+09:00",
+      "popularity": 348,
+      "upvotes": 348,
+      "score": 32.88,
+      "importance_score": 29.27,
       "matched_keywords": [
         "ai",
-        "fine-tuning",
-        "embedding",
-        "training"
+        "gpt"
       ],
       "engagement": {
         "label": "Stars",
-        "value": 119
+        "value": 348
       }
     },
     {
-      "id": "af1ccb1b361c7e051ceacc6f9a709f2b",
+      "id": "03ddbf9dda1413b6b8628f967c755997",
       "index": 7,
-      "title": "e-means: Meta FAIR가 공개한, k-means의 25 epoch 오차를 10분의 1 epoch로 따라잡는 미니배치 클러스터링 기법에 대한 연구",
+      "title": "AutoFA: NVIDIA가 공개한, 코딩 에이전트로 평가 기록을 읽어 실패 원인을 찾아 탐지기 코드로 남기는 도구 프로젝트 (feat. Failure Taxonomy)",
       "title_ko": null,
-      "summary": "핵심 요약 Meta FAIR 연구진이 e-means 논문 에서 미니배치와 지수 이동 평균(EMA)으로 중심점을 갱신하는 k-means 학습 방법을 발표했습니다. 임베딩 데이터셋에서 Lloyd k-means가 25 epoch에 도달하는 테스트 오차를 0.7~1.6 epoch 만에 넘었고, GPU에서는 Flash-KMeans 대비 13.4~102.1배 빨랐다고 보고합니다(논문 v2 기준).",
+      "summary": "핵심 요약 NVIDIA가 AutoFA 소개 블로그 에서 평가 실행(Evaluation Run)의 실패 기록을 읽고 실패 원인을 설명하는 오픈소스 도구 AutoFA를 공개했습니다. 현재 버전은 0.1.0이며 연구 미리보기(Research Preview) 단계입니다. 두 가지 분석을 함께 씁니다.",
       "summary_ko": null,
-      "url": "https://discuss.pytorch.kr/t/e-means-meta-fair-k-means-25-epoch-10-1-epoch/12726",
+      "url": "https://discuss.pytorch.kr/t/autofa-nvidia-feat-failure-taxonomy/12699",
       "source": "PyTorch Korea",
       "section": "💬 Community",
       "section_id": "community",
-      "published_at": "2026-12-03T20:00:50+09:00",
-      "popularity": 99,
+      "published_at": "2026-12-04T11:30:39+09:00",
+      "popularity": 97,
       "upvotes": 0,
-      "score": 20.62,
-      "importance_score": 15.34,
+      "score": 20.85,
+      "importance_score": 15.99,
       "matched_keywords": [
         "ai",
         "연구"
