@@ -5,9 +5,54 @@
     <link>https://sukoji.github.io/teams-news/feed/papers.xml</link>
     <description>📄 Papers — AI research from Hugging Face Daily Papers</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:39:03 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:19:04 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute</title>
+      <link>https://huggingface.co/papers/2612.04874</link>
+      <description>Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion.</description>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.04874">Hugging Face Papers</source>
+      <guid isPermaLink="false">02668dda79f5d16f481fbe68c8db18c7</guid>
+    </item>
+    <item>
+      <title>Diffusion-Based View Synthesis Revisited</title>
+      <link>https://huggingface.co/papers/2612.06207</link>
+      <description>A video diffusion model adapted for novel view synthesis preserves the frozen backbone’s strengths while adding precise camera control, enabling both sparse-view and continuous-tr…</description>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.06207">Hugging Face Papers</source>
+      <guid isPermaLink="false">e00f8289b64e53dceab3679ed23c497a</guid>
+    </item>
+    <item>
+      <title>ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments</title>
+      <link>https://huggingface.co/papers/2612.02599</link>
+      <description>Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world.</description>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.02599">Hugging Face Papers</source>
+      <guid isPermaLink="false">ad8bdefaedf4d4902d76aa78be7f4ca0</guid>
+    </item>
+    <item>
+      <title>Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal</title>
+      <link>https://huggingface.co/papers/2610.10703</link>
+      <description>Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications.</description>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2610.10703">Hugging Face Papers</source>
+      <guid isPermaLink="false">bb1d044708b50bd4f6d5b2c42bebe835</guid>
+    </item>
+    <item>
+      <title>IPE: Inverse Physics Engine for Video</title>
+      <link>https://huggingface.co/papers/2612.06280</link>
+      <description>We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fi…</description>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.06280">Hugging Face Papers</source>
+      <guid isPermaLink="false">954b9b73acda5a2ef6c8d24959bcf05a</guid>
+    </item>
     <item>
       <title>Variable-size Discovery and Representation of Atomic Propositions</title>
       <link>https://huggingface.co/papers/2612.04123</link>
@@ -412,51 +457,6 @@
       <category>papers</category>
       <source url="https://huggingface.co/papers/2612.06314">Hugging Face Papers</source>
       <guid isPermaLink="false">af9ceaec7c2b244b834b70fb62e47284</guid>
-    </item>
-    <item>
-      <title>Predict the Product, Not the Observation: Product-Level World Models for Coding Agents</title>
-      <link>https://huggingface.co/papers/2612.04946</link>
-      <description>World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation.</description>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.04946">Hugging Face Papers</source>
-      <guid isPermaLink="false">df9b53fe6fc2aa90d542ac32720617c0</guid>
-    </item>
-    <item>
-      <title>RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine</title>
-      <link>https://huggingface.co/papers/2612.05501</link>
-      <description>Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degr…</description>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.05501">Hugging Face Papers</source>
-      <guid isPermaLink="false">511864360ad21c3cf91c9347cb310a47</guid>
-    </item>
-    <item>
-      <title>KnowinAgent-for-RoboDojo Technical Report</title>
-      <link>https://huggingface.co/papers/2612.01893</link>
-      <description>A fixed vision-language model embodied agent controls bimanual robot arms through editable Python programs and local contact alignment, achieving high manipulation success without…</description>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.01893">Hugging Face Papers</source>
-      <guid isPermaLink="false">41d63b431a57038554efdd7c73c0a219</guid>
-    </item>
-    <item>
-      <title>Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World</title>
-      <link>https://huggingface.co/papers/2611.41695</link>
-      <description>Dynamics-Claw maintains an event-and-object-aware 4D state graph and uses observation and query loops around a frozen vision-language model to track and answer questions about obj…</description>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2611.41695">Hugging Face Papers</source>
-      <guid isPermaLink="false">751a3f7ae12147205b7d1d2e9e1b8ed2</guid>
-    </item>
-    <item>
-      <title>Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing</title>
-      <link>https://huggingface.co/papers/2612.06310</link>
-      <description>A training-free role-aware acceleration framework reduces computation for video editing by separately optimizing source and target token processing, improving quality-compute trad…</description>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.06310">Hugging Face Papers</source>
-      <guid isPermaLink="false">23262d479b6c42318aa8df1ab7bcc91a</guid>
     </item>
   </channel>
 </rss>
