@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T13:01:47.486784+09:00",
+  "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
+  "item_count": 6,
+  "sections": [
+    {
+      "id": "papers",
+      "title": "📄 Papers",
+      "items": [
+        {
+          "id": "89e8c244c292011b28c315ad9348f5d0",
+          "index": 1,
+          "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+          "title_ko": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+          "summary": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning.",
+          "summary_ko": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning.",
+          "url": "https://huggingface.co/papers/2612.06090",
+          "source": "Hugging Face Papers",
+          "section": "📄 Papers",
+          "section_id": "papers",
+          "published_at": "2026-12-04T09:00:00+09:00",
+          "popularity": 596,
+          "upvotes": 5,
+          "score": 30.0,
+          "importance_score": 18.0,
+          "matched_keywords": [
+            "ai",
+            "reasoning",
+            "foundation model",
+            "training"
+          ],
+          "engagement": {
+            "label": "Upvotes",
+            "value": 5
+          }
+        },
+        {
+          "id": "e78acd7168af371b8cd65a904ba0266a",
+          "index": 2,
+          "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+          "title_ko": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+          "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium.",
+          "summary_ko": "Representations matter.",
+          "url": "https://huggingface.co/papers/2611.40817",
+          "source": "Hugging Face Papers",
+          "section": "📄 Papers",
+          "section_id": "papers",
+          "published_at": "2026-12-04T09:00:00+09:00",
+          "popularity": 101,
+          "upvotes": 20,
+          "score": 25.87,
+          "importance_score": 13.87,
+          "matched_keywords": [
+            "ai",
+            "llm",
+            "agent",
+            "reinforcement learning"
+          ],
+          "engagement": {
+            "label": "Upvotes",
+            "value": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "title": "📰 News",
+      "items": [
+        {
+          "id": "fa24bc79e4caefce1f38cb8b512d62a7",
+          "index": 3,
+          "title": "알리바바, 대형 모델급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개",
+          "title_ko": null,
+          "summary": "알리바바가 일반 노트북에서도 구동할 수 있는 고성능 AI 모델 \\'큐원4-35B-A3B(Qwen4-35B-A3B)\\'를 공개했다.",
+          "summary_ko": null,
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218127",
+          "source": "AI Times",
+          "section": "📰 News",
+          "section_id": "news",
+          "published_at": "2026-12-05T10:59:13+09:00",
+          "popularity": 100,
+          "upvotes": 0,
+          "score": 22.57,
+          "importance_score": 19.15,
+          "matched_keywords": [
+            "ai",
+            "모델"
+          ],
+          "engagement": null
+        },
+        {
+          "id": "24725141e498e2a5aed7901a6d4df3e7",
+          "index": 4,
+          "title": "스스로 길 찾는 AI 로봇견…알프스산맥 10km 완주",
+          "title_ko": null,
+          "summary": "인공지능(AI)을 이용해 스스로 길을 판단하며 알프스산맥의 험준한 산길을 10km 이상 이동한 로봇견이 등장했습니다. 스위스 취리히연방공대와 애플 공동 연구진이 개발한 자율주행 기술 '로암(ROAM)'은 오픈AI의 GPT-4와 강화학습을 기반으로 한 로봇 제어 기술을 결합한 것입니다.",
+          "summary_ko": null,
+          "url": "https://www.etnews.com/20261203000433",
+          "source": "전자신문 IT",
+          "section": "📰 News",
+          "section_id": "news",
+          "published_at": "2026-12-05T06:00:00+09:00",
+          "popularity": 84,
+          "upvotes": 0,
+          "score": 22.94,
+          "importance_score": 15.47,
+          "matched_keywords": [
+            "ai",
+            "gpt",
+            "연구"
+          ],
+          "engagement": null
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "💬 Community",
+      "items": [
+        {
+          "id": "06bab7378cb5359d284ff2a217cf9209",
+          "index": 5,
+          "title": "VLM-Loc: 자연어 설명으로 3D Point Cloud Map에서 위치 찾기",
+          "title_ko": null,
+          "summary": "“I am locating on top of a road, south of a beige sidewalk, and west of a green pillar.” 논문에 나오는 위치 설명 하나를 짧게 옮긴 문장입니다. 지도를 보면서 이 사람을 찾는다면 어디부터 볼까요? 먼저 초록색 기둥을 찾을 것 같습니다.",
+          "summary_ko": null,
+          "url": "https://discuss.pytorch.kr/t/vlm-loc-3d-point-cloud-map/12746",
+          "source": "PyTorch Korea",
+          "section": "💬 Community",
+          "section_id": "community",
+          "published_at": "2026-12-04T19:36:03+09:00",
+          "popularity": 99,
+          "upvotes": 0,
+          "score": 16.27,
+          "importance_score": 12.64,
+          "matched_keywords": [
+            "vlm"
+          ],
+          "engagement": null
+        },
+        {
+          "id": "73f4233468e636540590c3f9e139fc45",
+          "index": 6,
+          "title": "MiniMax M4 출시: 화웨이 Ascend 950DT에서 서빙하는 2.74T 멀티모달 MoE 모델 (가중치는 공개 예정)",
+          "title_ko": null,
+          "summary": "핵심 요약 MiniMax가 총 파라미터 2.74T, 토큰당 활성 파라미터 66B, 컨텍스트 1M 토큰의 네이티브 멀티모달 MoE 모델 MiniMax-M4 를 공개했습니다. 지금은 MiniMax가 직접 서빙하는 MiniMax API (OpenRouter 경유 포함), M Plan, MiniMax Code로만 쓸 수 있습니다. 저장소에는 가중치를 곧 공개한다는 안내와 기술 보고서만 있습니다.",
+          "summary_ko": null,
+          "url": "https://discuss.pytorch.kr/t/minimax-m4-ascend-950dt-2-74t-moe/12743",
+          "source": "PyTorch Korea",
+          "section": "💬 Community",
+          "section_id": "community",
+          "published_at": "2026-12-04T16:00:01+09:00",
+          "popularity": 98,
+          "upvotes": 0,
+          "score": 15.42,
+          "importance_score": 11.04,
+          "matched_keywords": [
+            "모델"
+          ],
+          "engagement": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "89e8c244c292011b28c315ad9348f5d0",
+      "index": 1,
+      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+      "title_ko": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+      "summary": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning.",
+      "summary_ko": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning.",
+      "url": "https://huggingface.co/papers/2612.06090",
+      "source": "Hugging Face Papers",
+      "section": "📄 Papers",
+      "section_id": "papers",
+      "published_at": "2026-12-04T09:00:00+09:00",
+      "popularity": 596,
+      "upvotes": 5,
+      "score": 30.0,
+      "importance_score": 18.0,
+      "matched_keywords": [
+        "ai",
+        "reasoning",
+        "foundation model",
+        "training"
+      ],
+      "engagement": {
+        "label": "Upvotes",
+        "value": 5
+      }
+    },
+    {
+      "id": "e78acd7168af371b8cd65a904ba0266a",
+      "index": 2,
+      "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+      "title_ko": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+      "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium.",
+      "summary_ko": "Representations matter.",
+      "url": "https://huggingface.co/papers/2611.40817",
+      "source": "Hugging Face Papers",
+      "section": "📄 Papers",
+      "section_id": "papers",
+      "published_at": "2026-12-04T09:00:00+09:00",
+      "popularity": 101,
+      "upvotes": 20,
+      "score": 25.87,
+      "importance_score": 13.87,
+      "matched_keywords": [
+        "ai",
+        "llm",
+        "agent",
+        "reinforcement learning"
+      ],
+      "engagement": {
+        "label": "Upvotes",
+        "value": 20
+      }
+    },
+    {
+      "id": "fa24bc79e4caefce1f38cb8b512d62a7",
+      "index": 3,
+      "title": "알리바바, 대형 모델급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개",
+      "title_ko": null,
+      "summary": "알리바바가 일반 노트북에서도 구동할 수 있는 고성능 AI 모델 \\'큐원4-35B-A3B(Qwen4-35B-A3B)\\'를 공개했다.",
+      "summary_ko": null,
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218127",
+      "source": "AI Times",
+      "section": "📰 News",
+      "section_id": "news",
+      "published_at": "2026-12-05T10:59:13+09:00",
+      "popularity": 100,
+      "upvotes": 0,
+      "score": 22.57,
+      "importance_score": 19.15,
+      "matched_keywords": [
+        "ai",
+        "모델"
+      ],
+      "engagement": null
+    },
+    {
+      "id": "24725141e498e2a5aed7901a6d4df3e7",
+      "index": 4,
+      "title": "스스로 길 찾는 AI 로봇견…알프스산맥 10km 완주",
+      "title_ko": null,
+      "summary": "인공지능(AI)을 이용해 스스로 길을 판단하며 알프스산맥의 험준한 산길을 10km 이상 이동한 로봇견이 등장했습니다. 스위스 취리히연방공대와 애플 공동 연구진이 개발한 자율주행 기술 '로암(ROAM)'은 오픈AI의 GPT-4와 강화학습을 기반으로 한 로봇 제어 기술을 결합한 것입니다.",
+      "summary_ko": null,
+      "url": "https://www.etnews.com/20261203000433",
+      "source": "전자신문 IT",
+      "section": "📰 News",
+      "section_id": "news",
+      "published_at": "2026-12-05T06:00:00+09:00",
+      "popularity": 84,
+      "upvotes": 0,
+      "score": 22.94,
+      "importance_score": 15.47,
+      "matched_keywords": [
+        "ai",
+        "gpt",
+        "연구"
+      ],
+      "engagement": null
+    },
+    {
+      "id": "06bab7378cb5359d284ff2a217cf9209",
+      "index": 5,
+      "title": "VLM-Loc: 자연어 설명으로 3D Point Cloud Map에서 위치 찾기",
+      "title_ko": null,
+      "summary": "“I am locating on top of a road, south of a beige sidewalk, and west of a green pillar.” 논문에 나오는 위치 설명 하나를 짧게 옮긴 문장입니다. 지도를 보면서 이 사람을 찾는다면 어디부터 볼까요? 먼저 초록색 기둥을 찾을 것 같습니다.",
+      "summary_ko": null,
+      "url": "https://discuss.pytorch.kr/t/vlm-loc-3d-point-cloud-map/12746",
+      "source": "PyTorch Korea",
+      "section": "💬 Community",
+      "section_id": "community",
+      "published_at": "2026-12-04T19:36:03+09:00",
+      "popularity": 99,
+      "upvotes": 0,
+      "score": 16.27,
+      "importance_score": 12.64,
+      "matched_keywords": [
+        "vlm"
+      ],
+      "engagement": null
+    },
+    {
+      "id": "73f4233468e636540590c3f9e139fc45",
+      "index": 6,
+      "title": "MiniMax M4 출시: 화웨이 Ascend 950DT에서 서빙하는 2.74T 멀티모달 MoE 모델 (가중치는 공개 예정)",
+      "title_ko": null,
+      "summary": "핵심 요약 MiniMax가 총 파라미터 2.74T, 토큰당 활성 파라미터 66B, 컨텍스트 1M 토큰의 네이티브 멀티모달 MoE 모델 MiniMax-M4 를 공개했습니다. 지금은 MiniMax가 직접 서빙하는 MiniMax API (OpenRouter 경유 포함), M Plan, MiniMax Code로만 쓸 수 있습니다. 저장소에는 가중치를 곧 공개한다는 안내와 기술 보고서만 있습니다.",
+      "summary_ko": null,
+      "url": "https://discuss.pytorch.kr/t/minimax-m4-ascend-950dt-2-74t-moe/12743",
+      "source": "PyTorch Korea",
+      "section": "💬 Community",
+      "section_id": "community",
+      "published_at": "2026-12-04T16:00:01+09:00",
+      "popularity": 98,
+      "upvotes": 0,
+      "score": 15.42,
+      "importance_score": 11.04,
+      "matched_keywords": [
+        "모델"
+      ],
+      "engagement": null
+    }
+  ]
+}

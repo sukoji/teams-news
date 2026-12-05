@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T20:24:38.594770+09:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T13:01:47.486784+09:00",
   "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
-  "item_count": 7,
+  "item_count": 6,
   "sections": [
     {
       "id": "papers",
@@ -21,10 +21,10 @@
           "section": "📄 Papers",
           "section_id": "papers",
           "published_at": "2026-12-04T09:00:00+09:00",
-          "popularity": 591,
-          "upvotes": 3,
-          "score": 32.62,
-          "importance_score": 23.25,
+          "popularity": 596,
+          "upvotes": 5,
+          "score": 30.0,
+          "importance_score": 18.0,
           "matched_keywords": [
             "ai",
             "reasoning",
@@ -33,33 +33,34 @@
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 3
+            "value": 5
           }
         },
         {
-          "id": "173f908ccd833cced8a3569ca66efa8a",
+          "id": "e78acd7168af371b8cd65a904ba0266a",
           "index": 2,
-          "title": "TensorLean: Formal Verification of Production GPU Kernels",
-          "title_ko": "TensorLean: Formal Verification of Production GPU Kernels",
-          "summary": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk.",
-          "summary_ko": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk.",
-          "url": "https://huggingface.co/papers/2612.05654",
+          "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+          "title_ko": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+          "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium.",
+          "summary_ko": "Representations matter.",
+          "url": "https://huggingface.co/papers/2611.40817",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
           "published_at": "2026-12-04T09:00:00+09:00",
-          "popularity": 199,
-          "upvotes": 10,
-          "score": 28.52,
-          "importance_score": 21.14,
+          "popularity": 101,
+          "upvotes": 20,
+          "score": 25.87,
+          "importance_score": 13.87,
           "matched_keywords": [
             "ai",
-            "inference",
-            "training"
+            "llm",
+            "agent",
+            "reinforcement learning"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 10
+            "value": 20
           }
         }
       ]
@@ -69,108 +70,49 @@
       "title": "📰 News",
       "items": [
         {
-          "id": "f06612293785cb08e566f6db7eaebd92",
+          "id": "fa24bc79e4caefce1f38cb8b512d62a7",
           "index": 3,
-          "title": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시",
+          "title": "알리바바, 대형 모델급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개",
           "title_ko": null,
-          "summary": "앤트로픽이 \\'클로드\\'를 활용해 약 90년간 해결되지 않은 수학 난제에 반례를 제시했다.",
+          "summary": "알리바바가 일반 노트북에서도 구동할 수 있는 고성능 AI 모델 \\'큐원4-35B-A3B(Qwen4-35B-A3B)\\'를 공개했다.",
           "summary_ko": null,
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218102",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218127",
           "source": "AI Times",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-04T17:49:43+09:00",
+          "published_at": "2026-12-05T10:59:13+09:00",
           "popularity": 100,
           "upvotes": 0,
-          "score": 25.46,
-          "importance_score": 18.92,
+          "score": 22.57,
+          "importance_score": 19.15,
           "matched_keywords": [
             "ai",
-            "연구",
             "모델"
           ],
           "engagement": null
         },
         {
-          "id": "589711807508b3fb56f332b0ae6d5404",
+          "id": "24725141e498e2a5aed7901a6d4df3e7",
           "index": 4,
-          "title": "JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기",
+          "title": "스스로 길 찾는 AI 로봇견…알프스산맥 10km 완주",
           "title_ko": null,
-          "summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다.",
+          "summary": "인공지능(AI)을 이용해 스스로 길을 판단하며 알프스산맥의 험준한 산길을 10km 이상 이동한 로봇견이 등장했습니다. 스위스 취리히연방공대와 애플 공동 연구진이 개발한 자율주행 기술 '로암(ROAM)'은 오픈AI의 GPT-4와 강화학습을 기반으로 한 로봇 제어 기술을 결합한 것입니다.",
           "summary_ko": null,
-          "url": "https://d2.naver.com/helloworld/9583491",
-          "source": "NAVER D2",
+          "url": "https://www.etnews.com/20261203000433",
+          "source": "전자신문 IT",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-04T14:25:14+09:00",
-          "popularity": 100,
+          "published_at": "2026-12-05T06:00:00+09:00",
+          "popularity": 84,
           "upvotes": 0,
-          "score": 21.75,
-          "importance_score": 17.5,
+          "score": 22.94,
+          "importance_score": 15.47,
           "matched_keywords": [
             "ai",
-            "모델"
+            "gpt",
+            "연구"
           ],
           "engagement": null
-        }
-      ]
-    },
-    {
-      "id": "trending",
-      "title": "🔥 Trending",
-      "items": [
-        {
-          "id": "356c2ae2722e7f792e7a58f6843d1bf0",
-          "index": 5,
-          "title": "DicSeek/gemlatch — Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antig",
-          "title_ko": "DicSeek/gemlatch — Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antig",
-          "summary": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成…",
-          "summary_ko": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, san…",
-          "url": "https://github.com/DicSeek/gemlatch",
-          "source": "GitHub Trending",
-          "section": "🔥 Trending",
-          "section_id": "trending",
-          "published_at": "2026-12-04T19:52:37+09:00",
-          "popularity": 47,
-          "upvotes": 47,
-          "score": 35.44,
-          "importance_score": 23.33,
-          "matched_keywords": [
-            "ai",
-            "agent",
-            "claude",
-            "gemini",
-            "mcp"
-          ],
-          "engagement": {
-            "label": "Stars",
-            "value": 47
-          }
-        },
-        {
-          "id": "64be7372f01c36bdef068129aa3156f3",
-          "index": 6,
-          "title": "l0K1ngg/how-to-train-your-gpt-zh — How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-          "title_ko": "l0K1ngg/how-to-train-your-gpt-zh — How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-          "summary": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-          "summary_ko": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-          "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-          "source": "GitHub Trending",
-          "section": "🔥 Trending",
-          "section_id": "trending",
-          "published_at": "2026-12-04T17:29:01+09:00",
-          "popularity": 348,
-          "upvotes": 348,
-          "score": 32.88,
-          "importance_score": 29.27,
-          "matched_keywords": [
-            "ai",
-            "gpt"
-          ],
-          "engagement": {
-            "label": "Stars",
-            "value": 348
-          }
         }
       ]
     },
@@ -179,24 +121,44 @@
       "title": "💬 Community",
       "items": [
         {
-          "id": "03ddbf9dda1413b6b8628f967c755997",
-          "index": 7,
-          "title": "AutoFA: NVIDIA가 공개한, 코딩 에이전트로 평가 기록을 읽어 실패 원인을 찾아 탐지기 코드로 남기는 도구 프로젝트 (feat. Failure Taxonomy)",
+          "id": "06bab7378cb5359d284ff2a217cf9209",
+          "index": 5,
+          "title": "VLM-Loc: 자연어 설명으로 3D Point Cloud Map에서 위치 찾기",
           "title_ko": null,
-          "summary": "핵심 요약 NVIDIA가 AutoFA 소개 블로그 에서 평가 실행(Evaluation Run)의 실패 기록을 읽고 실패 원인을 설명하는 오픈소스 도구 AutoFA를 공개했습니다. 현재 버전은 0.1.0이며 연구 미리보기(Research Preview) 단계입니다. 두 가지 분석을 함께 씁니다.",
+          "summary": "“I am locating on top of a road, south of a beige sidewalk, and west of a green pillar.” 논문에 나오는 위치 설명 하나를 짧게 옮긴 문장입니다. 지도를 보면서 이 사람을 찾는다면 어디부터 볼까요? 먼저 초록색 기둥을 찾을 것 같습니다.",
           "summary_ko": null,
-          "url": "https://discuss.pytorch.kr/t/autofa-nvidia-feat-failure-taxonomy/12699",
+          "url": "https://discuss.pytorch.kr/t/vlm-loc-3d-point-cloud-map/12746",
           "source": "PyTorch Korea",
           "section": "💬 Community",
           "section_id": "community",
-          "published_at": "2026-12-04T11:30:39+09:00",
-          "popularity": 97,
+          "published_at": "2026-12-04T19:36:03+09:00",
+          "popularity": 99,
           "upvotes": 0,
-          "score": 20.85,
-          "importance_score": 15.99,
+          "score": 16.27,
+          "importance_score": 12.64,
           "matched_keywords": [
-            "ai",
-            "연구"
+            "vlm"
+          ],
+          "engagement": null
+        },
+        {
+          "id": "73f4233468e636540590c3f9e139fc45",
+          "index": 6,
+          "title": "MiniMax M4 출시: 화웨이 Ascend 950DT에서 서빙하는 2.74T 멀티모달 MoE 모델 (가중치는 공개 예정)",
+          "title_ko": null,
+          "summary": "핵심 요약 MiniMax가 총 파라미터 2.74T, 토큰당 활성 파라미터 66B, 컨텍스트 1M 토큰의 네이티브 멀티모달 MoE 모델 MiniMax-M4 를 공개했습니다. 지금은 MiniMax가 직접 서빙하는 MiniMax API (OpenRouter 경유 포함), M Plan, MiniMax Code로만 쓸 수 있습니다. 저장소에는 가중치를 곧 공개한다는 안내와 기술 보고서만 있습니다.",
+          "summary_ko": null,
+          "url": "https://discuss.pytorch.kr/t/minimax-m4-ascend-950dt-2-74t-moe/12743",
+          "source": "PyTorch Korea",
+          "section": "💬 Community",
+          "section_id": "community",
+          "published_at": "2026-12-04T16:00:01+09:00",
+          "popularity": 98,
+          "upvotes": 0,
+          "score": 15.42,
+          "importance_score": 11.04,
+          "matched_keywords": [
+            "모델"
           ],
           "engagement": null
         }
@@ -216,10 +178,10 @@
       "section": "📄 Papers",
       "section_id": "papers",
       "published_at": "2026-12-04T09:00:00+09:00",
-      "popularity": 591,
-      "upvotes": 3,
-      "score": 32.62,
-      "importance_score": 23.25,
+      "popularity": 596,
+      "upvotes": 5,
+      "score": 30.0,
+      "importance_score": 18.0,
       "matched_keywords": [
         "ai",
         "reasoning",
@@ -228,152 +190,120 @@
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 3
+        "value": 5
       }
     },
     {
-      "id": "173f908ccd833cced8a3569ca66efa8a",
+      "id": "e78acd7168af371b8cd65a904ba0266a",
       "index": 2,
-      "title": "TensorLean: Formal Verification of Production GPU Kernels",
-      "title_ko": "TensorLean: Formal Verification of Production GPU Kernels",
-      "summary": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk.",
-      "summary_ko": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk.",
-      "url": "https://huggingface.co/papers/2612.05654",
+      "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+      "title_ko": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+      "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium.",
+      "summary_ko": "Representations matter.",
+      "url": "https://huggingface.co/papers/2611.40817",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
       "published_at": "2026-12-04T09:00:00+09:00",
-      "popularity": 199,
-      "upvotes": 10,
-      "score": 28.52,
-      "importance_score": 21.14,
+      "popularity": 101,
+      "upvotes": 20,
+      "score": 25.87,
+      "importance_score": 13.87,
       "matched_keywords": [
         "ai",
-        "inference",
-        "training"
+        "llm",
+        "agent",
+        "reinforcement learning"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 10
+        "value": 20
       }
     },
     {
-      "id": "f06612293785cb08e566f6db7eaebd92",
+      "id": "fa24bc79e4caefce1f38cb8b512d62a7",
       "index": 3,
-      "title": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시",
+      "title": "알리바바, 대형 모델급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개",
       "title_ko": null,
-      "summary": "앤트로픽이 \\'클로드\\'를 활용해 약 90년간 해결되지 않은 수학 난제에 반례를 제시했다.",
+      "summary": "알리바바가 일반 노트북에서도 구동할 수 있는 고성능 AI 모델 \\'큐원4-35B-A3B(Qwen4-35B-A3B)\\'를 공개했다.",
       "summary_ko": null,
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218102",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218127",
       "source": "AI Times",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-04T17:49:43+09:00",
+      "published_at": "2026-12-05T10:59:13+09:00",
       "popularity": 100,
       "upvotes": 0,
-      "score": 25.46,
-      "importance_score": 18.92,
+      "score": 22.57,
+      "importance_score": 19.15,
       "matched_keywords": [
         "ai",
-        "연구",
         "모델"
       ],
       "engagement": null
     },
     {
-      "id": "589711807508b3fb56f332b0ae6d5404",
+      "id": "24725141e498e2a5aed7901a6d4df3e7",
       "index": 4,
-      "title": "JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기",
+      "title": "스스로 길 찾는 AI 로봇견…알프스산맥 10km 완주",
       "title_ko": null,
-      "summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다.",
+      "summary": "인공지능(AI)을 이용해 스스로 길을 판단하며 알프스산맥의 험준한 산길을 10km 이상 이동한 로봇견이 등장했습니다. 스위스 취리히연방공대와 애플 공동 연구진이 개발한 자율주행 기술 '로암(ROAM)'은 오픈AI의 GPT-4와 강화학습을 기반으로 한 로봇 제어 기술을 결합한 것입니다.",
       "summary_ko": null,
-      "url": "https://d2.naver.com/helloworld/9583491",
-      "source": "NAVER D2",
+      "url": "https://www.etnews.com/20261203000433",
+      "source": "전자신문 IT",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-04T14:25:14+09:00",
-      "popularity": 100,
+      "published_at": "2026-12-05T06:00:00+09:00",
+      "popularity": 84,
       "upvotes": 0,
-      "score": 21.75,
-      "importance_score": 17.5,
+      "score": 22.94,
+      "importance_score": 15.47,
       "matched_keywords": [
         "ai",
-        "모델"
+        "gpt",
+        "연구"
       ],
       "engagement": null
     },
     {
-      "id": "356c2ae2722e7f792e7a58f6843d1bf0",
+      "id": "06bab7378cb5359d284ff2a217cf9209",
       "index": 5,
-      "title": "DicSeek/gemlatch — Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antig",
-      "title_ko": "DicSeek/gemlatch — Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antig",
-      "summary": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成…",
-      "summary_ko": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, san…",
-      "url": "https://github.com/DicSeek/gemlatch",
-      "source": "GitHub Trending",
-      "section": "🔥 Trending",
-      "section_id": "trending",
-      "published_at": "2026-12-04T19:52:37+09:00",
-      "popularity": 47,
-      "upvotes": 47,
-      "score": 35.44,
-      "importance_score": 23.33,
-      "matched_keywords": [
-        "ai",
-        "agent",
-        "claude",
-        "gemini",
-        "mcp"
-      ],
-      "engagement": {
-        "label": "Stars",
-        "value": 47
-      }
-    },
-    {
-      "id": "64be7372f01c36bdef068129aa3156f3",
-      "index": 6,
-      "title": "l0K1ngg/how-to-train-your-gpt-zh — How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "title_ko": "l0K1ngg/how-to-train-your-gpt-zh — How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "summary": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "summary_ko": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-      "source": "GitHub Trending",
-      "section": "🔥 Trending",
-      "section_id": "trending",
-      "published_at": "2026-12-04T17:29:01+09:00",
-      "popularity": 348,
-      "upvotes": 348,
-      "score": 32.88,
-      "importance_score": 29.27,
-      "matched_keywords": [
-        "ai",
-        "gpt"
-      ],
-      "engagement": {
-        "label": "Stars",
-        "value": 348
-      }
-    },
-    {
-      "id": "03ddbf9dda1413b6b8628f967c755997",
-      "index": 7,
-      "title": "AutoFA: NVIDIA가 공개한, 코딩 에이전트로 평가 기록을 읽어 실패 원인을 찾아 탐지기 코드로 남기는 도구 프로젝트 (feat. Failure Taxonomy)",
+      "title": "VLM-Loc: 자연어 설명으로 3D Point Cloud Map에서 위치 찾기",
       "title_ko": null,
-      "summary": "핵심 요약 NVIDIA가 AutoFA 소개 블로그 에서 평가 실행(Evaluation Run)의 실패 기록을 읽고 실패 원인을 설명하는 오픈소스 도구 AutoFA를 공개했습니다. 현재 버전은 0.1.0이며 연구 미리보기(Research Preview) 단계입니다. 두 가지 분석을 함께 씁니다.",
+      "summary": "“I am locating on top of a road, south of a beige sidewalk, and west of a green pillar.” 논문에 나오는 위치 설명 하나를 짧게 옮긴 문장입니다. 지도를 보면서 이 사람을 찾는다면 어디부터 볼까요? 먼저 초록색 기둥을 찾을 것 같습니다.",
       "summary_ko": null,
-      "url": "https://discuss.pytorch.kr/t/autofa-nvidia-feat-failure-taxonomy/12699",
+      "url": "https://discuss.pytorch.kr/t/vlm-loc-3d-point-cloud-map/12746",
       "source": "PyTorch Korea",
       "section": "💬 Community",
       "section_id": "community",
-      "published_at": "2026-12-04T11:30:39+09:00",
-      "popularity": 97,
+      "published_at": "2026-12-04T19:36:03+09:00",
+      "popularity": 99,
       "upvotes": 0,
-      "score": 20.85,
-      "importance_score": 15.99,
+      "score": 16.27,
+      "importance_score": 12.64,
       "matched_keywords": [
-        "ai",
-        "연구"
+        "vlm"
+      ],
+      "engagement": null
+    },
+    {
+      "id": "73f4233468e636540590c3f9e139fc45",
+      "index": 6,
+      "title": "MiniMax M4 출시: 화웨이 Ascend 950DT에서 서빙하는 2.74T 멀티모달 MoE 모델 (가중치는 공개 예정)",
+      "title_ko": null,
+      "summary": "핵심 요약 MiniMax가 총 파라미터 2.74T, 토큰당 활성 파라미터 66B, 컨텍스트 1M 토큰의 네이티브 멀티모달 MoE 모델 MiniMax-M4 를 공개했습니다. 지금은 MiniMax가 직접 서빙하는 MiniMax API (OpenRouter 경유 포함), M Plan, MiniMax Code로만 쓸 수 있습니다. 저장소에는 가중치를 곧 공개한다는 안내와 기술 보고서만 있습니다.",
+      "summary_ko": null,
+      "url": "https://discuss.pytorch.kr/t/minimax-m4-ascend-950dt-2-74t-moe/12743",
+      "source": "PyTorch Korea",
+      "section": "💬 Community",
+      "section_id": "community",
+      "published_at": "2026-12-04T16:00:01+09:00",
+      "popularity": 98,
+      "upvotes": 0,
+      "score": 15.42,
+      "importance_score": 11.04,
+      "matched_keywords": [
+        "모델"
       ],
       "engagement": null
     }
