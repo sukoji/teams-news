@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 06 Dec 2026 05:00:23 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:36:52 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>[도구 업데이트] receipts 0.3.0: 문서 속 인용문을 원문과 대조하기</title>
+      <link>https://discuss.pytorch.kr/t/receipts-0-3-0/12749</link>
+      <description>지난 글 에서는 receipts를 한국 공시(DART)에 연결한 이야기를 했습니다. receipts는 에이전트가 쓴 문서의 숫자마다 출처와 다시 계산한 값을 붙이는 Claude Code 스킬입니다. 이번 0.3.0에서는 숫자에 더해 인용문도 원문과 대조합니다.</description>
+      <pubDate>Sun, 06 Dec 2026 09:36:00 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/receipts-0-3-0/12749">PyTorch Korea</source>
+      <guid isPermaLink="false">d4bad5fbea3c642ce1caba225f2783fc</guid>
+    </item>
     <item>
       <title>VLM-Loc: 자연어 설명으로 3D Point Cloud Map에서 위치 찾기</title>
       <link>https://discuss.pytorch.kr/t/vlm-loc-3d-point-cloud-map/12746</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/optimind/12580">PyTorch Korea</source>
       <guid isPermaLink="false">13000f42f8b27d313276251ee3061090</guid>
-    </item>
-    <item>
-      <title>ECC: 계획, 테스트, 리뷰, 기억 절차를 Claude Code와 Codex 등 코딩 에이전트에 설치하는 도구 (이전 Everything Claude Code)</title>
-      <link>https://discuss.pytorch.kr/t/ecc-claude-code-codex-everything-claude-code/12585</link>
-      <description>핵심 요약 ECC 는 PyTorchKR이 2026년 1월에 소개한 Everything Claude Code 의 새 이름입니다. 1월 18일 커밋에는 에이전트 9개, 스킬 7개, 명령 9개가 있었습니다. 지금 main 브랜치에는 에이전트 72개, 스킬 327개, 명령 98개와 훅, 규칙, 메모리, 보안 스캐너가 있고, 이를 설치기로 배포합니다.</description>
-      <pubDate>Thu, 19 Nov 2026 16:30:08 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/ecc-claude-code-codex-everything-claude-code/12585">PyTorch Korea</source>
-      <guid isPermaLink="false">29d6d59f45556b72c69d3a1bfcf474a3</guid>
     </item>
   </channel>
 </rss>
