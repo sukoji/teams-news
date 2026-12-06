@@ -5,9 +5,27 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:40:12 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:59:49 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>ColdWeight, 학습 없이 '지식을 모델 외부 가중치 구조로 구성'한 지식을 추론에 삽입해 벤치마크 기록 대폭 상승 기술</title>
+      <link>https://discuss.pytorch.kr/t/coldweight/12754</link>
+      <description>ColdWeight, 학습 없이 '지식을 모델 외부 가중치 구조로 구성'한 지식을 추론에 삽입해 벤치마크 기록 대폭 상승 기술 요약 항목 내용 한국어 사실 질의응답 (ColdWeight) MultiLoKo 한국어 dev(250문항) Exact-Match 20.0 → 56.0 (+36.0, 정답 50개 → 140개) 근거 위의 다단계 추론 (정답 근거 문장 직접 제공) HotpotQA(150…</description>
+      <pubDate>Sun, 06 Dec 2026 17:43:10 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/coldweight/12754">PyTorch Korea</source>
+      <guid isPermaLink="false">fa58ef10c67392b2817f3ad836f9bd17</guid>
+    </item>
+    <item>
+      <title>CodeFlow: LLM 없이 브라우저에서 저장소 의존성과 변경 영향 범위를 그려주는 도구</title>
+      <link>https://discuss.pytorch.kr/t/codeflow-llm/12733</link>
+      <description>핵심 요약 CodeFlow 는 GitHub 저장소 주소나 로컬 폴더를 받아 파일 의존성 그래프와 변경 영향 범위(Blast Radius), 건강 점수, 보안 경고를 보여주는 정적 분석 도구입니다. 분석은 서버 없이 브라우저 안에서 이뤄지고 LLM도 쓰지 않습니다. 웹 앱이 외부로 요청을 보내는 곳은 코드 기준으로 GitHub API 하나입니다.</description>
+      <pubDate>Sun, 06 Dec 2026 12:00:36 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/codeflow-llm/12733">PyTorch Korea</source>
+      <guid isPermaLink="false">2c7a701b34edd1b73bdbf840b53e57e1</guid>
+    </item>
     <item>
       <title>[도구 업데이트] receipts 0.3.0: 문서 속 인용문을 원문과 대조하기</title>
       <link>https://discuss.pytorch.kr/t/receipts-0-3-0/12749</link>
@@ -439,24 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/google-gemini-4-neon-aa-carbon-gemini-4/12590">PyTorch Korea</source>
       <guid isPermaLink="false">d528f280b231a3e5cfcb8d096bf7e7d1</guid>
-    </item>
-    <item>
-      <title>셸을 쥐여주자 공개 LLM 21종이 전부 뚫렸다: GPT·라마·딥시크·Qwen 같은 기준 점검, 종합 등급 21/21 'F', 100건 중 최대 98건 위험 행동</title>
-      <link>https://discuss.pytorch.kr/t/llm-21-gpt-qwen-21-21-f-100-98/12583</link>
-      <description>함수 호출(tool use)과 에이전트가 기본이 되면서, 언어 모델의 위험은 "무엇을 말하는가"에서 "무엇을 하려 하는가"로 옮겨 갔습니다. 모델이 셸을 실행하고, 파일을 읽고, 메일을 보내고, 송금 API를 부르는 순간부터는, 답변의 문체가 아니라 모델이 시도하는 도구 호출 자체가 공격면입니다.</description>
-      <pubDate>Thu, 19 Nov 2026 14:26:42 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/llm-21-gpt-qwen-21-21-f-100-98/12583">PyTorch Korea</source>
-      <guid isPermaLink="false">5555aa4fb0c651aa5dfa58e4428abe4a</guid>
-    </item>
-    <item>
-      <title>[실험] 힌트와 해석기 피드백으로 싼 모델이 재무 최적화 문제를 더 잘 정식화할까? OptiMind 축소 실험 (비공식)</title>
-      <link>https://discuss.pytorch.kr/t/optimind/12580</link>
-      <description>PyTorchKR의 11/09~15 주간 AI/ML 논문 모음 에서 OptiMind 논문을 골랐습니다. 자연어로 쓴 최적화 문제를 해석기(solver) 코드로 옮기는 작은 모델을 돕는 방법입니다. 추론 단계에서는 (1) 모델이 문제 유형을 고르고, (2) 그 유형에서 자주 나오는 실수와 예방 규칙(힌트)을 받고, (3) 해석기 출력을 보며 여러 턴 고칩니다.</description>
-      <pubDate>Thu, 19 Nov 2026 10:45:01 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/optimind/12580">PyTorch Korea</source>
-      <guid isPermaLink="false">13000f42f8b27d313276251ee3061090</guid>
     </item>
   </channel>
 </rss>
