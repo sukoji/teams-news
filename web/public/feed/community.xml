@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:59:45 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:55:33 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>migrate-to-rust: Google이 공개한 레거시 C++, Python 코드를 unsafe 없는 Rust로 옮기는 에이전트 스킬</title>
+      <link>https://discuss.pytorch.kr/t/migrate-to-rust-google-c-python-unsafe-rust/12731</link>
+      <description>핵심 요약 migrate-to-rust 는 Google이 공식 Agent Skills 저장소에 v1.0.0으로 추가한 스킬입니다. 코딩 에이전트가 C, C++, Fortran, Java, Python, 셸 코드를 #![forbid(unsafe_code)] Rust 크레이트로 옮기도록 3단계 절차를 지시합니다.</description>
+      <pubDate>Tue, 08 Dec 2026 11:30:16 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/migrate-to-rust-google-c-python-unsafe-rust/12731">PyTorch Korea</source>
+      <guid isPermaLink="false">d3f09fa1d43145f7a367b2eb6dd1f1be</guid>
+    </item>
     <item>
       <title>Open PDF Studio: 내장 MCP 서버로 AI 어시스턴트가 도면을 측정하고 표시하는 오픈소스 PDF 편집기</title>
       <link>https://discuss.pytorch.kr/t/open-pdf-studio-mcp-ai-pdf/12734</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/frostbite-ai-cpu-feat-architect-labs/12611">PyTorch Korea</source>
       <guid isPermaLink="false">680e8cfc3ee1348e86f13f1b806c1f4b</guid>
-    </item>
-    <item>
-      <title>Thinking Machines Lab, 32GB Mac에서 돌아가는 루프 트랜스포머 Inkling 2 Mini 공개</title>
-      <link>https://discuss.pytorch.kr/t/thinking-machines-lab-32gb-mac-inkling-2-mini/12612</link>
-      <description>핵심 요약 Thinking Machines Lab이 Inkling 2 Mini 소개 글 에서 총 26.4B, 활성 3.4B 파라미터의 MoE 모델을 Apache 2.0 가중치로 공개했습니다. 가운데 12개 층을 같은 가중치로 세 번 돌리는 루프 트랜스포머이고, 체크포인트는 약 20GB입니다.</description>
-      <pubDate>Mon, 23 Nov 2026 11:30:02 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/thinking-machines-lab-32gb-mac-inkling-2-mini/12612">PyTorch Korea</source>
-      <guid isPermaLink="false">ece61b070f6a2202a122f7f2374509e0</guid>
     </item>
   </channel>
 </rss>
