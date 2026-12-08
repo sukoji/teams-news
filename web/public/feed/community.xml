@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:55:33 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:57:39 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Pixel is All You Need: 텍스트 토큰 없이 픽셀만으로 추론하는 생성 모델에 대한 연구</title>
+      <link>https://discuss.pytorch.kr/t/pixel-is-all-you-need/12776</link>
+      <description>핵심 요약 상하이 교통대학교(Shanghai Jiao Tong University)와 Shanghai Innovation Institute 연구팀의 Pixel is All You Need 논문은 텍스트 토큰, 토크나이저, 텍스트 인코더 없이 픽셀만 입력받고 픽셀만 출력하는 생성 모델을 다룹니다. 연구 질문은 이런 모델이 캔버스 위에 적힌 문제를 읽고 풀 수 있는가입니다.</description>
+      <pubDate>Wed, 09 Dec 2026 08:30:22 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/pixel-is-all-you-need/12776">PyTorch Korea</source>
+      <guid isPermaLink="false">826b9f71d0797d48dcf7a81345c92ca2</guid>
+    </item>
     <item>
       <title>migrate-to-rust: Google이 공개한 레거시 C++, Python 코드를 unsafe 없는 Rust로 옮기는 에이전트 스킬</title>
       <link>https://discuss.pytorch.kr/t/migrate-to-rust-google-c-python-unsafe-rust/12731</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/skill-distill-claude-code-codex/12609">PyTorch Korea</source>
       <guid isPermaLink="false">ade90aa81d5f3f5a5be07dec3f0c61e2</guid>
-    </item>
-    <item>
-      <title>Frostbite: AI가 명령어 집합부터 칩 레이아웃까지 설계한 상호작용 네트 기반 CPU (feat. Architect Labs)</title>
-      <link>https://discuss.pytorch.kr/t/frostbite-ai-cpu-feat-architect-labs/12611</link>
-      <description>핵심 요약 AI로 칩을 설계하는 회사 Architect Labs가 2026년 11월 18일 Frostbite 소개 블로그 에서 상호작용 네트(Interaction Nets) 계산 모델을 그대로 실행하는 범용 CPU를 공개했습니다.</description>
-      <pubDate>Mon, 23 Nov 2026 08:30:12 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/frostbite-ai-cpu-feat-architect-labs/12611">PyTorch Korea</source>
-      <guid isPermaLink="false">680e8cfc3ee1348e86f13f1b806c1f4b</guid>
     </item>
   </channel>
 </rss>
