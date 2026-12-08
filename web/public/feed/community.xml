@@ -5,9 +5,27 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 20:06:40 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:29:40 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Open PDF Studio: 내장 MCP 서버로 AI 어시스턴트가 도면을 측정하고 표시하는 오픈소스 PDF 편집기</title>
+      <link>https://discuss.pytorch.kr/t/open-pdf-studio-mcp-ai-pdf/12734</link>
+      <description>핵심 요약 Open PDF Studio 는 건축과 건설 도면을 검토하는 사람을 위한 무료 PDF 편집기입니다. 데스크톱 앱 안에 MCP 서버가 들어 있어 AI 어시스턴트가 96개 도구로 도면을 열고 측정하고 주석을 달고 저장할 수 있습니다.</description>
+      <pubDate>Tue, 08 Dec 2026 08:30:30 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/open-pdf-studio-mcp-ai-pdf/12734">PyTorch Korea</source>
+      <guid isPermaLink="false">995f1a7e56f9c1cd92522536490f5213</guid>
+    </item>
+    <item>
+      <title>28.4 BLEU만 적었다가 놓친 것 — 《Attention Is All You Need》 표 2로 만든 저널클럽 메모</title>
+      <link>https://discuss.pytorch.kr/t/28-4-bleu-attention-is-all-you-need-2/12769</link>
+      <description>저널클럽 슬라이드에 “Transformer는 28.4 BLEU”라고 적으면 일단 그럴듯합니다. 그런데 발표하다가 “무슨 데이터셋이고, base랑 비교한 숫자인가요?”라는 질문을 받으면 그 한 줄로는 답하기 어렵습니다. 그래서 《Attention Is All You Need》의 표 2를 다시 보고, 숫자와 함께 무엇을 남기면 좋은지 정리해 봤습니다.</description>
+      <pubDate>Tue, 08 Dec 2026 00:51:46 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/28-4-bleu-attention-is-all-you-need-2/12769">PyTorch Korea</source>
+      <guid isPermaLink="false">3e694bab225cc9eb03ab0dcaf169ae29</guid>
+    </item>
     <item>
       <title>TaskView: AI 에이전트가 MCP로 작업을 만들고 갱신하는 자체 호스팅 프로젝트 관리 도구</title>
       <link>https://discuss.pytorch.kr/t/taskview-ai-mcp/12730</link>
@@ -439,24 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/thinking-machines-lab-32gb-mac-inkling-2-mini/12612">PyTorch Korea</source>
       <guid isPermaLink="false">ece61b070f6a2202a122f7f2374509e0</guid>
-    </item>
-    <item>
-      <title>[2026/11/16 ~ 22] 이번 주에 살펴볼 만한 AI/ML 논문 모음</title>
-      <link>https://discuss.pytorch.kr/t/2026-11-16-22-ai-ml/12608</link>
-      <description>[2026/11/16 ~ 22] 이번 주에 살펴볼 만한 AI/ML 논문 모음 PyTorchKR​ 이번 주 선정된 10편의 논문을 살펴본 결과, 다음과 같은 3가지의 주요 트렌드를 확인할 수 있었습니다: 모델 가중치를 넘어선 에이전트 하네스·스킬·환경의 체계적 최적화 : 이번 주에는 모델 자체를 새로 학습하기보다 에이전트를 둘러싼 실행 환경과 하네스, 스킬을 정교하게 진화시켜 품질과 비용을…</description>
-      <pubDate>Mon, 23 Nov 2026 06:30:27 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/2026-11-16-22-ai-ml/12608">PyTorch Korea</source>
-      <guid isPermaLink="false">7ca54fab056afeaed1b1568ef58e3a7e</guid>
-    </item>
-    <item>
-      <title>[도구 업데이트] receipts 0.2.0: 문서 속 숫자를 한국 공시(DART)와 대조하기</title>
-      <link>https://discuss.pytorch.kr/t/receipts-0-2-0-dart/12605</link>
-      <description>지난 글 에서 소개한 receipts는 에이전트가 쓴 문서의 숫자마다 출처와 다시 계산한 값을 붙이는 Claude Code 스킬입니다. 이번 0.2.0에서 한국 공시(DART)를 출처로 쓸 수 있게 했습니다. 한국 기업의 실적을 다룬 글에는 숫자가 섞이기 쉬운 곳이 있습니다.</description>
-      <pubDate>Sun, 22 Nov 2026 20:32:39 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/receipts-0-2-0-dart/12605">PyTorch Korea</source>
-      <guid isPermaLink="false">cfaf32fc67ab21de5b847c73c1ec0ace</guid>
     </item>
   </channel>
 </rss>
