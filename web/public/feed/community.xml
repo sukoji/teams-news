@@ -5,9 +5,54 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:25:56 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:40:58 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Meta, 소형 에이전트 실행 모델 Muse Ember 1.1 출시: AA 지수 36 → 41, 토큰 가격 30% 인하 (12월 15일까지 무료)</title>
+      <link>https://discuss.pytorch.kr/t/meta-muse-ember-1-1-aa-36-41-30-12-15/12784</link>
+      <description>핵심 요약 Meta가 2026년 12월 8일 Muse Ember 1.1 발표 글 에서 소형 실행 모델 Muse Ember의 새 버전을 출시했습니다. Artificial Analysis 종합 지수는 1.0의 36점에서 41점으로 올랐고, 같은 최대 추론 강도(reasoning effort)에서 과제당 비용은 $0.136에서 $0.077로 약 43% 낮아졌습니다.</description>
+      <pubDate>Wed, 09 Dec 2026 14:00:12 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/meta-muse-ember-1-1-aa-36-41-30-12-15/12784">PyTorch Korea</source>
+      <guid isPermaLink="false">8d9f494078c59a664c18f2e95973ddbb</guid>
+    </item>
+    <item>
+      <title>Seedream 5.5 10장 참조 이미지 배치 단가 비교와 GPT Image 2.6 토큰 과금 구조 정리 (2026-12-06)</title>
+      <link>https://discuss.pytorch.kr/t/seedream-5-5-10-gpt-image-2-6-2026-12-06/12782</link>
+      <description>이미지 생성 모델을 프로덕션 추론 파이프라인에 붙일 때, 단순 1장 출력 단가보다 멀티 레퍼런스 입력 과금 구조 와 **고정 과금(Beta) vs 토큰 과금(Standard)**의 차이를 먼저 설계해야 배치 비용 폭증을 막을 수 있습니다.</description>
+      <pubDate>Wed, 09 Dec 2026 12:04:52 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/seedream-5-5-10-gpt-image-2-6-2026-12-06/12782">PyTorch Korea</source>
+      <guid isPermaLink="false">83e3d1d6af2dacc69d1249813116992a</guid>
+    </item>
+    <item>
+      <title>Nano Banana 3 아키텍처와 SDK 3.8.0 실무 분석: 3D 법선·깊이·인스턴스 분할, 레이어 역분해, 한계점 및 원화 예산 시뮬레이션</title>
+      <link>https://discuss.pytorch.kr/t/nano-banana-3-sdk-3-8-0-3d/12791</link>
+      <description>Google DeepMind가 공개한 Nano Banana 3 (공식 API 모델 ID: gemini-nano-banana-3 )는 단순한 생성 화질 경쟁보다 비파괴 편집 자산 생성 과 **프롬프트 제어형 3D 밀집 시각 인지(Promptable Dense Visual Perception)**로 무게중심을 옮긴 모델입니다.</description>
+      <pubDate>Wed, 09 Dec 2026 19:34:17 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/nano-banana-3-sdk-3-8-0-3d/12791">PyTorch Korea</source>
+      <guid isPermaLink="false">0c1f204a4b8f7a2b0395c280cdb4fa67</guid>
+    </item>
+    <item>
+      <title>Formal Papers: Google DeepMind가 AI로 옮긴 논문 2만 5천 편의 Lean 4 형식화 모음 (≠ 사람이 검수한 증명)</title>
+      <link>https://discuss.pytorch.kr/t/formal-papers-google-deepmind-ai-2-5-lean-4/12778</link>
+      <description>핵심 요약 Formal Papers 는 Google DeepMind가 공개한 수학, 컴퓨터과학 논문의 Lean 4 형식화 모음입니다. 2026년 12월 8일 사이트 빌드 기준으로 논문 25,024편이 연도별 저장소 42개에 나뉘어 있고, 모두 공유 라이브러리 PaperLib 위에서 빌드됩니다.</description>
+      <pubDate>Wed, 09 Dec 2026 15:30:58 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/formal-papers-google-deepmind-ai-2-5-lean-4/12778">PyTorch Korea</source>
+      <guid isPermaLink="false">94419f379648fb9b0bcb3f1ebf9e052a</guid>
+    </item>
+    <item>
+      <title>Inkling 2 Mini 하네스 어댑터 6종 공개: 출력 토큰은 14~45% 줄고 정답률 개선은 일부 조건에서만 (feat. Hugging Face, TRL)</title>
+      <link>https://discuss.pytorch.kr/t/inkling-2-mini-6-14-45-feat-hugging-face-trl/12772</link>
+      <description>핵심 요약 Hugging Face 연구진이 2026년 12월 7일 Harness Adapters for All, Now! 블로그 글 을 공개했습니다. Inkling 2 Mini용 하네스 어댑터 6종(pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode, DeepSeek Harness)과 학습 과정에서 얻은 점검 항목을 정리한 글입니다.</description>
+      <pubDate>Wed, 09 Dec 2026 11:30:48 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/inkling-2-mini-6-14-45-feat-hugging-face-trl/12772">PyTorch Korea</source>
+      <guid isPermaLink="false">85a9d3ce1081415cf3289ff61db7f955</guid>
+    </item>
     <item>
       <title>Pixel is All You Need: 텍스트 토큰 없이 픽셀만으로 추론하는 생성 모델에 대한 연구</title>
       <link>https://discuss.pytorch.kr/t/pixel-is-all-you-need/12776</link>
@@ -412,51 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/ai2-robotrack/12634">PyTorch Korea</source>
       <guid isPermaLink="false">1459836c81c80aeac31d99aac17b78eb</guid>
-    </item>
-    <item>
-      <title>Z.ai, 750B 모델의 가운데 28개 층을 두 번 돌리는 루프 트랜스포머 GLM-5.4 출시 (Coding Plan 사용자에게 먼저 제공)</title>
-      <link>https://discuss.pytorch.kr/t/z-ai-750b-28-glm-5-4-coding-plan/12632</link>
-      <description>핵심 요약 Z.ai가 GLM-5.4 소개 블로그 에서 루프 트랜스포머(Loop Transformer) 구조로 만든 첫 플래그십 모델 GLM-5.4를 발표했습니다. 약 750B 규모 GLM-5 베이스 모델의 가운데 28개 층을 같은 가중치로 두 번 돌리며, 처음부터 학습하지 않고 사전 학습된 베이스 모델을 이어 학습해 바꿨습니다.</description>
-      <pubDate>Tue, 24 Nov 2026 16:00:37 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/z-ai-750b-28-glm-5-4-coding-plan/12632">PyTorch Korea</source>
-      <guid isPermaLink="false">1aff4f531403baf1ca194173d9499282</guid>
-    </item>
-    <item>
-      <title>DeepCrossAttention(DCA): 이전 층의 출력을 골라 읽는 잔차 연결로 같은 퍼플렉서티에 최대 3배 빨리 도달하는 기법 소개 (feat. Google)</title>
-      <link>https://discuss.pytorch.kr/t/deepcrossattention-dca-3-feat-google/12635</link>
-      <description>핵심 요약 Google Research가 Supercharging transformer residual connections 블로그 에서 ICML(International Conference on Machine Learning) 2025 논문 DeepCrossAttention(DCA) 을 다시 소개했습니다.</description>
-      <pubDate>Tue, 24 Nov 2026 20:00:16 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/deepcrossattention-dca-3-feat-google/12635">PyTorch Korea</source>
-      <guid isPermaLink="false">3ca87219d37d76fbbc4d57ea107f7272</guid>
-    </item>
-    <item>
-      <title>하네스 기반, RL로 학습한 Qwen3.8-27B LoRA 어댑터 공개: 정확도는 상승하면서 도구 호출 횟수는 감소</title>
-      <link>https://discuss.pytorch.kr/t/rl-qwen3-8-27b-lora/12610</link>
-      <description>핵심 요약 Hugging Face 연구진이 2026년 11월 20일 Introducing harness adapters 블로그 글 을 공개했습니다. 연구진은 Qwen3.8-27B 가중치를 고정한 채, pi, OpenCode, Hermes Agent 하네스마다 LoRA 어댑터를 하나씩 강화학습(RL)으로 학습했습니다.</description>
-      <pubDate>Tue, 24 Nov 2026 11:30:55 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/rl-qwen3-8-27b-lora/12610">PyTorch Korea</source>
-      <guid isPermaLink="false">ce8acb2773748326e5e1b4f7336be9c6</guid>
-    </item>
-    <item>
-      <title>LookAtMyQuant: 텐서마다 압축 손상을 재서, 같은 파일 크기에서 원본에 더 가까운 양자화 모델을 만드는 컴파일러</title>
-      <link>https://discuss.pytorch.kr/t/lookatmyquant/12613</link>
-      <description>핵심 요약 LookAtMyQuant 는 모델의 각 조각(가중치 행렬, 임베딩 행 묶음, KV 캐시)을 하나씩 압축해 원본과의 KL 발산(Kullback-Leibler Divergence)을 잽니다. 그 측정값으로 정해진 크기 안에서 손상 합이 가장 작도록 조각마다 다른 양자화 방식을 고르는 양자화 컴파일러입니다.</description>
-      <pubDate>Tue, 24 Nov 2026 07:30:07 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/lookatmyquant/12613">PyTorch Korea</source>
-      <guid isPermaLink="false">f8d08db2cf4b2a395eab8c2bc62bb26d</guid>
-    </item>
-    <item>
-      <title>skill-distill: Claude Code와 Codex의 성공 세션을 오픈 웨이트 모델이 재현하도록 스킬로 다듬는 루프</title>
-      <link>https://discuss.pytorch.kr/t/skill-distill-claude-code-codex/12609</link>
-      <description>핵심 요약 skill-distill 은 Claude Code나 Codex가 잘 끝낸 세션을, 오픈 웨이트 모델이 같은 작업을 재현할 수 있는 스킬(SKILL.md)로 바꾸는 에이전트 스킬입니다. 선생 에이전트가 스킬을 쓰고, 학생 모델을 깨끗한 시작 상태에서 버전마다 3번 실행한 뒤 기준 결과와 비교해 스킬을 고칩니다. 통과 여부의 최종 판정은 사용자가 합니다.</description>
-      <pubDate>Mon, 23 Nov 2026 15:30:46 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/skill-distill-claude-code-codex/12609">PyTorch Korea</source>
-      <guid isPermaLink="false">ade90aa81d5f3f5a5be07dec3f0c61e2</guid>
     </item>
   </channel>
 </rss>
