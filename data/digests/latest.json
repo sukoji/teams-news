@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T16:59:45.008621+09:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T16:25:55.610687+09:00",
   "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
   "item_count": 7,
   "sections": [
@@ -10,56 +10,56 @@
       "title": "📄 Papers",
       "items": [
         {
-          "id": "8db1544652c4a2908e79e301a5cccb8d",
+          "id": "1dae582495bc772e6ed815bd2506c18f",
           "index": 1,
-          "title": "Nanolize Code with Agents",
-          "title_ko": "Nanolize Code with Agents",
-          "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth.",
-          "summary_ko": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth.",
-          "url": "https://huggingface.co/papers/2612.10354",
+          "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+          "title_ko": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+          "summary": "A benchmark evaluates whether large language model agents can improve working methods so that gains generalize to hidden inputs, revealing that current systems still fall short.",
+          "summary_ko": "A benchmark evaluates whether large language model agents can improve working methods so that gains generalize to hidden inputs, revealing that current systems still fall short.",
+          "url": "https://huggingface.co/papers/2612.12838",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-08T09:00:00+09:00",
-          "popularity": 287,
-          "upvotes": 13,
-          "score": 26.32,
-          "importance_score": 23.66,
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "popularity": 276,
+          "upvotes": 27,
+          "score": 30.32,
+          "importance_score": 23.78,
           "matched_keywords": [
-            "agent"
+            "ai",
+            "agent",
+            "benchmark"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 13
+            "value": 27
           }
         },
         {
-          "id": "085911ed891ea58cc65495321588bc82",
+          "id": "cf31838ae85b33c439132c6d88d4a213",
           "index": 2,
-          "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
-          "title_ko": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
-          "summary": "LongMemOS is a deterministic Rust memory operating system for enterprise AI agents that avoids LLM and learned-embedding inference at write time while maintaining long-horizon memory through encrypted append-only storag…",
-          "summary_ko": "LongMemOS is a deterministic Rust memory operating system for enterprise AI agents that avoids LLM and learned-embedding inference at write time while maintaining long-horizon mem…",
-          "url": "https://huggingface.co/papers/2612.04831",
+          "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+          "title_ko": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+          "summary": "A fully open 27B model is post-trained through benchmark-driven task construction and environment-task recursive self-improvement, achieving strong benchmark performance and faster training and inference while revealing…",
+          "summary_ko": "A fully open 27B model is post-trained through benchmark-driven task construction and environment-task recursive self-improvement, achieving strong benchmark performance and faste…",
+          "url": "https://huggingface.co/papers/2612.09708",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-08T09:00:00+09:00",
-          "popularity": 9,
-          "upvotes": 2,
-          "score": 26.24,
-          "importance_score": 13.58,
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "popularity": 97,
+          "upvotes": 37,
+          "score": 29.21,
+          "importance_score": 20.66,
           "matched_keywords": [
             "ai",
-            "llm",
-            "agent",
-            "rag",
-            "embedding",
-            "inference"
+            "benchmark",
+            "inference",
+            "training"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 2
+            "value": 37
           }
         }
       ]
@@ -69,44 +69,46 @@
       "title": "📰 News",
       "items": [
         {
-          "id": "9765d60c92fb88250701caaa46d8cdae",
+          "id": "53e0e3e1a27cb1839e9fa5d6eff22081",
           "index": 3,
-          "title": "뉴욕타임스, 스페이스X 저작권 침해로 제소…수십억달러 배상 요구",
+          "title": "제조사 떠난 자리에 양판점…日 가전산업의 생존 실험",
           "title_ko": null,
-          "summary": "뉴욕타임스(NYT)가 일론 머스크 CEO의 스페이스X를 상대로 AI 훈련 과정에서 자사 기사를 무단 사용했다며 소송을 제기했다.",
+          "summary": "일본 가전양판점 노지마가 자국 대기업 가전 제조사업을 잇달아 인수하며 새로운 사업 모델 구축에 나섰다. 소니에서 분사한 PC 제조기업 바이오(VAIO)에 이어 히타치 국내외 생활가전 사업까지 품었다. 노지마는 이달 설립한 신설법인 카데노바(KADENOVA)를 통해 히타치의 가전 사업 일체에 대한 인수를 마무리했다.",
           "summary_ko": null,
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218228",
-          "source": "AI Times",
+          "url": "https://www.etnews.com/20261209000076",
+          "source": "전자신문 IT",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-08T16:46:08+09:00",
+          "published_at": "2026-12-09T16:00:00+09:00",
           "popularity": 100,
           "upvotes": 0,
-          "score": 19.95,
-          "importance_score": 19.91,
+          "score": 22.91,
+          "importance_score": 19.82,
           "matched_keywords": [
-            "ai"
+            "ai",
+            "모델"
           ],
           "engagement": null
         },
         {
-          "id": "feb14c3e8e43f1d71ba5b5702ca906f8",
+          "id": "2faf84900dc2f331419bb0a4949b2309",
           "index": 4,
-          "title": "사이버 위협 커지는데…정부, 국가안보실 사이버안보 지원조직 기능 축소",
+          "title": "AI기본법 '용어 정비·최소규제 유지' 가닥…에이전트는 현재 법제로",
           "title_ko": null,
-          "summary": "금융·제조 등 전방위로 보안 위기감이 높아진 가운데 정부가 국가안보실의 사이버안보 실무 지원조직 기능을 축소한 것으로 확인됐다. 인공지능(AI)발 해킹 위협까지 더해지며 각국이 대응력을 강화하는 상황에서 우리나라는 오히려 대응 역량을 약화한 셈이다. 전문가들은 '사이버보안 차르' 논의에 속도를 내는 동시에 이 과정에서 실무 지원조직을 재구축해야 한다고 지적한다.",
+          "summary": "인공지능(AI) 기본법 제도개선 연구반이 현재 법령상 혼재된 용어를 정리하고 범용 AI에 대한 최소규제는 유지하는 정비안 초안을 마련한 것으로 확인됐다. 9일 업계·학계에 따르면 과학기술정보통신부가 이상용 건국대 교수를 의장으로 약 8개월 간 운영한 AI기본법 제도개선 연구반에서 이같은 내용을 논의했다.",
           "summary_ko": null,
-          "url": "https://www.etnews.com/20261208000389",
+          "url": "https://www.etnews.com/20261209000326",
           "source": "전자신문 IT",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-08T16:30:00+09:00",
-          "popularity": 100,
+          "published_at": "2026-12-09T14:27:21+09:00",
+          "popularity": 96,
           "upvotes": 0,
-          "score": 19.9,
-          "importance_score": 19.79,
+          "score": 22.19,
+          "importance_score": 18.78,
           "matched_keywords": [
-            "ai"
+            "ai",
+            "연구"
           ],
           "engagement": null
         }
@@ -117,53 +119,54 @@
       "title": "🔥 Trending",
       "items": [
         {
-          "id": "45a6d0795c3a3adc2804b8445aee4b7a",
-          "index": 5,
-          "title": "chengqing198-lang/paper-ai-detector — HoloCadence-1D · Paper AI Detector (v2.1.0): Content-lexicon-blind 1D symbolic-spectral paper AI det",
-          "title_ko": "chengqing198-lang/paper-ai-detector — HoloCadence-1D · Paper AI Detector (v2.1.0): Content-lexicon-blind 1D symbolic-spectral paper AI det",
-          "summary": "HoloCadence-1D · Paper AI Detector (v2.1.0): Content-lexicon-blind 1D symbolic-spectral paper AI detector, mirror-reflected paragraph-adaptive & Multi-Peak Haar switch localizer, 15-ch IG & optional lexical add-on (Pure…",
-          "summary_ko": "HoloCadence-1D · Paper AI Detector (v2.1.0): Content-lexicon-blind 1D symbolic-spectral paper AI detector, mirror-reflected paragraph-adaptive & Multi-Peak Haar switch localizer,…",
-          "url": "https://github.com/chengqing198-lang/paper-ai-detector",
-          "source": "GitHub Trending",
-          "section": "🔥 Trending",
-          "section_id": "trending",
-          "published_at": "2026-12-08T14:47:26+09:00",
-          "popularity": 198,
-          "upvotes": 198,
-          "score": 34.07,
-          "importance_score": 27.61,
-          "matched_keywords": [
-            "ai",
-            "rag",
-            "paper"
-          ],
-          "engagement": {
-            "label": "Stars",
-            "value": 198
-          }
-        },
-        {
           "id": "b63b51eae1b101e4a6323e37d22290d3",
-          "index": 6,
-          "title": "aporiafox/AI-Xue — 《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
-          "title_ko": "aporiafox/AI-Xue — 《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
-          "summary": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
-          "summary_ko": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+          "index": 5,
+          "title": "aporiafox/AI-Xue — Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interac",
+          "title_ko": "aporiafox/AI-Xue — Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interac",
+          "summary": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol.",
+          "summary_ko": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol.",
           "url": "https://github.com/aporiafox/AI-Xue",
           "source": "GitHub Trending",
           "section": "🔥 Trending",
           "section_id": "trending",
-          "published_at": "2026-12-08T14:02:48+09:00",
-          "popularity": 558,
-          "upvotes": 558,
-          "score": 31.53,
-          "importance_score": 30.91,
+          "published_at": "2026-12-09T15:54:40+09:00",
+          "popularity": 738,
+          "upvotes": 738,
+          "score": 36.01,
+          "importance_score": 32.9,
           "matched_keywords": [
-            "ai"
+            "ai",
+            "llm"
           ],
           "engagement": {
             "label": "Stars",
-            "value": 558
+            "value": 738
+          }
+        },
+        {
+          "id": "985b813e8fe1bcb99c4dc72743809b17",
+          "index": 6,
+          "title": "synvia-corp/Open-Higgsfield — Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seed",
+          "title_ko": "synvia-corp/Open-Higgsfield — Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seed",
+          "summary": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+          "summary_ko": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP.",
+          "url": "https://github.com/synvia-corp/Open-Higgsfield",
+          "source": "GitHub Trending",
+          "section": "🔥 Trending",
+          "section_id": "trending",
+          "published_at": "2026-12-09T16:09:07+09:00",
+          "popularity": 214,
+          "upvotes": 214,
+          "score": 34.74,
+          "importance_score": 28.68,
+          "matched_keywords": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "engagement": {
+            "label": "Stars",
+            "value": 214
           }
         }
       ]
@@ -173,25 +176,26 @@
       "title": "💬 Community",
       "items": [
         {
-          "id": "0adc47d120c7172df5d7717d0df40767",
+          "id": "826b9f71d0797d48dcf7a81345c92ca2",
           "index": 7,
-          "title": "TaskView: AI 에이전트가 MCP로 작업을 만들고 갱신하는 자체 호스팅 프로젝트 관리 도구",
+          "title": "Pixel is All You Need: 텍스트 토큰 없이 픽셀만으로 추론하는 생성 모델에 대한 연구",
           "title_ko": null,
-          "summary": "핵심 요약 TaskView 는 자체 호스팅 프로젝트 관리 도구입니다. Claude Code와 Cursor 같은 AI 어시스턴트가 작업을 직접 만들고 갱신하도록 MCP 서버와 Claude Code 플러그인을 함께 배포합니다. AI 어시스턴트가 할 수 있는 일은 프로젝트와 권한 항목 단위로 제한한 API 토큰이 정하고, 그 권한은 토큰을 만든 사용자의 역할 권한(RBAC)을 넘지 못합니다.",
+          "summary": "핵심 요약 상하이 교통대학교(Shanghai Jiao Tong University)와 Shanghai Innovation Institute 연구팀의 Pixel is All You Need 논문은 텍스트 토큰, 토크나이저, 텍스트 인코더 없이 픽셀만 입력받고 픽셀만 출력하는 생성 모델을 다룹니다. 연구 질문은 이런 모델이 캔버스 위에 적힌 문제를 읽고 풀 수 있는가입니다.",
           "summary_ko": null,
-          "url": "https://discuss.pytorch.kr/t/taskview-ai-mcp/12730",
+          "url": "https://discuss.pytorch.kr/t/pixel-is-all-you-need/12776",
           "source": "PyTorch Korea",
           "section": "💬 Community",
           "section_id": "community",
-          "published_at": "2026-12-07T20:00:41+09:00",
-          "popularity": 95,
+          "published_at": "2026-12-09T08:30:22+09:00",
+          "popularity": 96,
           "upvotes": 0,
-          "score": 21.13,
-          "importance_score": 10.76,
+          "score": 26.95,
+          "importance_score": 16.3,
           "matched_keywords": [
             "ai",
-            "claude",
-            "mcp"
+            "추론",
+            "연구",
+            "모델"
           ],
           "engagement": null
         }
@@ -200,170 +204,174 @@
   ],
   "items": [
     {
-      "id": "8db1544652c4a2908e79e301a5cccb8d",
+      "id": "1dae582495bc772e6ed815bd2506c18f",
       "index": 1,
-      "title": "Nanolize Code with Agents",
-      "title_ko": "Nanolize Code with Agents",
-      "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth.",
-      "summary_ko": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth.",
-      "url": "https://huggingface.co/papers/2612.10354",
+      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "title_ko": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "summary": "A benchmark evaluates whether large language model agents can improve working methods so that gains generalize to hidden inputs, revealing that current systems still fall short.",
+      "summary_ko": "A benchmark evaluates whether large language model agents can improve working methods so that gains generalize to hidden inputs, revealing that current systems still fall short.",
+      "url": "https://huggingface.co/papers/2612.12838",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-08T09:00:00+09:00",
-      "popularity": 287,
-      "upvotes": 13,
-      "score": 26.32,
-      "importance_score": 23.66,
-      "matched_keywords": [
-        "agent"
-      ],
-      "engagement": {
-        "label": "Upvotes",
-        "value": 13
-      }
-    },
-    {
-      "id": "085911ed891ea58cc65495321588bc82",
-      "index": 2,
-      "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
-      "title_ko": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
-      "summary": "LongMemOS is a deterministic Rust memory operating system for enterprise AI agents that avoids LLM and learned-embedding inference at write time while maintaining long-horizon memory through encrypted append-only storag…",
-      "summary_ko": "LongMemOS is a deterministic Rust memory operating system for enterprise AI agents that avoids LLM and learned-embedding inference at write time while maintaining long-horizon mem…",
-      "url": "https://huggingface.co/papers/2612.04831",
-      "source": "Hugging Face Papers",
-      "section": "📄 Papers",
-      "section_id": "papers",
-      "published_at": "2026-12-08T09:00:00+09:00",
-      "popularity": 9,
-      "upvotes": 2,
-      "score": 26.24,
-      "importance_score": 13.58,
+      "published_at": "2026-12-09T09:00:00+09:00",
+      "popularity": 276,
+      "upvotes": 27,
+      "score": 30.32,
+      "importance_score": 23.78,
       "matched_keywords": [
         "ai",
-        "llm",
         "agent",
-        "rag",
-        "embedding",
-        "inference"
+        "benchmark"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 2
+        "value": 27
       }
     },
     {
-      "id": "9765d60c92fb88250701caaa46d8cdae",
-      "index": 3,
-      "title": "뉴욕타임스, 스페이스X 저작권 침해로 제소…수십억달러 배상 요구",
-      "title_ko": null,
-      "summary": "뉴욕타임스(NYT)가 일론 머스크 CEO의 스페이스X를 상대로 AI 훈련 과정에서 자사 기사를 무단 사용했다며 소송을 제기했다.",
-      "summary_ko": null,
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218228",
-      "source": "AI Times",
-      "section": "📰 News",
-      "section_id": "news",
-      "published_at": "2026-12-08T16:46:08+09:00",
-      "popularity": 100,
-      "upvotes": 0,
-      "score": 19.95,
-      "importance_score": 19.91,
+      "id": "cf31838ae85b33c439132c6d88d4a213",
+      "index": 2,
+      "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+      "title_ko": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+      "summary": "A fully open 27B model is post-trained through benchmark-driven task construction and environment-task recursive self-improvement, achieving strong benchmark performance and faster training and inference while revealing…",
+      "summary_ko": "A fully open 27B model is post-trained through benchmark-driven task construction and environment-task recursive self-improvement, achieving strong benchmark performance and faste…",
+      "url": "https://huggingface.co/papers/2612.09708",
+      "source": "Hugging Face Papers",
+      "section": "📄 Papers",
+      "section_id": "papers",
+      "published_at": "2026-12-09T09:00:00+09:00",
+      "popularity": 97,
+      "upvotes": 37,
+      "score": 29.21,
+      "importance_score": 20.66,
       "matched_keywords": [
-        "ai"
+        "ai",
+        "benchmark",
+        "inference",
+        "training"
       ],
-      "engagement": null
+      "engagement": {
+        "label": "Upvotes",
+        "value": 37
+      }
     },
     {
-      "id": "feb14c3e8e43f1d71ba5b5702ca906f8",
-      "index": 4,
-      "title": "사이버 위협 커지는데…정부, 국가안보실 사이버안보 지원조직 기능 축소",
+      "id": "53e0e3e1a27cb1839e9fa5d6eff22081",
+      "index": 3,
+      "title": "제조사 떠난 자리에 양판점…日 가전산업의 생존 실험",
       "title_ko": null,
-      "summary": "금융·제조 등 전방위로 보안 위기감이 높아진 가운데 정부가 국가안보실의 사이버안보 실무 지원조직 기능을 축소한 것으로 확인됐다. 인공지능(AI)발 해킹 위협까지 더해지며 각국이 대응력을 강화하는 상황에서 우리나라는 오히려 대응 역량을 약화한 셈이다. 전문가들은 '사이버보안 차르' 논의에 속도를 내는 동시에 이 과정에서 실무 지원조직을 재구축해야 한다고 지적한다.",
+      "summary": "일본 가전양판점 노지마가 자국 대기업 가전 제조사업을 잇달아 인수하며 새로운 사업 모델 구축에 나섰다. 소니에서 분사한 PC 제조기업 바이오(VAIO)에 이어 히타치 국내외 생활가전 사업까지 품었다. 노지마는 이달 설립한 신설법인 카데노바(KADENOVA)를 통해 히타치의 가전 사업 일체에 대한 인수를 마무리했다.",
       "summary_ko": null,
-      "url": "https://www.etnews.com/20261208000389",
+      "url": "https://www.etnews.com/20261209000076",
       "source": "전자신문 IT",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-08T16:30:00+09:00",
+      "published_at": "2026-12-09T16:00:00+09:00",
       "popularity": 100,
       "upvotes": 0,
-      "score": 19.9,
-      "importance_score": 19.79,
+      "score": 22.91,
+      "importance_score": 19.82,
       "matched_keywords": [
-        "ai"
+        "ai",
+        "모델"
       ],
       "engagement": null
     },
     {
-      "id": "45a6d0795c3a3adc2804b8445aee4b7a",
-      "index": 5,
-      "title": "chengqing198-lang/paper-ai-detector — HoloCadence-1D · Paper AI Detector (v2.1.0): Content-lexicon-blind 1D symbolic-spectral paper AI det",
-      "title_ko": "chengqing198-lang/paper-ai-detector — HoloCadence-1D · Paper AI Detector (v2.1.0): Content-lexicon-blind 1D symbolic-spectral paper AI det",
-      "summary": "HoloCadence-1D · Paper AI Detector (v2.1.0): Content-lexicon-blind 1D symbolic-spectral paper AI detector, mirror-reflected paragraph-adaptive & Multi-Peak Haar switch localizer, 15-ch IG & optional lexical add-on (Pure…",
-      "summary_ko": "HoloCadence-1D · Paper AI Detector (v2.1.0): Content-lexicon-blind 1D symbolic-spectral paper AI detector, mirror-reflected paragraph-adaptive & Multi-Peak Haar switch localizer,…",
-      "url": "https://github.com/chengqing198-lang/paper-ai-detector",
-      "source": "GitHub Trending",
-      "section": "🔥 Trending",
-      "section_id": "trending",
-      "published_at": "2026-12-08T14:47:26+09:00",
-      "popularity": 198,
-      "upvotes": 198,
-      "score": 34.07,
-      "importance_score": 27.61,
+      "id": "2faf84900dc2f331419bb0a4949b2309",
+      "index": 4,
+      "title": "AI기본법 '용어 정비·최소규제 유지' 가닥…에이전트는 현재 법제로",
+      "title_ko": null,
+      "summary": "인공지능(AI) 기본법 제도개선 연구반이 현재 법령상 혼재된 용어를 정리하고 범용 AI에 대한 최소규제는 유지하는 정비안 초안을 마련한 것으로 확인됐다. 9일 업계·학계에 따르면 과학기술정보통신부가 이상용 건국대 교수를 의장으로 약 8개월 간 운영한 AI기본법 제도개선 연구반에서 이같은 내용을 논의했다.",
+      "summary_ko": null,
+      "url": "https://www.etnews.com/20261209000326",
+      "source": "전자신문 IT",
+      "section": "📰 News",
+      "section_id": "news",
+      "published_at": "2026-12-09T14:27:21+09:00",
+      "popularity": 96,
+      "upvotes": 0,
+      "score": 22.19,
+      "importance_score": 18.78,
       "matched_keywords": [
         "ai",
-        "rag",
-        "paper"
+        "연구"
       ],
-      "engagement": {
-        "label": "Stars",
-        "value": 198
-      }
+      "engagement": null
     },
     {
       "id": "b63b51eae1b101e4a6323e37d22290d3",
-      "index": 6,
-      "title": "aporiafox/AI-Xue — 《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
-      "title_ko": "aporiafox/AI-Xue — 《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
-      "summary": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
-      "summary_ko": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+      "index": 5,
+      "title": "aporiafox/AI-Xue — Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interac",
+      "title_ko": "aporiafox/AI-Xue — Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interac",
+      "summary": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol.",
+      "summary_ko": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol.",
       "url": "https://github.com/aporiafox/AI-Xue",
       "source": "GitHub Trending",
       "section": "🔥 Trending",
       "section_id": "trending",
-      "published_at": "2026-12-08T14:02:48+09:00",
-      "popularity": 558,
-      "upvotes": 558,
-      "score": 31.53,
-      "importance_score": 30.91,
+      "published_at": "2026-12-09T15:54:40+09:00",
+      "popularity": 738,
+      "upvotes": 738,
+      "score": 36.01,
+      "importance_score": 32.9,
       "matched_keywords": [
-        "ai"
+        "ai",
+        "llm"
       ],
       "engagement": {
         "label": "Stars",
-        "value": 558
+        "value": 738
       }
     },
     {
-      "id": "0adc47d120c7172df5d7717d0df40767",
+      "id": "985b813e8fe1bcb99c4dc72743809b17",
+      "index": 6,
+      "title": "synvia-corp/Open-Higgsfield — Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seed",
+      "title_ko": "synvia-corp/Open-Higgsfield — Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seed",
+      "summary": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+      "summary_ko": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP.",
+      "url": "https://github.com/synvia-corp/Open-Higgsfield",
+      "source": "GitHub Trending",
+      "section": "🔥 Trending",
+      "section_id": "trending",
+      "published_at": "2026-12-09T16:09:07+09:00",
+      "popularity": 214,
+      "upvotes": 214,
+      "score": 34.74,
+      "importance_score": 28.68,
+      "matched_keywords": [
+        "ai",
+        "agent",
+        "mcp"
+      ],
+      "engagement": {
+        "label": "Stars",
+        "value": 214
+      }
+    },
+    {
+      "id": "826b9f71d0797d48dcf7a81345c92ca2",
       "index": 7,
-      "title": "TaskView: AI 에이전트가 MCP로 작업을 만들고 갱신하는 자체 호스팅 프로젝트 관리 도구",
+      "title": "Pixel is All You Need: 텍스트 토큰 없이 픽셀만으로 추론하는 생성 모델에 대한 연구",
       "title_ko": null,
-      "summary": "핵심 요약 TaskView 는 자체 호스팅 프로젝트 관리 도구입니다. Claude Code와 Cursor 같은 AI 어시스턴트가 작업을 직접 만들고 갱신하도록 MCP 서버와 Claude Code 플러그인을 함께 배포합니다. AI 어시스턴트가 할 수 있는 일은 프로젝트와 권한 항목 단위로 제한한 API 토큰이 정하고, 그 권한은 토큰을 만든 사용자의 역할 권한(RBAC)을 넘지 못합니다.",
+      "summary": "핵심 요약 상하이 교통대학교(Shanghai Jiao Tong University)와 Shanghai Innovation Institute 연구팀의 Pixel is All You Need 논문은 텍스트 토큰, 토크나이저, 텍스트 인코더 없이 픽셀만 입력받고 픽셀만 출력하는 생성 모델을 다룹니다. 연구 질문은 이런 모델이 캔버스 위에 적힌 문제를 읽고 풀 수 있는가입니다.",
       "summary_ko": null,
-      "url": "https://discuss.pytorch.kr/t/taskview-ai-mcp/12730",
+      "url": "https://discuss.pytorch.kr/t/pixel-is-all-you-need/12776",
       "source": "PyTorch Korea",
       "section": "💬 Community",
       "section_id": "community",
-      "published_at": "2026-12-07T20:00:41+09:00",
-      "popularity": 95,
+      "published_at": "2026-12-09T08:30:22+09:00",
+      "popularity": 96,
       "upvotes": 0,
-      "score": 21.13,
-      "importance_score": 10.76,
+      "score": 26.95,
+      "importance_score": 16.3,
       "matched_keywords": [
         "ai",
-        "claude",
-        "mcp"
+        "추론",
+        "연구",
+        "모델"
       ],
       "engagement": null
     }
