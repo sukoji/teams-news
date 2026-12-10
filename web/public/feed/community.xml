@@ -5,9 +5,36 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 19:40:58 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:20:43 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>OpenResearch: Claude Code와 Codex가 논문 조사부터 GPU 실험까지 이어가게 하는 로컬 연구 하네스</title>
+      <link>https://discuss.pytorch.kr/t/openresearch-claude-code-codex-gpu/12777</link>
+      <description>핵심 요약 OpenResearch 는 논문을 찾고 토론하는 연구 플랫폼 alphaXiv가 만든 데스크톱 앱과 orx CLI입니다. 이미 쓰고 있는 Claude Code, Codex, OpenCode, Cursor, Google Antigravity에 논문 검색, 실험 기록, 원격 컴퓨트 실행을 붙여 연구 에이전트로 쓰게 합니다. 프로젝트는 로컬 Git 저장소이고, 실험 하나가 브랜치 하나입…</description>
+      <pubDate>Thu, 10 Dec 2026 08:30:29 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/openresearch-claude-code-codex-gpu/12777">PyTorch Korea</source>
+      <guid isPermaLink="false">73b3c010babc16f16e0b1ba3dcbcb3b0</guid>
+    </item>
+    <item>
+      <title>Claude Code에서 한글(HWP·HWPX) 표를 JSON으로 꺼내는 도구를 만들었습니다</title>
+      <link>https://discuss.pytorch.kr/t/claude-code-hwp-hwpx-json/12794</link>
+      <description>안녕하세요. 한글 문서에서 표를 복사해 다시 정리하는 분들을 위해 hwp-markdown-mcp를 공개했습니다. Claude Code나 Claude Desktop에서 “이 보고서의 표만 JSON으로 뽑아줘”라고 요청할 수 있습니다.</description>
+      <pubDate>Thu, 10 Dec 2026 01:33:07 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/claude-code-hwp-hwpx-json/12794">PyTorch Korea</source>
+      <guid isPermaLink="false">5963906066d47a3c222634e5b6065b72</guid>
+    </item>
+    <item>
+      <title>OpenAI가 공유한 .NET 취약점 NemesIIS 대응 사례: Codex로 Exchange, SharePoint 위험 확인</title>
+      <link>https://discuss.pytorch.kr/t/openai-net-nemesiis-codex-exchange-sharepoint/12785</link>
+      <description>핵심 요약 OpenAI는 2026년 12월 8일 Scaling a coordinated response to critical vulnerabilities 글을 냈습니다. .NET Framework 원격 코드 실행 취약점 NemesIIS의 공동 대응 과정을 공유한 글입니다. 발견은 Searchlight Cyber 의 Adam Kues가 Codex와 Daybreak 모델을 써서 했습니다.</description>
+      <pubDate>Wed, 09 Dec 2026 20:00:37 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/openai-net-nemesiis-codex-exchange-sharepoint/12785">PyTorch Korea</source>
+      <guid isPermaLink="false">98de997c7385939c62efde7fd6cdf2e3</guid>
+    </item>
     <item>
       <title>Meta, 소형 에이전트 실행 모델 Muse Ember 1.1 출시: AA 지수 36 → 41, 토큰 가격 30% 인하 (12월 15일까지 무료)</title>
       <link>https://discuss.pytorch.kr/t/meta-muse-ember-1-1-aa-36-41-30-12-15/12784</link>
@@ -430,33 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/mbzuai-llm-29b-pan-2/12642">PyTorch Korea</source>
       <guid isPermaLink="false">5981aa708c5933dbaeb085f4c4e0e980</guid>
-    </item>
-    <item>
-      <title>vLLM-GR 공개: 생성형 추천 모델의 넓은 빔 서치를 요청 하나로 처리하는 vLLM 확장 소개</title>
-      <link>https://discuss.pytorch.kr/t/vllm-gr-vllm/12648</link>
-      <description>핵심 요약 vLLM 프로젝트가 발표 글 에서 생성형 추천 모델용 서빙 확장 vLLM-GR 0.30.0을 공개했습니다. 사용자 이력 하나로 빔 서치 전체를 한 요청 안에서 실행하고, 후보 아이템 ID와 점수를 한 번에 돌려줍니다. 현재 지원 모델은 Kuaishou의 OneRec-1.7B 하나입니다.</description>
-      <pubDate>Wed, 25 Nov 2026 15:30:12 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/vllm-gr-vllm/12648">PyTorch Korea</source>
-      <guid isPermaLink="false">ca4814c2def0aa1b102b9e98a1f9162c</guid>
-    </item>
-    <item>
-      <title>Cohere가 정리한 기업 AI 준비도 진단: 7개 영역 체크리스트와 자가진단표</title>
-      <link>https://discuss.pytorch.kr/t/cohere-ai-7/12633</link>
-      <description>핵심 요약 Cohere는 2026년 11월 23일 AI 준비도 진단 가이드 를 블로그에 올렸습니다. 기업이 AI 도입 전에 점검할 7개 영역마다 0~5점의 자가 점수를 매기는 체크리스트입니다. 7개 영역은 전략과 리더십, 기술 인력, 기술과 인프라, 거버넌스와 위험 관리, 데이터, 조직 변화, 유스케이스 발굴입니다.</description>
-      <pubDate>Wed, 25 Nov 2026 12:00:33 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/cohere-ai-7/12633">PyTorch Korea</source>
-      <guid isPermaLink="false">1593d05cc2dd780c7016fbbfadf72af9</guid>
-    </item>
-    <item>
-      <title>Ai2, 실제 로봇 조작 영상용 포인트 추적 벤치마크와 시뮬레이션 학습 데이터 RoboTrack 공개</title>
-      <link>https://discuss.pytorch.kr/t/ai2-robotrack/12634</link>
-      <description>핵심 요약 Ai2가 실제 로봇 조작 영상용 포인트 추적 벤치마크 RoboTrack-Bench(영상 307개, 사람이 검증한 궤적 2,522개)와 시뮬레이션 학습 데이터 RoboTrack-15M을 GitHub 저장소 와 함께 공개했습니다.</description>
-      <pubDate>Wed, 25 Nov 2026 08:30:26 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/ai2-robotrack/12634">PyTorch Korea</source>
-      <guid isPermaLink="false">1459836c81c80aeac31d99aac17b78eb</guid>
     </item>
   </channel>
 </rss>
