@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T20:00:20.540516+09:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T20:53:46.595081+09:00",
   "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
   "item_count": 7,
   "sections": [
@@ -10,58 +10,55 @@
       "title": "📄 Papers",
       "items": [
         {
-          "id": "c3587467e658963ecc3213663fa02227",
+          "id": "bb9645338af05a83746bc9f720590dad",
           "index": 1,
-          "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
-          "title_ko": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
-          "summary": "A benchmark of 31 vision-language models on facial and physiological cues shows that physiological state estimation fails while a modified 2B VLM with skin-color averaging and frame comparison improves heart rate, respi…",
-          "summary_ko": "A benchmark of 31 vision-language models on facial and physiological cues shows that physiological state estimation fails while a modified 2B VLM with skin-color averaging and fra…",
-          "url": "https://huggingface.co/papers/2612.13820",
+          "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+          "title_ko": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+          "summary": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
+          "summary_ko": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editin…",
+          "url": "https://huggingface.co/papers/2612.17346",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-10T09:00:00+09:00",
-          "popularity": 245,
-          "upvotes": 109,
-          "score": 31.22,
-          "importance_score": 21.93,
+          "published_at": "2026-12-11T09:00:00+09:00",
+          "popularity": 197,
+          "upvotes": 25,
+          "score": 30.39,
+          "importance_score": 20.91,
           "matched_keywords": [
             "ai",
-            "rag",
-            "vlm",
-            "benchmark"
-          ],
-          "engagement": {
-            "label": "Upvotes",
-            "value": 109
-          }
-        },
-        {
-          "id": "669fc5bd0ac596c5a2f3aef2c1289a44",
-          "index": 2,
-          "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
-          "title_ko": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
-          "summary": "Kairos 3.2 is a steerability-focused world-action foundation model pretrained on 200K hours of egocentric data, using hierarchical instructions, latent action representations, and a nested mixture-of-transformers archit…",
-          "summary_ko": "Kairos 3.2 is a steerability-focused world-action foundation model pretrained on 200K hours of egocentric data, using hierarchical instructions, latent action representations, and…",
-          "url": "https://huggingface.co/papers/2612.00978",
-          "source": "Hugging Face Papers",
-          "section": "📄 Papers",
-          "section_id": "papers",
-          "published_at": "2026-12-10T09:00:00+09:00",
-          "popularity": 85,
-          "upvotes": 24,
-          "score": 30.07,
-          "importance_score": 18.78,
-          "matched_keywords": [
-            "ai",
-            "agent",
-            "transformer",
-            "foundation model",
+            "fine-tuning",
+            "diffusion",
             "training"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 24
+            "value": 25
+          }
+        },
+        {
+          "id": "538a541f520c20f8cc1dc16cb88808ef",
+          "index": 2,
+          "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+          "title_ko": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+          "summary": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse…",
+          "summary_ko": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by P…",
+          "url": "https://huggingface.co/papers/2612.13730",
+          "source": "Hugging Face Papers",
+          "section": "📄 Papers",
+          "section_id": "papers",
+          "published_at": "2026-12-11T09:00:00+09:00",
+          "popularity": 19808,
+          "upvotes": 14,
+          "score": 28.52,
+          "importance_score": 23.04,
+          "matched_keywords": [
+            "transformer",
+            "fine-tuning"
+          ],
+          "engagement": {
+            "label": "Upvotes",
+            "value": 14
           }
         }
       ]
@@ -71,46 +68,44 @@
       "title": "📰 News",
       "items": [
         {
-          "id": "7723f81d2572d31c1b129d9df601e4ed",
+          "id": "bfc0cffb21075859b5f70b496473608b",
           "index": 3,
-          "title": "“경찰에 신고하지 않을게”…8명 살해 캐나다 총기난사범, 챗GPT와 대화 “범행 부추겨”",
+          "title": "메타 뮤즈, 국내 출시 하루만에 피클 맹추격...27만 일간 사용자 확보",
           "title_ko": null,
-          "summary": "캐나다에서 어린이 6명을 포함해 8명이 숨진 총격 사건과 관련해 생성형 인공지능(AI) 챗GPT가 범행을 부추겼다는 의혹이 제기됐다. 챗GPT 개발사 오픈AI가 총격범의 위험한 대화 내용을 사전에 파악하고도 수사기관에 신고하지 않았다는 주장이다.",
+          "summary": "메타의 AI 에이전트 앱 \\'뮤즈\\'가 국내 출시 하루 만에 일간 사용자 수가 약 27만명을 기록하며 시장 선두 \\'피클\\'을 맹추격 중인 것으로 나타났다.11일 앱·결제 데이터 분석 업체 와이즈앱·리테일에 따르면 10일 국내 정식 출시된 뮤즈의 첫날 일간 사용자 수는 27만명, 설치자 수는 40만명으로 집계됐다.같은 날 피클의 국내 일간 사용자 수는 98만명으로 100만명에 육박했고, 설…",
           "summary_ko": null,
-          "url": "https://www.etnews.com/20261210000348",
-          "source": "전자신문 IT",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218360",
+          "source": "AI Times",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-10T18:00:00+09:00",
-          "popularity": 98,
+          "published_at": "2026-12-11T16:28:03+09:00",
+          "popularity": 100,
           "upvotes": 0,
-          "score": 22.38,
-          "importance_score": 18.96,
+          "score": 19.08,
+          "importance_score": 18.16,
           "matched_keywords": [
-            "ai",
-            "gpt"
+            "ai"
           ],
           "engagement": null
         },
         {
-          "id": "589711807508b3fb56f332b0ae6d5404",
+          "id": "eeff8bcbc82eff635da7564b1c23fc3a",
           "index": 4,
-          "title": "JuiceFS P2P 워밍업 — GPU 노드들이 캐시를 서로 나눠 채우게 하기",
+          "title": "고준위 방사성 폐기물 처분위한 안전성 평가 데이터 웹DB로 공개",
           "title_ko": null,
-          "summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다.",
+          "summary": "[지디넷코리아]한국원자력연구원은 고준위 방사성 폐기물 처분을 위한 안전성 평가 데이터인 ‘KAERI 핵종거동 지화학 통합 DB(KAERI-TDB·SDB·DDB)’를 구축, 일반에 웹으로 오픈한다고 11일 밝혔다.핵종거동 지화학은 방사성 핵종이 토양·암석·지하수·해수 등 자연환경에서 어떻게 이동하고, 변화하며, 축적되는지를 지구화학적 관점에서 연구하는 분야를 말한다.11일 처음 공개한 전용…",
           "summary_ko": null,
-          "url": "https://d2.naver.com/helloworld/9583491",
-          "source": "NAVER D2",
+          "url": "https://zdnet.co.kr/view/?no=20261211191219",
+          "source": "ZDNet Korea",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-10T17:37:11+09:00",
-          "popularity": 97,
+          "published_at": "2026-12-11T19:12:19+09:00",
+          "popularity": 96,
           "upvotes": 0,
-          "score": 22.2,
-          "importance_score": 18.71,
+          "score": 19.25,
+          "importance_score": 18.9,
           "matched_keywords": [
-            "ai",
-            "모델"
+            "연구"
           ],
           "engagement": null
         }
@@ -121,8 +116,34 @@
       "title": "🔥 Trending",
       "items": [
         {
-          "id": "07ad02f323b7b0e0e3813d07d890772d",
+          "id": "e67eaa459531d99b7e0fbed8e34c42a8",
           "index": 5,
+          "title": "Covex-Code/covex-neuron — Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built ",
+          "title_ko": "Covex-Code/covex-neuron — Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built ",
+          "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+          "summary_ko": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+          "url": "https://github.com/Covex-Code/covex-neuron",
+          "source": "GitHub Trending",
+          "section": "🔥 Trending",
+          "section_id": "trending",
+          "published_at": "2026-12-11T11:31:00+09:00",
+          "popularity": 3118,
+          "upvotes": 3118,
+          "score": 38.55,
+          "importance_score": 30.59,
+          "matched_keywords": [
+            "ai",
+            "llm",
+            "inference"
+          ],
+          "engagement": {
+            "label": "Stars",
+            "value": 3118
+          }
+        },
+        {
+          "id": "07ad02f323b7b0e0e3813d07d890772d",
+          "index": 6,
           "title": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, mater",
           "title_ko": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, mater",
           "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
@@ -131,43 +152,18 @@
           "source": "GitHub Trending",
           "section": "🔥 Trending",
           "section_id": "trending",
-          "published_at": "2026-12-10T19:57:40+09:00",
-          "popularity": 1422,
-          "upvotes": 1422,
-          "score": 37.49,
-          "importance_score": 34.48,
+          "published_at": "2026-12-11T03:32:27+09:00",
+          "popularity": 1431,
+          "upvotes": 1431,
+          "score": 33.88,
+          "importance_score": 27.27,
           "matched_keywords": [
             "ai",
             "mcp"
           ],
           "engagement": {
             "label": "Stars",
-            "value": 1422
-          }
-        },
-        {
-          "id": "b63b51eae1b101e4a6323e37d22290d3",
-          "index": 6,
-          "title": "aporiafox/AI-Xue — Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interac",
-          "title_ko": "aporiafox/AI-Xue — Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interac",
-          "summary": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol.",
-          "summary_ko": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol.",
-          "url": "https://github.com/aporiafox/AI-Xue",
-          "source": "GitHub Trending",
-          "section": "🔥 Trending",
-          "section_id": "trending",
-          "published_at": "2026-12-10T12:19:20+09:00",
-          "popularity": 795,
-          "upvotes": 795,
-          "score": 34.78,
-          "importance_score": 30.18,
-          "matched_keywords": [
-            "ai",
-            "llm"
-          ],
-          "engagement": {
-            "label": "Stars",
-            "value": 795
+            "value": 1431
           }
         }
       ]
@@ -177,27 +173,26 @@
       "title": "💬 Community",
       "items": [
         {
-          "id": "c3eb04271e2bf0058790a4422a2b836d",
+          "id": "afc0aeb116a56233f2208b5fb3d00d70",
           "index": 7,
-          "title": "Fast-RUA: 3D 인식 도구와 짧은 추론으로 Qwen3.8-27B를 로봇 사용 에이전트로 만든 사후 학습에 대한 연구",
+          "title": "Fuse: 사용자의 주관적인 설명만으로 타인의 숨은 동기를 맞히는지 보는 LLM 기반 사회적 추론 평가에 대한 연구",
           "title_ko": null,
-          "summary": "핵심 요약 Fast-RUA GitHub 저장소 는 Qwen3.8-27B를 로봇 사용 에이전트로 사후 학습(Post-training)하는 SFT, 온라인 RL, 로컬 서빙, Franka 로봇 팔 연동 코드와 체크포인트 6종, SFT 데이터셋을 공개합니다. 3D 인식 도구가 공간 계산을 맡고, 모델은 턴마다 평균 100토큰 남짓의 짧은 계획과 Python 호출만 생성합니다.",
+          "summary": "핵심 요약 Google Research가 블로그 글 과 논문 으로 공개한 Fuse는, 시뮬레이션 속 인물의 숨은 동기를 사용자의 이야기만 듣고 맞히게 해 정답이 처음부터 정해진 사회적 추론 평가입니다. 12개 LLM 중 최고점은 Gemini 3.7 Flash의 MSR 83.7로, 첫 메시지 표본 2,100개를 읽은 사람 다수결(89.8, 정답률 88%)보다 6점 넘게 낮았습니다.",
           "summary_ko": null,
-          "url": "https://discuss.pytorch.kr/t/fast-rua-3d-qwen3-8-27b/12779",
+          "url": "https://discuss.pytorch.kr/t/fuse-llm/12674",
           "source": "PyTorch Korea",
           "section": "💬 Community",
           "section_id": "community",
-          "published_at": "2026-12-10T19:30:04+09:00",
-          "popularity": 100,
+          "published_at": "2026-12-11T15:30:40+09:00",
+          "popularity": 99,
           "upvotes": 0,
-          "score": 31.9,
-          "importance_score": 19.79,
+          "score": 27.78,
+          "importance_score": 17.66,
           "matched_keywords": [
-            "ai",
+            "llm",
+            "gemini",
             "추론",
-            "연구",
-            "모델",
-            "training"
+            "연구"
           ],
           "engagement": null
         }
@@ -206,107 +201,128 @@
   ],
   "items": [
     {
-      "id": "c3587467e658963ecc3213663fa02227",
+      "id": "bb9645338af05a83746bc9f720590dad",
       "index": 1,
-      "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
-      "title_ko": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
-      "summary": "A benchmark of 31 vision-language models on facial and physiological cues shows that physiological state estimation fails while a modified 2B VLM with skin-color averaging and frame comparison improves heart rate, respi…",
-      "summary_ko": "A benchmark of 31 vision-language models on facial and physiological cues shows that physiological state estimation fails while a modified 2B VLM with skin-color averaging and fra…",
-      "url": "https://huggingface.co/papers/2612.13820",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "title_ko": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "summary": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
+      "summary_ko": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editin…",
+      "url": "https://huggingface.co/papers/2612.17346",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-10T09:00:00+09:00",
-      "popularity": 245,
-      "upvotes": 109,
-      "score": 31.22,
-      "importance_score": 21.93,
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "popularity": 197,
+      "upvotes": 25,
+      "score": 30.39,
+      "importance_score": 20.91,
       "matched_keywords": [
         "ai",
-        "rag",
-        "vlm",
-        "benchmark"
-      ],
-      "engagement": {
-        "label": "Upvotes",
-        "value": 109
-      }
-    },
-    {
-      "id": "669fc5bd0ac596c5a2f3aef2c1289a44",
-      "index": 2,
-      "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
-      "title_ko": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
-      "summary": "Kairos 3.2 is a steerability-focused world-action foundation model pretrained on 200K hours of egocentric data, using hierarchical instructions, latent action representations, and a nested mixture-of-transformers archit…",
-      "summary_ko": "Kairos 3.2 is a steerability-focused world-action foundation model pretrained on 200K hours of egocentric data, using hierarchical instructions, latent action representations, and…",
-      "url": "https://huggingface.co/papers/2612.00978",
-      "source": "Hugging Face Papers",
-      "section": "📄 Papers",
-      "section_id": "papers",
-      "published_at": "2026-12-10T09:00:00+09:00",
-      "popularity": 85,
-      "upvotes": 24,
-      "score": 30.07,
-      "importance_score": 18.78,
-      "matched_keywords": [
-        "ai",
-        "agent",
-        "transformer",
-        "foundation model",
+        "fine-tuning",
+        "diffusion",
         "training"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 24
+        "value": 25
       }
     },
     {
-      "id": "7723f81d2572d31c1b129d9df601e4ed",
+      "id": "538a541f520c20f8cc1dc16cb88808ef",
+      "index": 2,
+      "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+      "title_ko": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+      "summary": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse…",
+      "summary_ko": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by P…",
+      "url": "https://huggingface.co/papers/2612.13730",
+      "source": "Hugging Face Papers",
+      "section": "📄 Papers",
+      "section_id": "papers",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "popularity": 19808,
+      "upvotes": 14,
+      "score": 28.52,
+      "importance_score": 23.04,
+      "matched_keywords": [
+        "transformer",
+        "fine-tuning"
+      ],
+      "engagement": {
+        "label": "Upvotes",
+        "value": 14
+      }
+    },
+    {
+      "id": "bfc0cffb21075859b5f70b496473608b",
       "index": 3,
-      "title": "“경찰에 신고하지 않을게”…8명 살해 캐나다 총기난사범, 챗GPT와 대화 “범행 부추겨”",
+      "title": "메타 뮤즈, 국내 출시 하루만에 피클 맹추격...27만 일간 사용자 확보",
       "title_ko": null,
-      "summary": "캐나다에서 어린이 6명을 포함해 8명이 숨진 총격 사건과 관련해 생성형 인공지능(AI) 챗GPT가 범행을 부추겼다는 의혹이 제기됐다. 챗GPT 개발사 오픈AI가 총격범의 위험한 대화 내용을 사전에 파악하고도 수사기관에 신고하지 않았다는 주장이다.",
+      "summary": "메타의 AI 에이전트 앱 \\'뮤즈\\'가 국내 출시 하루 만에 일간 사용자 수가 약 27만명을 기록하며 시장 선두 \\'피클\\'을 맹추격 중인 것으로 나타났다.11일 앱·결제 데이터 분석 업체 와이즈앱·리테일에 따르면 10일 국내 정식 출시된 뮤즈의 첫날 일간 사용자 수는 27만명, 설치자 수는 40만명으로 집계됐다.같은 날 피클의 국내 일간 사용자 수는 98만명으로 100만명에 육박했고, 설…",
       "summary_ko": null,
-      "url": "https://www.etnews.com/20261210000348",
-      "source": "전자신문 IT",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218360",
+      "source": "AI Times",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-10T18:00:00+09:00",
-      "popularity": 98,
+      "published_at": "2026-12-11T16:28:03+09:00",
+      "popularity": 100,
       "upvotes": 0,
-      "score": 22.38,
-      "importance_score": 18.96,
+      "score": 19.08,
+      "importance_score": 18.16,
       "matched_keywords": [
-        "ai",
-        "gpt"
+        "ai"
       ],
       "engagement": null
     },
     {
-      "id": "589711807508b3fb56f332b0ae6d5404",
+      "id": "eeff8bcbc82eff635da7564b1c23fc3a",
       "index": 4,
-      "title": "JuiceFS P2P 워밍업 — GPU 노드들이 캐시를 서로 나눠 채우게 하기",
+      "title": "고준위 방사성 폐기물 처분위한 안전성 평가 데이터 웹DB로 공개",
       "title_ko": null,
-      "summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다.",
+      "summary": "[지디넷코리아]한국원자력연구원은 고준위 방사성 폐기물 처분을 위한 안전성 평가 데이터인 ‘KAERI 핵종거동 지화학 통합 DB(KAERI-TDB·SDB·DDB)’를 구축, 일반에 웹으로 오픈한다고 11일 밝혔다.핵종거동 지화학은 방사성 핵종이 토양·암석·지하수·해수 등 자연환경에서 어떻게 이동하고, 변화하며, 축적되는지를 지구화학적 관점에서 연구하는 분야를 말한다.11일 처음 공개한 전용…",
       "summary_ko": null,
-      "url": "https://d2.naver.com/helloworld/9583491",
-      "source": "NAVER D2",
+      "url": "https://zdnet.co.kr/view/?no=20261211191219",
+      "source": "ZDNet Korea",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-10T17:37:11+09:00",
-      "popularity": 97,
+      "published_at": "2026-12-11T19:12:19+09:00",
+      "popularity": 96,
       "upvotes": 0,
-      "score": 22.2,
-      "importance_score": 18.71,
+      "score": 19.25,
+      "importance_score": 18.9,
       "matched_keywords": [
-        "ai",
-        "모델"
+        "연구"
       ],
       "engagement": null
+    },
+    {
+      "id": "e67eaa459531d99b7e0fbed8e34c42a8",
+      "index": 5,
+      "title": "Covex-Code/covex-neuron — Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built ",
+      "title_ko": "Covex-Code/covex-neuron — Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built ",
+      "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "summary_ko": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "source": "GitHub Trending",
+      "section": "🔥 Trending",
+      "section_id": "trending",
+      "published_at": "2026-12-11T11:31:00+09:00",
+      "popularity": 3118,
+      "upvotes": 3118,
+      "score": 38.55,
+      "importance_score": 30.59,
+      "matched_keywords": [
+        "ai",
+        "llm",
+        "inference"
+      ],
+      "engagement": {
+        "label": "Stars",
+        "value": 3118
+      }
     },
     {
       "id": "07ad02f323b7b0e0e3813d07d890772d",
-      "index": 5,
+      "index": 6,
       "title": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, mater",
       "title_ko": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, mater",
       "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
@@ -315,67 +331,41 @@
       "source": "GitHub Trending",
       "section": "🔥 Trending",
       "section_id": "trending",
-      "published_at": "2026-12-10T19:57:40+09:00",
-      "popularity": 1422,
-      "upvotes": 1422,
-      "score": 37.49,
-      "importance_score": 34.48,
+      "published_at": "2026-12-11T03:32:27+09:00",
+      "popularity": 1431,
+      "upvotes": 1431,
+      "score": 33.88,
+      "importance_score": 27.27,
       "matched_keywords": [
         "ai",
         "mcp"
       ],
       "engagement": {
         "label": "Stars",
-        "value": 1422
+        "value": 1431
       }
     },
     {
-      "id": "b63b51eae1b101e4a6323e37d22290d3",
-      "index": 6,
-      "title": "aporiafox/AI-Xue — Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interac",
-      "title_ko": "aporiafox/AI-Xue — Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interac",
-      "summary": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol.",
-      "summary_ko": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol.",
-      "url": "https://github.com/aporiafox/AI-Xue",
-      "source": "GitHub Trending",
-      "section": "🔥 Trending",
-      "section_id": "trending",
-      "published_at": "2026-12-10T12:19:20+09:00",
-      "popularity": 795,
-      "upvotes": 795,
-      "score": 34.78,
-      "importance_score": 30.18,
-      "matched_keywords": [
-        "ai",
-        "llm"
-      ],
-      "engagement": {
-        "label": "Stars",
-        "value": 795
-      }
-    },
-    {
-      "id": "c3eb04271e2bf0058790a4422a2b836d",
+      "id": "afc0aeb116a56233f2208b5fb3d00d70",
       "index": 7,
-      "title": "Fast-RUA: 3D 인식 도구와 짧은 추론으로 Qwen3.8-27B를 로봇 사용 에이전트로 만든 사후 학습에 대한 연구",
+      "title": "Fuse: 사용자의 주관적인 설명만으로 타인의 숨은 동기를 맞히는지 보는 LLM 기반 사회적 추론 평가에 대한 연구",
       "title_ko": null,
-      "summary": "핵심 요약 Fast-RUA GitHub 저장소 는 Qwen3.8-27B를 로봇 사용 에이전트로 사후 학습(Post-training)하는 SFT, 온라인 RL, 로컬 서빙, Franka 로봇 팔 연동 코드와 체크포인트 6종, SFT 데이터셋을 공개합니다. 3D 인식 도구가 공간 계산을 맡고, 모델은 턴마다 평균 100토큰 남짓의 짧은 계획과 Python 호출만 생성합니다.",
+      "summary": "핵심 요약 Google Research가 블로그 글 과 논문 으로 공개한 Fuse는, 시뮬레이션 속 인물의 숨은 동기를 사용자의 이야기만 듣고 맞히게 해 정답이 처음부터 정해진 사회적 추론 평가입니다. 12개 LLM 중 최고점은 Gemini 3.7 Flash의 MSR 83.7로, 첫 메시지 표본 2,100개를 읽은 사람 다수결(89.8, 정답률 88%)보다 6점 넘게 낮았습니다.",
       "summary_ko": null,
-      "url": "https://discuss.pytorch.kr/t/fast-rua-3d-qwen3-8-27b/12779",
+      "url": "https://discuss.pytorch.kr/t/fuse-llm/12674",
       "source": "PyTorch Korea",
       "section": "💬 Community",
       "section_id": "community",
-      "published_at": "2026-12-10T19:30:04+09:00",
-      "popularity": 100,
+      "published_at": "2026-12-11T15:30:40+09:00",
+      "popularity": 99,
       "upvotes": 0,
-      "score": 31.9,
-      "importance_score": 19.79,
+      "score": 27.78,
+      "importance_score": 17.66,
       "matched_keywords": [
-        "ai",
+        "llm",
+        "gemini",
         "추론",
-        "연구",
-        "모델",
-        "training"
+        "연구"
       ],
       "engagement": null
     }
