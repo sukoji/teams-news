@@ -5,9 +5,27 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:30:35 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:22:27 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Fuse: 사용자의 주관적인 설명만으로 타인의 숨은 동기를 맞히는지 보는 LLM 기반 사회적 추론 평가에 대한 연구</title>
+      <link>https://discuss.pytorch.kr/t/fuse-llm/12674</link>
+      <description>핵심 요약 Google Research가 블로그 글 과 논문 으로 공개한 Fuse는, 시뮬레이션 속 인물의 숨은 동기를 사용자의 이야기만 듣고 맞히게 해 정답이 처음부터 정해진 사회적 추론 평가입니다. 12개 LLM 중 최고점은 Gemini 3.7 Flash의 MSR 83.7로, 첫 메시지 표본 2,100개를 읽은 사람 다수결(89.8, 정답률 88%)보다 6점 넘게 낮았습니다.</description>
+      <pubDate>Fri, 11 Dec 2026 15:30:40 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/fuse-llm/12674">PyTorch Korea</source>
+      <guid isPermaLink="false">afc0aeb116a56233f2208b5fb3d00d70</guid>
+    </item>
+    <item>
+      <title>HUMAN.md: AI가 평균을 만들 때 사람이 할 일, 한 디자이너의 작업 원칙 10가지</title>
+      <link>https://discuss.pytorch.kr/t/human-md-ai-10/12651</link>
+      <description>핵심 요약 HUMAN.md 는 Briana (Mazzio) May가 쓴 개인 작업 선언문입니다. 모델이 잘하게 된 지금 사람이 맡을 일을 10개 원칙과 두 개의 짧은 목록으로 적었습니다. 저자는 모델이 평균을 학습한다고 보고, 규칙을 알고 일부러 깨기, 결과물에 대한 책임, 반복 작업을 사람의 몫으로 꼽습니다.</description>
+      <pubDate>Fri, 11 Dec 2026 11:30:36 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/human-md-ai-10/12651">PyTorch Korea</source>
+      <guid isPermaLink="false">7afe991626afd7d1b8c9a10ac770b740</guid>
+    </item>
     <item>
       <title>Fast-RUA: 3D 인식 도구와 짧은 추론으로 Qwen3.8-27B를 로봇 사용 에이전트로 만든 사후 학습에 대한 연구</title>
       <link>https://discuss.pytorch.kr/t/fast-rua-3d-qwen3-8-27b/12779</link>
@@ -439,24 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/12gb-gpu-cosmos-3-nano-ram-diffusers-feat-nvidia/12670">PyTorch Korea</source>
       <guid isPermaLink="false">bdd37ed16326f23c70485a618110ebd0</guid>
-    </item>
-    <item>
-      <title>[2026/11/23 ~ 29] 이번 주에 살펴볼 만한 AI/ML 논문 모음</title>
-      <link>https://discuss.pytorch.kr/t/2026-11-23-29-ai-ml/12694</link>
-      <description>PyTorchKR​ 이번 주에 선정된 10편의 논문들을 살펴본 결과, 다음과 같은 3가지 주요한 트렌드를 발견할 수 있었습니다: 루프형 아키텍처의 도약: 파라미터 확장 대신 재귀 연산과 추론 효율의 최적화 : 이번 주 논문 중 세 편이 공유 레이어를 반복 적용하는 루프형 언어 모델(Looped Language Model)의 구조적·학습적·추론적 한계를 정면으로 돌파하고 있습니다.</description>
-      <pubDate>Mon, 30 Nov 2026 06:30:06 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/2026-11-23-29-ai-ml/12694">PyTorch Korea</source>
-      <guid isPermaLink="false">313bfbd178e7937405e795daf03c163d</guid>
-    </item>
-    <item>
-      <title>MoLT(Mixture-of-Loops Transformer): 루프 사이에 잔차 대신 KV를 넘기는 루프 트랜스포머</title>
-      <link>https://discuss.pytorch.kr/t/molt-mixture-of-loops-transformer-kv/12688</link>
-      <description>핵심 요약 화중과기대(HUST), ByteDance Seed, 토론토대 연구팀이 Mixture-of-Loops Transformer(MoLT) 논문 을 공개했습니다. 루프 트랜스포머(looped Transformer)가 루프 사이에 넘기는 정보를 잔차 상태(residual state)에서 키와 값(KV)으로 바꾼 아키텍처 계열입니다.</description>
-      <pubDate>Mon, 30 Nov 2026 08:30:03 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/molt-mixture-of-loops-transformer-kv/12688">PyTorch Korea</source>
-      <guid isPermaLink="false">fbf3a282962522a2555fa1c53c83560a</guid>
     </item>
   </channel>
 </rss>
