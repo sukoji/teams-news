@@ -5,9 +5,27 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:53:47 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:14:52 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Anthropic, 선제적 업무 에이전트 Claude Duet 정식 출시: 대기자 명단 없이 한국 등 153개국에 제공 (단, 유료 요금제)</title>
+      <link>https://discuss.pytorch.kr/t/anthropic-claude-duet-153/12817</link>
+      <description>핵심 요약 Anthropic은 2026년 12월 10일 Claude Duet 정식 출시 발표 글 에서 업무 에이전트 Claude Duet의 연구 프리뷰를 끝내고 대기자 명단을 없앴다고 밝혔습니다. Pro, Max, Ultra, Team 요금제에 추가 비용 없이 포함되고, iOS, Android, Mac 앱과 웹에서 쓸 수 있습니다.</description>
+      <pubDate>Sat, 12 Dec 2026 10:30:38 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/anthropic-claude-duet-153/12817">PyTorch Korea</source>
+      <guid isPermaLink="false">53094e17a7da6458debdb525525336fa</guid>
+    </item>
+    <item>
+      <title>GitSeed: 코딩 에이전트가 Git 푸시 권한 없이 PR을 만드는 자체 호스팅 컨트롤 플레인 프로젝트</title>
+      <link>https://discuss.pytorch.kr/t/gitseed-git-pr/12783</link>
+      <description>핵심 요약 GitSeed 는 Claude Code, Codex, Gemini CLI, OpenCode 같은 코딩 에이전트를 Git 자격증명이 없는 컨테이너에서 실행하는 자체 호스팅 컨트롤 플레인입니다. 브랜치 푸시는 변경 사항을 검사한 별도의 신뢰된 컨테이너가 맡습니다.</description>
+      <pubDate>Fri, 11 Dec 2026 19:30:18 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/gitseed-git-pr/12783">PyTorch Korea</source>
+      <guid isPermaLink="false">dfe84764eca949539ce69c3f64d7e32b</guid>
+    </item>
     <item>
       <title>Fuse: 사용자의 주관적인 설명만으로 타인의 숨은 동기를 맞히는지 보는 LLM 기반 사회적 추론 평가에 대한 연구</title>
       <link>https://discuss.pytorch.kr/t/fuse-llm/12674</link>
@@ -439,24 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/libreagi-bittorrent-abliteration/12702">PyTorch Korea</source>
       <guid isPermaLink="false">eae1fc49be395a51b7d894d9d7ac35b2</guid>
-    </item>
-    <item>
-      <title>smolvm: 로컬에서 AI 에이전트를 자체 커널 마이크로VM에 격리하고 실행 중인 상태 그대로 분기하는 런타임</title>
-      <link>https://discuss.pytorch.kr/t/smolvm-ai-vm/12692</link>
-      <description>핵심 요약 smolvm 은 Docker Hub 같은 레지스트리의 OCI(Open Container Initiative) 이미지를 VM마다 자체 게스트 커널을 가진 마이크로VM(microVM)으로 실행하는 Rust 런타임이자 명령줄 도구입니다. Apple Silicon macOS와 KVM이 있는 Linux, Windows에서 Docker 데몬 없이 동작합니다.</description>
-      <pubDate>Mon, 30 Nov 2026 20:00:40 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/smolvm-ai-vm/12692">PyTorch Korea</source>
-      <guid isPermaLink="false">0806b197ee2575656b563dbe944284e8</guid>
-    </item>
-    <item>
-      <title>12GB GPU에서 Cosmos 3 Nano 실행: 가중치를 시스템 RAM에 두는 Diffusers 오프로딩 (feat. NVIDIA)</title>
-      <link>https://discuss.pytorch.kr/t/12gb-gpu-cosmos-3-nano-ram-diffusers-feat-nvidia/12670</link>
-      <description>핵심 요약 NVIDIA 기술 블로그 글 은 월드 파운데이션 모델 Cosmos 3 Nano(모델 카드 기준 160억 파라미터)를 VRAM 12GB GPU에서 실행하는 방법을 소개합니다. 가중치를 시스템 RAM에 두고 트랜스포머 블록을 하나씩 GPU로 보내는 Cosmos-Framework 오프로딩 패키지 를 씁니다. 대가는 시간입니다.</description>
-      <pubDate>Mon, 30 Nov 2026 11:30:30 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/12gb-gpu-cosmos-3-nano-ram-diffusers-feat-nvidia/12670">PyTorch Korea</source>
-      <guid isPermaLink="false">bdd37ed16326f23c70485a618110ebd0</guid>
     </item>
   </channel>
 </rss>
