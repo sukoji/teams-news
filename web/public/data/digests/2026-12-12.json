@@ -1,0 +1,377 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T21:06:09.704437+09:00",
+  "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
+  "item_count": 7,
+  "sections": [
+    {
+      "id": "papers",
+      "title": "📄 Papers",
+      "items": [
+        {
+          "id": "bb9645338af05a83746bc9f720590dad",
+          "index": 1,
+          "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+          "title_ko": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+          "summary": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
+          "summary_ko": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editin…",
+          "url": "https://huggingface.co/papers/2612.17346",
+          "source": "Hugging Face Papers",
+          "section": "📄 Papers",
+          "section_id": "papers",
+          "published_at": "2026-12-11T09:00:00+09:00",
+          "popularity": 307,
+          "upvotes": 34,
+          "score": 29.19,
+          "importance_score": 17.19,
+          "matched_keywords": [
+            "ai",
+            "fine-tuning",
+            "diffusion",
+            "training"
+          ],
+          "engagement": {
+            "label": "Upvotes",
+            "value": 34
+          }
+        },
+        {
+          "id": "538a541f520c20f8cc1dc16cb88808ef",
+          "index": 2,
+          "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+          "title_ko": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+          "summary": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse…",
+          "summary_ko": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by P…",
+          "url": "https://huggingface.co/papers/2612.13730",
+          "source": "Hugging Face Papers",
+          "section": "📄 Papers",
+          "section_id": "papers",
+          "published_at": "2026-12-11T09:00:00+09:00",
+          "popularity": 19817,
+          "upvotes": 16,
+          "score": 26.0,
+          "importance_score": 18.0,
+          "matched_keywords": [
+            "transformer",
+            "fine-tuning"
+          ],
+          "engagement": {
+            "label": "Upvotes",
+            "value": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "title": "📰 News",
+      "items": [
+        {
+          "id": "209adf2a22654f9b567ea4b652bb84af",
+          "index": 3,
+          "title": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”",
+          "title_ko": null,
+          "summary": "저작권이 있는 사진을 학습에 사용했다는 사실만으로 AI 모델 자체를 불법 복제물로 볼 수 없다는 영국 항소법원의 판결이 나왔다.",
+          "summary_ko": null,
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218379",
+          "source": "AI Times",
+          "section": "📰 News",
+          "section_id": "news",
+          "published_at": "2026-12-12T20:18:32+09:00",
+          "popularity": 100,
+          "upvotes": 0,
+          "score": 22.83,
+          "importance_score": 19.67,
+          "matched_keywords": [
+            "ai",
+            "모델"
+          ],
+          "engagement": null
+        },
+        {
+          "id": "3c9923f17bd498dda465b23ff7947e4b",
+          "index": 4,
+          "title": "오픈AI, 24시간 작업·영상 이해하는 'GPT-6.3 아스트라' 공개",
+          "title_ko": null,
+          "summary": "오픈AI가 24시간 문제를 풀어내고 작업을 이어가는 'GPT-6.3 아스트라'를 12일 공개했다. 코딩·시각 디자인·전문 업무 성능이 강화되고 오디오와 영상까지 직접 이해하는 프런티어 인공지능(AI) 모델이다. 챗GPT·코덱스·API로 복잡한 소프트웨어(SW) 개발부터 하드웨어(HW) 설계, 콘텐츠 제작, 업무 분석까지 다양한 작업에 활용할 수 있다는 게 오픈AI 설명이다.",
+          "summary_ko": null,
+          "url": "https://www.etnews.com/20261212000014",
+          "source": "전자신문 IT",
+          "section": "📰 News",
+          "section_id": "news",
+          "published_at": "2026-12-12T09:55:09+09:00",
+          "popularity": 94,
+          "upvotes": 0,
+          "score": 23.07,
+          "importance_score": 14.74,
+          "matched_keywords": [
+            "ai",
+            "gpt",
+            "모델"
+          ],
+          "engagement": null
+        }
+      ]
+    },
+    {
+      "id": "trending",
+      "title": "🔥 Trending",
+      "items": [
+        {
+          "id": "8d91c70bad42e0bfc23a865c0ff34168",
+          "index": 5,
+          "title": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
+          "title_ko": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
+          "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
+          "summary_ko": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
+          "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+          "source": "GitHub Trending",
+          "section": "🔥 Trending",
+          "section_id": "trending",
+          "published_at": "2026-12-12T20:46:44+09:00",
+          "popularity": 581,
+          "upvotes": 581,
+          "score": 38.22,
+          "importance_score": 32.15,
+          "matched_keywords": [
+            "ai",
+            "agent",
+            "gpt"
+          ],
+          "engagement": {
+            "label": "Stars",
+            "value": 581
+          }
+        },
+        {
+          "id": "07ad02f323b7b0e0e3813d07d890772d",
+          "index": 6,
+          "title": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, mater",
+          "title_ko": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, mater",
+          "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+          "summary_ko": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+          "url": "https://github.com/liebridunin1973/meshmuse",
+          "source": "GitHub Trending",
+          "section": "🔥 Trending",
+          "section_id": "trending",
+          "published_at": "2026-12-11T03:32:27+09:00",
+          "popularity": 1435,
+          "upvotes": 1435,
+          "score": 32.5,
+          "importance_score": 24.5,
+          "matched_keywords": [
+            "ai",
+            "mcp"
+          ],
+          "engagement": {
+            "label": "Stars",
+            "value": 1435
+          }
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "💬 Community",
+      "items": [
+        {
+          "id": "99d36e180ef8fbb1d7188e7ac2f327ab",
+          "index": 7,
+          "title": "OpenAI, 오디오와 동영상을 직접 이해하고 최대 24시간 작업하는 GPT-6.3 Astra 출시",
+          "title_ko": null,
+          "summary": "핵심 요약 OpenAI가 새로운 플래그십 모델인 GPT-6.3 Astra를 출시 ChatGPT와 Codex에서는 Plus, Pro, Business, Edu, Enterprise 사용자에게 순차 제공되고, API 모델 ID는 gpt-6.3-astra 이며 요금은 GPT-6.2 Astra와 같습니다(100만 토큰당 입력 $8, 출력 $40).",
+          "summary_ko": null,
+          "url": "https://discuss.pytorch.kr/t/openai-24-gpt-6-3-astra/12834",
+          "source": "PyTorch Korea",
+          "section": "💬 Community",
+          "section_id": "community",
+          "published_at": "2026-12-12T18:00:22+09:00",
+          "popularity": 100,
+          "upvotes": 0,
+          "score": 25.36,
+          "importance_score": 18.71,
+          "matched_keywords": [
+            "ai",
+            "gpt",
+            "모델"
+          ],
+          "engagement": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "bb9645338af05a83746bc9f720590dad",
+      "index": 1,
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "title_ko": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "summary": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
+      "summary_ko": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editin…",
+      "url": "https://huggingface.co/papers/2612.17346",
+      "source": "Hugging Face Papers",
+      "section": "📄 Papers",
+      "section_id": "papers",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "popularity": 307,
+      "upvotes": 34,
+      "score": 29.19,
+      "importance_score": 17.19,
+      "matched_keywords": [
+        "ai",
+        "fine-tuning",
+        "diffusion",
+        "training"
+      ],
+      "engagement": {
+        "label": "Upvotes",
+        "value": 34
+      }
+    },
+    {
+      "id": "538a541f520c20f8cc1dc16cb88808ef",
+      "index": 2,
+      "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+      "title_ko": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+      "summary": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse…",
+      "summary_ko": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by P…",
+      "url": "https://huggingface.co/papers/2612.13730",
+      "source": "Hugging Face Papers",
+      "section": "📄 Papers",
+      "section_id": "papers",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "popularity": 19817,
+      "upvotes": 16,
+      "score": 26.0,
+      "importance_score": 18.0,
+      "matched_keywords": [
+        "transformer",
+        "fine-tuning"
+      ],
+      "engagement": {
+        "label": "Upvotes",
+        "value": 16
+      }
+    },
+    {
+      "id": "209adf2a22654f9b567ea4b652bb84af",
+      "index": 3,
+      "title": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”",
+      "title_ko": null,
+      "summary": "저작권이 있는 사진을 학습에 사용했다는 사실만으로 AI 모델 자체를 불법 복제물로 볼 수 없다는 영국 항소법원의 판결이 나왔다.",
+      "summary_ko": null,
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218379",
+      "source": "AI Times",
+      "section": "📰 News",
+      "section_id": "news",
+      "published_at": "2026-12-12T20:18:32+09:00",
+      "popularity": 100,
+      "upvotes": 0,
+      "score": 22.83,
+      "importance_score": 19.67,
+      "matched_keywords": [
+        "ai",
+        "모델"
+      ],
+      "engagement": null
+    },
+    {
+      "id": "3c9923f17bd498dda465b23ff7947e4b",
+      "index": 4,
+      "title": "오픈AI, 24시간 작업·영상 이해하는 'GPT-6.3 아스트라' 공개",
+      "title_ko": null,
+      "summary": "오픈AI가 24시간 문제를 풀어내고 작업을 이어가는 'GPT-6.3 아스트라'를 12일 공개했다. 코딩·시각 디자인·전문 업무 성능이 강화되고 오디오와 영상까지 직접 이해하는 프런티어 인공지능(AI) 모델이다. 챗GPT·코덱스·API로 복잡한 소프트웨어(SW) 개발부터 하드웨어(HW) 설계, 콘텐츠 제작, 업무 분석까지 다양한 작업에 활용할 수 있다는 게 오픈AI 설명이다.",
+      "summary_ko": null,
+      "url": "https://www.etnews.com/20261212000014",
+      "source": "전자신문 IT",
+      "section": "📰 News",
+      "section_id": "news",
+      "published_at": "2026-12-12T09:55:09+09:00",
+      "popularity": 94,
+      "upvotes": 0,
+      "score": 23.07,
+      "importance_score": 14.74,
+      "matched_keywords": [
+        "ai",
+        "gpt",
+        "모델"
+      ],
+      "engagement": null
+    },
+    {
+      "id": "8d91c70bad42e0bfc23a865c0ff34168",
+      "index": 5,
+      "title": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
+      "title_ko": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
+      "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
+      "summary_ko": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "source": "GitHub Trending",
+      "section": "🔥 Trending",
+      "section_id": "trending",
+      "published_at": "2026-12-12T20:46:44+09:00",
+      "popularity": 581,
+      "upvotes": 581,
+      "score": 38.22,
+      "importance_score": 32.15,
+      "matched_keywords": [
+        "ai",
+        "agent",
+        "gpt"
+      ],
+      "engagement": {
+        "label": "Stars",
+        "value": 581
+      }
+    },
+    {
+      "id": "07ad02f323b7b0e0e3813d07d890772d",
+      "index": 6,
+      "title": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, mater",
+      "title_ko": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, mater",
+      "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "summary_ko": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "source": "GitHub Trending",
+      "section": "🔥 Trending",
+      "section_id": "trending",
+      "published_at": "2026-12-11T03:32:27+09:00",
+      "popularity": 1435,
+      "upvotes": 1435,
+      "score": 32.5,
+      "importance_score": 24.5,
+      "matched_keywords": [
+        "ai",
+        "mcp"
+      ],
+      "engagement": {
+        "label": "Stars",
+        "value": 1435
+      }
+    },
+    {
+      "id": "99d36e180ef8fbb1d7188e7ac2f327ab",
+      "index": 7,
+      "title": "OpenAI, 오디오와 동영상을 직접 이해하고 최대 24시간 작업하는 GPT-6.3 Astra 출시",
+      "title_ko": null,
+      "summary": "핵심 요약 OpenAI가 새로운 플래그십 모델인 GPT-6.3 Astra를 출시 ChatGPT와 Codex에서는 Plus, Pro, Business, Edu, Enterprise 사용자에게 순차 제공되고, API 모델 ID는 gpt-6.3-astra 이며 요금은 GPT-6.2 Astra와 같습니다(100만 토큰당 입력 $8, 출력 $40).",
+      "summary_ko": null,
+      "url": "https://discuss.pytorch.kr/t/openai-24-gpt-6-3-astra/12834",
+      "source": "PyTorch Korea",
+      "section": "💬 Community",
+      "section_id": "community",
+      "published_at": "2026-12-12T18:00:22+09:00",
+      "popularity": 100,
+      "upvotes": 0,
+      "score": 25.36,
+      "importance_score": 18.71,
+      "matched_keywords": [
+        "ai",
+        "gpt",
+        "모델"
+      ],
+      "engagement": null
+    }
+  ]
+}
