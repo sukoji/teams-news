@@ -5,9 +5,36 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 13 Dec 2026 18:53:08 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:32:59 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>[2026/12/14 ~ 20] 이번 주에 살펴볼 만한 AI/ML 논문 모음</title>
+      <link>https://discuss.pytorch.kr/t/2026-12-14-20-ai-ml/12844</link>
+      <description>PyTorchKR​ 이번 주 선정된 10편의 논문들을 살펴보면, 대체적으로 에이전트의 메모리·추론 능력을 정책과 협업 구조 안으로 깊이 통합 하는 동시에, 불필요한 연산·비용 병목을 걷어내고 자율 에이전트의 현실적 파급력까지 본격적으로 검증 하려는 연구 트렌드를 살펴볼 수 있었습니다: 거대 모델 만능주의를 넘어선 구조적 효율화와 연산 우회 : 이번 주 논문들은 모든 입력과 과제에 무거운 범…</description>
+      <pubDate>Mon, 14 Dec 2026 06:30:50 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/2026-12-14-20-ai-ml/12844">PyTorch Korea</source>
+      <guid isPermaLink="false">941e71d4836bf90edd624e71a9e51caa</guid>
+    </item>
+    <item>
+      <title>작은 모델 기반의 멀티 에이전트 군집 평가: 같은 토큰 예산에서 소통하는 팀과 독립 투표를 비교하는 평가 방법</title>
+      <link>https://discuss.pytorch.kr/t/topic/12828</link>
+      <description>핵심 요약 Hugging Face가 공개한 Hugging Face가 멀티 에이전트 스웜 구축, 학습, 평가 시리즈의 2편 글입니다.이 글은 에이전트끼리 소통하면 같은 토큰 예산에서 더 나은 답을 내는지 에 대한 평가 방법을 다루고 있었습니다. 지난 1편 이 소통을 학습시키는 실험이었다면, 이번에 살펴보는 2편은 그 소통이 실제로 동작하는지 확인하는 방법입니다.</description>
+      <pubDate>Mon, 14 Dec 2026 08:30:28 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/topic/12828">PyTorch Korea</source>
+      <guid isPermaLink="false">7d17733e6708520ad0fa7e3c32455367</guid>
+    </item>
+    <item>
+      <title>HWP · HWPX를 마크다운으로: RAG 전처리에서 틀리는 네 군데와 29,915개 변환 측정</title>
+      <link>https://discuss.pytorch.kr/t/hwp-hwpx-rag-29-915/12839</link>
+      <description>직접 만든 서비스 이야기라 먼저 밝힙니다. 부산에서 한글 문서를 AI가 읽는 데이터로 변환하는 「리다」를 만들고 있습니다. 소개 국내 공공 · 기업 문서로 RAG를 만들면 HWP · HWPX를 피하기 어렵습니다.</description>
+      <pubDate>Sun, 13 Dec 2026 14:12:36 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/hwp-hwpx-rag-29-915/12839">PyTorch Korea</source>
+      <guid isPermaLink="false">de1708bba4a11c4490f8e5b8ff1bb8f3</guid>
+    </item>
     <item>
       <title>EBR(Energy-Based Reasoners): 에너지 경사 하강으로 추론하는 루프 모델에 대한 연구</title>
       <link>https://discuss.pytorch.kr/t/ebr-energy-based-reasoners/12716</link>
@@ -430,33 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/inkling-2-mini-glm-5-4-looped-transformer/12700">PyTorch Korea</source>
       <guid isPermaLink="false">fa3491ca1703af66431be2f30c834c7c</guid>
-    </item>
-    <item>
-      <title>Amazon, 1.1T 규모의 코딩 모델 Ergo 공개: 자체 평가는 오픈 모델 1위, 공개 벤치마크는 Kimi K3.1 Pro 보다 낮음</title>
-      <link>https://discuss.pytorch.kr/t/amazon-1-1t-ergo-1-kimi-k3-1-pro/12713</link>
-      <description>핵심 요약 Amazon이 2026년 12월 1일 Amazon Ergo 발표 글 에서 소프트웨어 개발과 에이전트 작업용 오픈 웨이트(Open-Weight) 모델 Ergo를 공개했습니다. 전체 1.1T, 토큰당 활성 55B 파라미터의 MoE 모델이며, 컨텍스트는 100만 토큰, 최대 출력은 128K 토큰이고 텍스트만 입력받습니다.</description>
-      <pubDate>Wed, 02 Dec 2026 20:30:00 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/amazon-1-1t-ergo-1-kimi-k3-1-pro/12713">PyTorch Korea</source>
-      <guid isPermaLink="false">d9931de7b81ea770dd99d1715af40ef2</guid>
-    </item>
-    <item>
-      <title>NVIDIA, 문서 파싱 모델 Nemotron 3.5 Parse의 합성 데이터 1,889만 건과 미세조정 레시피 공개</title>
-      <link>https://discuss.pytorch.kr/t/nvidia-nemotron-3-5-parse-1-889/12669</link>
-      <description>핵심 요약 NVIDIA가 Nemotron 3.5 Parse 후속 블로그 글 에서 0.631B 문서 파싱 모델의 학습에 쓴 합성 데이터 3종(차트 998만 건, 표 100만 건, 다국어 문서 791만 건)을 CC BY 4.0으로 공개했습니다.</description>
-      <pubDate>Wed, 02 Dec 2026 16:30:22 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/nvidia-nemotron-3-5-parse-1-889/12669">PyTorch Korea</source>
-      <guid isPermaLink="false">458765aab2901231b67faa57cce2116f</guid>
-    </item>
-    <item>
-      <title>Hugging Face 2026 가을 오픈소스 현황 보고서: 오픈 모델과 프런티어 모델 간의 격차는 몇 달 가량, 비용은 1/10</title>
-      <link>https://discuss.pytorch.kr/t/hugging-face-2026-1-10/12697</link>
-      <description>핵심 요약 Hugging Face 정책팀 등 5명이 2026년 11월 30일 State of Open Source on Hugging Face: Fall 2026 을 공개했습니다. 공개 모델 320만 개, 데이터셋 110만 개, Spaces 151만 개 규모가 된 Hub의 활동 데이터로 여름 이후의 변화를 정리한 보고서입니다.</description>
-      <pubDate>Wed, 02 Dec 2026 08:30:46 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/hugging-face-2026-1-10/12697">PyTorch Korea</source>
-      <guid isPermaLink="false">db882854492b500091e2d2c83faec383</guid>
     </item>
   </channel>
 </rss>
