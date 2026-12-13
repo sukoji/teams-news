@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T21:06:09.704437+09:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T18:53:07.653011+09:00",
   "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
   "item_count": 7,
   "sections": [
@@ -10,56 +10,51 @@
       "title": "📄 Papers",
       "items": [
         {
-          "id": "bb9645338af05a83746bc9f720590dad",
+          "id": "75cd7ce60b681631e15c2d0895eb17dd",
           "index": 1,
-          "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-          "title_ko": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-          "summary": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
-          "summary_ko": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editin…",
-          "url": "https://huggingface.co/papers/2612.17346",
-          "source": "Hugging Face Papers",
+          "title": "🤖 AI Agents Weekly: GPT-6.3 Astra, Muse Ember 1.1, Claude Duet, Nano Banana 3, Gemini Transcribe, Multi-Agent Governance, and More",
+          "title_ko": "🤖 AI Agents Weekly: GPT-6.3 Astra, Muse Ember 1.1, Claude Duet, Nano Banana 3, Gemini Transcribe, Multi-Agent Governance, and More",
+          "summary": "GPT-6.3 Astra, Muse Ember 1.1, Claude Duet, Nano Banana 3, Gemini Transcribe, Multi-Agent Governance, and More",
+          "summary_ko": "GPT-6.3 Astra, Muse Ember 1.1, Claude Duet, Nano Banana 3, Gemini Transcribe, Multi-Agent Governance, and More",
+          "url": "https://nlp.elvissaravia.com/p/ai-agents-weekly-gpt-63-astra-muse",
+          "source": "Elvis AI Newsletter",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-11T09:00:00+09:00",
-          "popularity": 307,
-          "upvotes": 34,
-          "score": 29.19,
-          "importance_score": 17.19,
+          "published_at": "2026-12-13T04:00:24+09:00",
+          "popularity": 100,
+          "upvotes": 0,
+          "score": 25.9,
+          "importance_score": 13.8,
           "matched_keywords": [
             "ai",
-            "fine-tuning",
-            "diffusion",
-            "training"
+            "agent",
+            "gpt",
+            "claude",
+            "gemini"
           ],
-          "engagement": {
-            "label": "Upvotes",
-            "value": 34
-          }
+          "engagement": null
         },
         {
-          "id": "538a541f520c20f8cc1dc16cb88808ef",
+          "id": "cbb54ec8e97b0a703b68e96c13ef6013",
           "index": 2,
-          "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
-          "title_ko": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
-          "summary": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse…",
-          "summary_ko": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by P…",
-          "url": "https://huggingface.co/papers/2612.13730",
-          "source": "Hugging Face Papers",
+          "title": "🥇Top AI Papers of the Week",
+          "title_ko": "🥇Top AI Papers of the Week",
+          "summary": "The Top AI Papers of the Week (November 30 - December 6)",
+          "summary_ko": "The Top AI Papers of the Week (November 30 - December 6)",
+          "url": "https://nlp.elvissaravia.com/p/top-ai-papers-of-the-week-476",
+          "source": "Elvis AI Newsletter",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-11T09:00:00+09:00",
-          "popularity": 19817,
-          "upvotes": 16,
-          "score": 26.0,
-          "importance_score": 18.0,
+          "published_at": "2026-12-07T02:45:21+09:00",
+          "popularity": 98,
+          "upvotes": 0,
+          "score": 17.8,
+          "importance_score": 9.8,
           "matched_keywords": [
-            "transformer",
-            "fine-tuning"
+            "ai",
+            "paper"
           ],
-          "engagement": {
-            "label": "Upvotes",
-            "value": 16
-          }
+          "engagement": null
         }
       ]
     },
@@ -68,43 +63,44 @@
       "title": "📰 News",
       "items": [
         {
-          "id": "209adf2a22654f9b567ea4b652bb84af",
+          "id": "8bb50778656997c25d8dd4c4d57d9ede",
           "index": 3,
-          "title": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”",
+          "title": "\"12시간 만에 3D 게임 제작\"...GPT-6.3 아스트라에 쏟아지는 호평",
           "title_ko": null,
-          "summary": "저작권이 있는 사진을 학습에 사용했다는 사실만으로 AI 모델 자체를 불법 복제물로 볼 수 없다는 영국 항소법원의 판결이 나왔다.",
+          "summary": "오픈AI의 최신 모델 \\'GPT-6.3 아스트라\\'가 출시 직후 개발자들로부터 좋은 반응을 얻고 있다.",
           "summary_ko": null,
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218379",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218392",
           "source": "AI Times",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-12T20:18:32+09:00",
+          "published_at": "2026-12-13T18:20:00+09:00",
           "popularity": 100,
           "upvotes": 0,
-          "score": 22.83,
-          "importance_score": 19.67,
+          "score": 25.89,
+          "importance_score": 19.77,
           "matched_keywords": [
             "ai",
+            "gpt",
             "모델"
           ],
           "engagement": null
         },
         {
-          "id": "3c9923f17bd498dda465b23ff7947e4b",
+          "id": "2595758794de47c9cf068d8482240ede",
           "index": 4,
-          "title": "오픈AI, 24시간 작업·영상 이해하는 'GPT-6.3 아스트라' 공개",
+          "title": "오픈AI, 내년 초 상장 추진…AI 기기 출시 내년으로 연기",
           "title_ko": null,
-          "summary": "오픈AI가 24시간 문제를 풀어내고 작업을 이어가는 'GPT-6.3 아스트라'를 12일 공개했다. 코딩·시각 디자인·전문 업무 성능이 강화되고 오디오와 영상까지 직접 이해하는 프런티어 인공지능(AI) 모델이다. 챗GPT·코덱스·API로 복잡한 소프트웨어(SW) 개발부터 하드웨어(HW) 설계, 콘텐츠 제작, 업무 분석까지 다양한 작업에 활용할 수 있다는 게 오픈AI 설명이다.",
+          "summary": "인공지능(AI) 모델 챗GPT 개발사 오픈AI가 내년 연초를 상장 목표 시점으로 설정한 것으로 나타났다. 오픈AI는 최근 내년 상반기 중에 기업공개(IPO)를 하겠다는 방침을 관련 업계에 공유했다고 비즈니스 인사이더가 복수 소식통을 인용해 12일(현지시간) 보도했다. 오픈AI는 이들에게 연초를 목표로 가능한 한 빨리 상장을 준비하겠다고 통지했다.",
           "summary_ko": null,
-          "url": "https://www.etnews.com/20261212000014",
+          "url": "https://www.etnews.com/20261213000056",
           "source": "전자신문 IT",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-12T09:55:09+09:00",
-          "popularity": 94,
+          "published_at": "2026-12-13T11:18:41+09:00",
+          "popularity": 80,
           "upvotes": 0,
-          "score": 23.07,
-          "importance_score": 14.74,
+          "score": 22.42,
+          "importance_score": 14.84,
           "matched_keywords": [
             "ai",
             "gpt",
@@ -119,8 +115,36 @@
       "title": "🔥 Trending",
       "items": [
         {
-          "id": "8d91c70bad42e0bfc23a865c0ff34168",
+          "id": "1d918bbd73bac4d2ecae34eee451f19f",
           "index": 5,
+          "title": "51bodila/jailbreak-ai — Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please re",
+          "title_ko": "51bodila/jailbreak-ai — Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please re",
+          "summary": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+          "summary_ko": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+          "url": "https://github.com/51bodila/jailbreak-ai",
+          "source": "GitHub Trending",
+          "section": "🔥 Trending",
+          "section_id": "trending",
+          "published_at": "2026-12-12T05:03:46+09:00",
+          "popularity": 238,
+          "upvotes": 238,
+          "score": 36.17,
+          "importance_score": 19.17,
+          "matched_keywords": [
+            "ai",
+            "gpt",
+            "claude",
+            "gemini",
+            "open weight"
+          ],
+          "engagement": {
+            "label": "Stars",
+            "value": 238
+          }
+        },
+        {
+          "id": "8d91c70bad42e0bfc23a865c0ff34168",
+          "index": 6,
           "title": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
           "title_ko": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
           "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
@@ -130,10 +154,10 @@
           "section": "🔥 Trending",
           "section_id": "trending",
           "published_at": "2026-12-12T20:46:44+09:00",
-          "popularity": 581,
-          "upvotes": 581,
-          "score": 38.22,
-          "importance_score": 32.15,
+          "popularity": 929,
+          "upvotes": 929,
+          "score": 35.32,
+          "importance_score": 24.71,
           "matched_keywords": [
             "ai",
             "agent",
@@ -141,32 +165,7 @@
           ],
           "engagement": {
             "label": "Stars",
-            "value": 581
-          }
-        },
-        {
-          "id": "07ad02f323b7b0e0e3813d07d890772d",
-          "index": 6,
-          "title": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, mater",
-          "title_ko": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, mater",
-          "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-          "summary_ko": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-          "url": "https://github.com/liebridunin1973/meshmuse",
-          "source": "GitHub Trending",
-          "section": "🔥 Trending",
-          "section_id": "trending",
-          "published_at": "2026-12-11T03:32:27+09:00",
-          "popularity": 1435,
-          "upvotes": 1435,
-          "score": 32.5,
-          "importance_score": 24.5,
-          "matched_keywords": [
-            "ai",
-            "mcp"
-          ],
-          "engagement": {
-            "label": "Stars",
-            "value": 1435
+            "value": 929
           }
         }
       ]
@@ -176,24 +175,24 @@
       "title": "💬 Community",
       "items": [
         {
-          "id": "99d36e180ef8fbb1d7188e7ac2f327ab",
+          "id": "3b17b8ec3674868b465db7821bbfa081",
           "index": 7,
-          "title": "OpenAI, 오디오와 동영상을 직접 이해하고 최대 24시간 작업하는 GPT-6.3 Astra 출시",
+          "title": "EBR(Energy-Based Reasoners): 에너지 경사 하강으로 추론하는 루프 모델에 대한 연구",
           "title_ko": null,
-          "summary": "핵심 요약 OpenAI가 새로운 플래그십 모델인 GPT-6.3 Astra를 출시 ChatGPT와 Codex에서는 Plus, Pro, Business, Edu, Enterprise 사용자에게 순차 제공되고, API 모델 ID는 gpt-6.3-astra 이며 요금은 GPT-6.2 Astra와 같습니다(100만 토큰당 입력 $8, 출력 $40).",
+          "summary": "핵심 요약 Energy-Based Reasoners 논문 은 루프 추론 모델의 새 구조인 EBR(Energy-Based Reasoner) 을 제안합니다. EBR은 잠재 상태를 갱신하는 규칙을 직접 학습하지 않고, 잠재 상태에 점수를 매기는 스칼라 에너지 함수를 학습한 뒤 그 경사 하강을 반복 갱신으로 씁니다. 같은 에너지가 개선 방향, 멈출 시점, 여러 후보 중 선택을 함께 맡습니다.",
           "summary_ko": null,
-          "url": "https://discuss.pytorch.kr/t/openai-24-gpt-6-3-astra/12834",
+          "url": "https://discuss.pytorch.kr/t/ebr-energy-based-reasoners/12716",
           "source": "PyTorch Korea",
           "section": "💬 Community",
           "section_id": "community",
-          "published_at": "2026-12-12T18:00:22+09:00",
-          "popularity": 100,
+          "published_at": "2026-12-13T10:30:09+09:00",
+          "popularity": 97,
           "upvotes": 0,
-          "score": 25.36,
-          "importance_score": 18.71,
+          "score": 23.95,
+          "importance_score": 16.21,
           "matched_keywords": [
-            "ai",
-            "gpt",
+            "추론",
+            "연구",
             "모델"
           ],
           "engagement": null
@@ -203,95 +202,68 @@
   ],
   "items": [
     {
-      "id": "bb9645338af05a83746bc9f720590dad",
+      "id": "75cd7ce60b681631e15c2d0895eb17dd",
       "index": 1,
-      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-      "title_ko": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-      "summary": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
-      "summary_ko": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editin…",
-      "url": "https://huggingface.co/papers/2612.17346",
-      "source": "Hugging Face Papers",
+      "title": "🤖 AI Agents Weekly: GPT-6.3 Astra, Muse Ember 1.1, Claude Duet, Nano Banana 3, Gemini Transcribe, Multi-Agent Governance, and More",
+      "title_ko": "🤖 AI Agents Weekly: GPT-6.3 Astra, Muse Ember 1.1, Claude Duet, Nano Banana 3, Gemini Transcribe, Multi-Agent Governance, and More",
+      "summary": "GPT-6.3 Astra, Muse Ember 1.1, Claude Duet, Nano Banana 3, Gemini Transcribe, Multi-Agent Governance, and More",
+      "summary_ko": "GPT-6.3 Astra, Muse Ember 1.1, Claude Duet, Nano Banana 3, Gemini Transcribe, Multi-Agent Governance, and More",
+      "url": "https://nlp.elvissaravia.com/p/ai-agents-weekly-gpt-63-astra-muse",
+      "source": "Elvis AI Newsletter",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-11T09:00:00+09:00",
-      "popularity": 307,
-      "upvotes": 34,
-      "score": 29.19,
-      "importance_score": 17.19,
-      "matched_keywords": [
-        "ai",
-        "fine-tuning",
-        "diffusion",
-        "training"
-      ],
-      "engagement": {
-        "label": "Upvotes",
-        "value": 34
-      }
-    },
-    {
-      "id": "538a541f520c20f8cc1dc16cb88808ef",
-      "index": 2,
-      "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
-      "title_ko": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
-      "summary": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse…",
-      "summary_ko": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by P…",
-      "url": "https://huggingface.co/papers/2612.13730",
-      "source": "Hugging Face Papers",
-      "section": "📄 Papers",
-      "section_id": "papers",
-      "published_at": "2026-12-11T09:00:00+09:00",
-      "popularity": 19817,
-      "upvotes": 16,
-      "score": 26.0,
-      "importance_score": 18.0,
-      "matched_keywords": [
-        "transformer",
-        "fine-tuning"
-      ],
-      "engagement": {
-        "label": "Upvotes",
-        "value": 16
-      }
-    },
-    {
-      "id": "209adf2a22654f9b567ea4b652bb84af",
-      "index": 3,
-      "title": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”",
-      "title_ko": null,
-      "summary": "저작권이 있는 사진을 학습에 사용했다는 사실만으로 AI 모델 자체를 불법 복제물로 볼 수 없다는 영국 항소법원의 판결이 나왔다.",
-      "summary_ko": null,
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218379",
-      "source": "AI Times",
-      "section": "📰 News",
-      "section_id": "news",
-      "published_at": "2026-12-12T20:18:32+09:00",
+      "published_at": "2026-12-13T04:00:24+09:00",
       "popularity": 100,
       "upvotes": 0,
-      "score": 22.83,
-      "importance_score": 19.67,
+      "score": 25.9,
+      "importance_score": 13.8,
       "matched_keywords": [
         "ai",
-        "모델"
+        "agent",
+        "gpt",
+        "claude",
+        "gemini"
       ],
       "engagement": null
     },
     {
-      "id": "3c9923f17bd498dda465b23ff7947e4b",
-      "index": 4,
-      "title": "오픈AI, 24시간 작업·영상 이해하는 'GPT-6.3 아스트라' 공개",
+      "id": "cbb54ec8e97b0a703b68e96c13ef6013",
+      "index": 2,
+      "title": "🥇Top AI Papers of the Week",
+      "title_ko": "🥇Top AI Papers of the Week",
+      "summary": "The Top AI Papers of the Week (November 30 - December 6)",
+      "summary_ko": "The Top AI Papers of the Week (November 30 - December 6)",
+      "url": "https://nlp.elvissaravia.com/p/top-ai-papers-of-the-week-476",
+      "source": "Elvis AI Newsletter",
+      "section": "📄 Papers",
+      "section_id": "papers",
+      "published_at": "2026-12-07T02:45:21+09:00",
+      "popularity": 98,
+      "upvotes": 0,
+      "score": 17.8,
+      "importance_score": 9.8,
+      "matched_keywords": [
+        "ai",
+        "paper"
+      ],
+      "engagement": null
+    },
+    {
+      "id": "8bb50778656997c25d8dd4c4d57d9ede",
+      "index": 3,
+      "title": "\"12시간 만에 3D 게임 제작\"...GPT-6.3 아스트라에 쏟아지는 호평",
       "title_ko": null,
-      "summary": "오픈AI가 24시간 문제를 풀어내고 작업을 이어가는 'GPT-6.3 아스트라'를 12일 공개했다. 코딩·시각 디자인·전문 업무 성능이 강화되고 오디오와 영상까지 직접 이해하는 프런티어 인공지능(AI) 모델이다. 챗GPT·코덱스·API로 복잡한 소프트웨어(SW) 개발부터 하드웨어(HW) 설계, 콘텐츠 제작, 업무 분석까지 다양한 작업에 활용할 수 있다는 게 오픈AI 설명이다.",
+      "summary": "오픈AI의 최신 모델 \\'GPT-6.3 아스트라\\'가 출시 직후 개발자들로부터 좋은 반응을 얻고 있다.",
       "summary_ko": null,
-      "url": "https://www.etnews.com/20261212000014",
-      "source": "전자신문 IT",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218392",
+      "source": "AI Times",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-12T09:55:09+09:00",
-      "popularity": 94,
+      "published_at": "2026-12-13T18:20:00+09:00",
+      "popularity": 100,
       "upvotes": 0,
-      "score": 23.07,
-      "importance_score": 14.74,
+      "score": 25.89,
+      "importance_score": 19.77,
       "matched_keywords": [
         "ai",
         "gpt",
@@ -300,8 +272,59 @@
       "engagement": null
     },
     {
-      "id": "8d91c70bad42e0bfc23a865c0ff34168",
+      "id": "2595758794de47c9cf068d8482240ede",
+      "index": 4,
+      "title": "오픈AI, 내년 초 상장 추진…AI 기기 출시 내년으로 연기",
+      "title_ko": null,
+      "summary": "인공지능(AI) 모델 챗GPT 개발사 오픈AI가 내년 연초를 상장 목표 시점으로 설정한 것으로 나타났다. 오픈AI는 최근 내년 상반기 중에 기업공개(IPO)를 하겠다는 방침을 관련 업계에 공유했다고 비즈니스 인사이더가 복수 소식통을 인용해 12일(현지시간) 보도했다. 오픈AI는 이들에게 연초를 목표로 가능한 한 빨리 상장을 준비하겠다고 통지했다.",
+      "summary_ko": null,
+      "url": "https://www.etnews.com/20261213000056",
+      "source": "전자신문 IT",
+      "section": "📰 News",
+      "section_id": "news",
+      "published_at": "2026-12-13T11:18:41+09:00",
+      "popularity": 80,
+      "upvotes": 0,
+      "score": 22.42,
+      "importance_score": 14.84,
+      "matched_keywords": [
+        "ai",
+        "gpt",
+        "모델"
+      ],
+      "engagement": null
+    },
+    {
+      "id": "1d918bbd73bac4d2ecae34eee451f19f",
       "index": 5,
+      "title": "51bodila/jailbreak-ai — Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please re",
+      "title_ko": "51bodila/jailbreak-ai — Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please re",
+      "summary": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+      "summary_ko": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+      "url": "https://github.com/51bodila/jailbreak-ai",
+      "source": "GitHub Trending",
+      "section": "🔥 Trending",
+      "section_id": "trending",
+      "published_at": "2026-12-12T05:03:46+09:00",
+      "popularity": 238,
+      "upvotes": 238,
+      "score": 36.17,
+      "importance_score": 19.17,
+      "matched_keywords": [
+        "ai",
+        "gpt",
+        "claude",
+        "gemini",
+        "open weight"
+      ],
+      "engagement": {
+        "label": "Stars",
+        "value": 238
+      }
+    },
+    {
+      "id": "8d91c70bad42e0bfc23a865c0ff34168",
+      "index": 6,
       "title": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
       "title_ko": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
       "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
@@ -311,10 +334,10 @@
       "section": "🔥 Trending",
       "section_id": "trending",
       "published_at": "2026-12-12T20:46:44+09:00",
-      "popularity": 581,
-      "upvotes": 581,
-      "score": 38.22,
-      "importance_score": 32.15,
+      "popularity": 929,
+      "upvotes": 929,
+      "score": 35.32,
+      "importance_score": 24.71,
       "matched_keywords": [
         "ai",
         "agent",
@@ -322,53 +345,28 @@
       ],
       "engagement": {
         "label": "Stars",
-        "value": 581
+        "value": 929
       }
     },
     {
-      "id": "07ad02f323b7b0e0e3813d07d890772d",
-      "index": 6,
-      "title": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, mater",
-      "title_ko": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, mater",
-      "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-      "summary_ko": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-      "url": "https://github.com/liebridunin1973/meshmuse",
-      "source": "GitHub Trending",
-      "section": "🔥 Trending",
-      "section_id": "trending",
-      "published_at": "2026-12-11T03:32:27+09:00",
-      "popularity": 1435,
-      "upvotes": 1435,
-      "score": 32.5,
-      "importance_score": 24.5,
-      "matched_keywords": [
-        "ai",
-        "mcp"
-      ],
-      "engagement": {
-        "label": "Stars",
-        "value": 1435
-      }
-    },
-    {
-      "id": "99d36e180ef8fbb1d7188e7ac2f327ab",
+      "id": "3b17b8ec3674868b465db7821bbfa081",
       "index": 7,
-      "title": "OpenAI, 오디오와 동영상을 직접 이해하고 최대 24시간 작업하는 GPT-6.3 Astra 출시",
+      "title": "EBR(Energy-Based Reasoners): 에너지 경사 하강으로 추론하는 루프 모델에 대한 연구",
       "title_ko": null,
-      "summary": "핵심 요약 OpenAI가 새로운 플래그십 모델인 GPT-6.3 Astra를 출시 ChatGPT와 Codex에서는 Plus, Pro, Business, Edu, Enterprise 사용자에게 순차 제공되고, API 모델 ID는 gpt-6.3-astra 이며 요금은 GPT-6.2 Astra와 같습니다(100만 토큰당 입력 $8, 출력 $40).",
+      "summary": "핵심 요약 Energy-Based Reasoners 논문 은 루프 추론 모델의 새 구조인 EBR(Energy-Based Reasoner) 을 제안합니다. EBR은 잠재 상태를 갱신하는 규칙을 직접 학습하지 않고, 잠재 상태에 점수를 매기는 스칼라 에너지 함수를 학습한 뒤 그 경사 하강을 반복 갱신으로 씁니다. 같은 에너지가 개선 방향, 멈출 시점, 여러 후보 중 선택을 함께 맡습니다.",
       "summary_ko": null,
-      "url": "https://discuss.pytorch.kr/t/openai-24-gpt-6-3-astra/12834",
+      "url": "https://discuss.pytorch.kr/t/ebr-energy-based-reasoners/12716",
       "source": "PyTorch Korea",
       "section": "💬 Community",
       "section_id": "community",
-      "published_at": "2026-12-12T18:00:22+09:00",
-      "popularity": 100,
+      "published_at": "2026-12-13T10:30:09+09:00",
+      "popularity": 97,
       "upvotes": 0,
-      "score": 25.36,
-      "importance_score": 18.71,
+      "score": 23.95,
+      "importance_score": 16.21,
       "matched_keywords": [
-        "ai",
-        "gpt",
+        "추론",
+        "연구",
         "모델"
       ],
       "engagement": null
