@@ -5,9 +5,45 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:24:42 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:56:56 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>SoloSpec: NVIDIA가 공개한, LoRA로 LLM이 스스로 초안을 쓰고 검증하는 추측 디코딩에 대한 연구</title>
+      <link>https://discuss.pytorch.kr/t/solospec-nvidia-lora-llm/12849</link>
+      <description>핵심 요약 SoloSpec 은 NVIDIA가 공개한 추측 디코딩(Speculative Decoding) 기법으로, 가중치를 동결한 자기회귀(AR, Autoregressive) LLM에 LoRA만 학습합니다. 그러면 같은 모델이 초안 작성과 검증을 모두 맡습니다. 코드는 NVlabs/SoloSpec 저장소 에 MIT 라이선스로 공개되어 있습니다.</description>
+      <pubDate>Mon, 14 Dec 2026 20:00:17 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/solospec-nvidia-lora-llm/12849">PyTorch Korea</source>
+      <guid isPermaLink="false">46ec1944a9c385de14bc3a43aecb4067</guid>
+    </item>
+    <item>
+      <title>Universal Brain Model: Meta가 공개한, EEG와 fMRI 등 5종 뇌 기록을 함께 학습한 파운데이션 모델 (단, 가중치는 비상업용)</title>
+      <link>https://discuss.pytorch.kr/t/universal-brain-model-meta-eeg-fmri-5/12830</link>
+      <description>핵심 요약 Meta FAIR Brain &amp; AI 팀이 Universal Brain Model 소개 블로그 와 논문 PDF 를 공개했습니다. EEG, MEG, iEEG, fMRI, fNIRS 다섯 종류의 뇌 기록 장치를 하나의 트랜스포머 인코더로 학습한 파운데이션 모델입니다. 사전학습 데이터는 공개 연구 526건에서 모은 113.1k 시간 분량입니다.</description>
+      <pubDate>Mon, 14 Dec 2026 11:30:39 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/universal-brain-model-meta-eeg-fmri-5/12830">PyTorch Korea</source>
+      <guid isPermaLink="false">22ed7e05805a3a0606f3a986b2e1cea9</guid>
+    </item>
+    <item>
+      <title>DPulse: 타깃 모델의 층을 재사용해 VRAM 73MB만 더 쓰는 Qwen3.5, Qwen3.8용 추측 디코딩 어댑터 공개 (단, 비상업 라이선스)</title>
+      <link>https://discuss.pytorch.kr/t/dpulse-vram-73mb-qwen3-5-qwen3-8/12848</link>
+      <description>핵심 요약 DPulse GitHub 저장소 는 Qwen3.5-9B와 Qwen3.8-27B용 추측 디코딩(Speculative Decoding) 초안 어댑터와 학습 코드를 공개했습니다. 별도 초안 모델 없이 타깃 모델의 임베딩, 마지막 전체 어텐션 층, lm_head 를 빌려 쓰며, 추가 가중치는 Q4_0 기준 73.2MB(9B)와 110.5MB(27B)입니다.</description>
+      <pubDate>Mon, 14 Dec 2026 16:00:25 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/dpulse-vram-73mb-qwen3-5-qwen3-8/12848">PyTorch Korea</source>
+      <guid isPermaLink="false">9fabf2f752e03f9630ca4970690811a2</guid>
+    </item>
+    <item>
+      <title>RAG 답변의 근거, PDF 어디에 있는지 보여 줄 수 있으신가요?</title>
+      <link>https://discuss.pytorch.kr/t/rag-pdf/12846</link>
+      <description>RAG 시스템을 만들다 보면 꼭 이런 질문을 하게 됩니다. "답변한 그 내용이 문서 어디에 나와?" 그런데 막상 청크에 남겨 둔 건 파일 이름이랑 페이지 번호 정도라서, 해당 문장을 바로 짚어 주기가 어렵습니다. 사실 PDF에는 단어마다 페이지 위 좌표가 들어 있습니다.</description>
+      <pubDate>Mon, 14 Dec 2026 11:27:35 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/rag-pdf/12846">PyTorch Korea</source>
+      <guid isPermaLink="false">614afa7c92210bc598b3c7484eadb832</guid>
+    </item>
     <item>
       <title>[2026/12/14 ~ 20] 이번 주에 살펴볼 만한 AI/ML 논문 모음</title>
       <link>https://discuss.pytorch.kr/t/2026-12-14-20-ai-ml/12844</link>
@@ -421,42 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/e-means-meta-fair-k-means-25-epoch-10-1-epoch/12726">PyTorch Korea</source>
       <guid isPermaLink="false">af1ccb1b361c7e051ceacc6f9a709f2b</guid>
-    </item>
-    <item>
-      <title>CellGemma: Google DeepMind가 공개한, Gemma 4 E4B 기반 세포 반응 예측 모델</title>
-      <link>https://discuss.pytorch.kr/t/cellgemma-google-deepmind-gemma-4-e4b/12724</link>
-      <description>핵심 요약 Google DeepMind가 세포의 약물, 유전자 반응을 예측하는 모델 CellGemma 를 2026년 12월 1일 Apache 2.0으로 공개했습니다. Gemma 4 E4B의 명령어 튜닝 체크포인트(유효 매개변수 45억 개)를 미세조정(Fine-tuning)한 모델입니다.</description>
-      <pubDate>Thu, 03 Dec 2026 13:00:00 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/cellgemma-google-deepmind-gemma-4-e4b/12724">PyTorch Korea</source>
-      <guid isPermaLink="false">0fe83196c640f54c3c7c3dad51a7d41f</guid>
-    </item>
-    <item>
-      <title>작은 모델 기반의 멀티 에이전트 군집 학습: Qwen3-0.6B 에이전트 4개가 RL로 소통을 배워 성공률 6.6% → 82.3%</title>
-      <link>https://discuss.pytorch.kr/t/qwen3-0-6b-4-rl-6-6-82-3/12671</link>
-      <description>핵심 요약 Hugging Face가 멀티 에이전트 스웜 구축, 학습, 평가 시리즈의 1편 을 공개했습니다. Qwen3-0.6B 하나를 공유하는 에이전트 4개가 강화학습으로 서로 메시지를 주고받는 법을 배우는 실험입니다. 75번의 업데이트 동안 학습 배치의 팀 성공률은 6.6%에서 82.3%로 올랐고, 팀당 생성 토큰은 37.4% 줄었습니다.</description>
-      <pubDate>Thu, 03 Dec 2026 16:30:22 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/qwen3-0-6b-4-rl-6-6-82-3/12671">PyTorch Korea</source>
-      <guid isPermaLink="false">12640ac4b4e166d3fe35eb430ad4dc9f</guid>
-    </item>
-    <item>
-      <title>Motifcode: 국산 오픈 웨이트 모델 Motif-3의 도구 호출 특성에 맞춰 만든 터미널 코딩 에이전트</title>
-      <link>https://discuss.pytorch.kr/t/motifcode-motif-3/12715</link>
-      <description>핵심 요약 Motifcode 는 모티프테크놀로지스의 오픈 웨이트 모델 Motif-3 하나만을 대상으로 도구 호출 복구, 프롬프트 배치, 실패 처리를 설계한 터미널 코딩 에이전트입니다.</description>
-      <pubDate>Thu, 03 Dec 2026 08:30:37 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/motifcode-motif-3/12715">PyTorch Korea</source>
-      <guid isPermaLink="false">599e02a46ffecee250b302a40cfbc702</guid>
-    </item>
-    <item>
-      <title>Inkling 2 Mini 및 GLM-5.4 모델에 적용된 Looped Transformer의 구조를 소형 모델로 직접 학습하고 설명한 연구 소개</title>
-      <link>https://discuss.pytorch.kr/t/inkling-2-mini-glm-5-4-looped-transformer/12700</link>
-      <description>핵심 요약 Hugging Face의 David Louapre가 Looped transformers 글 (2026년 11월 25일)에서 Inkling 2 Mini와 GLM-5.4가 쓰는 루프 구조를 설명했습니다. 저자는 파라미터 63만~202만 개짜리 트랜스포머를 직접 학습해 그 원리를 시험했습니다. 원문 그림에 쓰인 실행에는 A10G GPU 약 3.5시간이 들었습니다.</description>
-      <pubDate>Wed, 02 Dec 2026 11:30:34 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/inkling-2-mini-glm-5-4-looped-transformer/12700">PyTorch Korea</source>
-      <guid isPermaLink="false">fa3491ca1703af66431be2f30c834c7c</guid>
     </item>
   </channel>
 </rss>

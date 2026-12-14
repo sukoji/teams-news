@@ -5,9 +5,324 @@
     <link>https://sukoji.github.io/teams-news/feed/papers.xml</link>
     <description>📄 Papers — AI research from Hugging Face Daily Papers</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:24:42 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:56:56 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence</title>
+      <link>https://huggingface.co/papers/2612.16318</link>
+      <description>We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoni…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.16318">Hugging Face Papers</source>
+      <guid isPermaLink="false">7724495c6509588416cb6ade53ab3834</guid>
+    </item>
+    <item>
+      <title>Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model</title>
+      <link>https://huggingface.co/papers/2612.18943</link>
+      <description>Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics.</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.18943">Hugging Face Papers</source>
+      <guid isPermaLink="false">1ee78fa2e10bb689a811171217d2622d</guid>
+    </item>
+    <item>
+      <title>From My Robot to Yours: Turning Local Experience into Transferable Robot Skills</title>
+      <link>https://huggingface.co/papers/2612.17072</link>
+      <description>OpenSauce separates platform-agnostic task skills from platform-specific environment interfaces, allowing coding agents to transfer robot experience across embodiments and scenes…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.17072">Hugging Face Papers</source>
+      <guid isPermaLink="false">0c1ec6f941892fa0029215cafed576f7</guid>
+    </item>
+    <item>
+      <title>Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces</title>
+      <link>https://huggingface.co/papers/2612.18627</link>
+      <description>Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.18627">Hugging Face Papers</source>
+      <guid isPermaLink="false">999bfc3e3aa4bee6755ac18cae76fba3</guid>
+    </item>
+    <item>
+      <title>CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information</title>
+      <link>https://huggingface.co/papers/2612.18226</link>
+      <description>CoWISE jointly trains a shared-backbone world model and agent so task outcomes shape the world model’s predictions, improving agent decisions and robustness with small 7B/9B model…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.18226">Hugging Face Papers</source>
+      <guid isPermaLink="false">000e00413a97c78257a16839e2b0a78a</guid>
+    </item>
+    <item>
+      <title>Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents</title>
+      <link>https://huggingface.co/papers/2612.13193</link>
+      <description>Robota-RSI automates recursive self-improvement of robot-use harnesses.</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.13193">Hugging Face Papers</source>
+      <guid isPermaLink="false">342619472458582eaad2952b65bc3e40</guid>
+    </item>
+    <item>
+      <title>LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems</title>
+      <link>https://huggingface.co/papers/2612.03355</link>
+      <description>While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model infe…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.03355">Hugging Face Papers</source>
+      <guid isPermaLink="false">5fbb81f10e3bdfbd75e345bce82334e0</guid>
+    </item>
+    <item>
+      <title>Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion</title>
+      <link>https://huggingface.co/papers/2612.16349</link>
+      <description>Frame Attention reconstructs sparse video diffusion transformer attention using calibrated per-head spatial templates and pooled attention masses, achieving near-dense video quali…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.16349">Hugging Face Papers</source>
+      <guid isPermaLink="false">eaee814c1e785fa720d5a9941ad03b96</guid>
+    </item>
+    <item>
+      <title>Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams</title>
+      <link>https://huggingface.co/papers/2612.12697</link>
+      <description>We present Loxi-Edit, a 1.3B four-step autoregressive diffusion model that replaces a performer in live video with the character in a single reference image while preserving the m…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.12697">Hugging Face Papers</source>
+      <guid isPermaLink="false">a04d42275a21ddc120bfd3866b079b3f</guid>
+    </item>
+    <item>
+      <title>X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents</title>
+      <link>https://huggingface.co/papers/2612.14829</link>
+      <description>Real-time voice agents are evolving from pure conversation to performing tasks for users during interaction, making it essential to sustain natural dialogue while long-running tas…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.14829">Hugging Face Papers</source>
+      <guid isPermaLink="false">d6a887fbf7fa2d2d1c3fc28147bd382e</guid>
+    </item>
+    <item>
+      <title>SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow</title>
+      <link>https://huggingface.co/papers/2612.09384</link>
+      <description>SiliconCoder, a 27B code LLM for semiconductor engineering, uses a knowledge-tree-driven data flywheel and two-stage training to improve domain coding ability, outperforming its b…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.09384">Hugging Face Papers</source>
+      <guid isPermaLink="false">3900dacd9e0f821e5aba0e48d91dbf80</guid>
+    </item>
+    <item>
+      <title>StreamJIT: Duplex inference for Timely Proactive Video Interaction</title>
+      <link>https://huggingface.co/papers/2612.15490</link>
+      <description>StreamJIT decouples answer preparation from notification delivery using a duplex architecture and temporal notification module to enable low-latency proactive streaming video moni…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.15490">Hugging Face Papers</source>
+      <guid isPermaLink="false">a08777f4914b4ee3d833fc0df893b90b</guid>
+    </item>
+    <item>
+      <title>MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation</title>
+      <link>https://huggingface.co/papers/2612.18167</link>
+      <description>The growing use of AI agents in scientific literature analysis increases the need for optical chemical structure recognition (OCSR) that reliably converts molecular diagrams into…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.18167">Hugging Face Papers</source>
+      <guid isPermaLink="false">aa36d80333a5d2e2aea6ec4c0d426729</guid>
+    </item>
+    <item>
+      <title>Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners</title>
+      <link>https://huggingface.co/papers/2612.17541</link>
+      <description>A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner.</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.17541">Hugging Face Papers</source>
+      <guid isPermaLink="false">8bab84731970b407060891d1faf8daea</guid>
+    </item>
+    <item>
+      <title>ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting</title>
+      <link>https://huggingface.co/papers/2612.12443</link>
+      <description>ProbTraj provides a benchmark and post-training approach for probabilistic forecasters, using trajectory-based distillation and outcome-dominated reinforcement learning to improve…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.12443">Hugging Face Papers</source>
+      <guid isPermaLink="false">6c601bcbce7ead19770a0d514831476f</guid>
+    </item>
+    <item>
+      <title>Action-Conditioned Video World Model as a Generalist Robotic Data Platform</title>
+      <link>https://huggingface.co/papers/2612.18985</link>
+      <description>An action-conditioned video world model is adapted into a robotic data platform that generates audited clips with commanded actions and provenance, improving video quality and act…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.18985">Hugging Face Papers</source>
+      <guid isPermaLink="false">10c1f5dd89d76b1bf31a6eb69fda0874</guid>
+    </item>
+    <item>
+      <title>VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents</title>
+      <link>https://huggingface.co/papers/2612.14598</link>
+      <description>VistaSpec is a lossless, retraining-free method that compacts drafter context and rectifies shifted target features to prevent speedup erosion in long-horizon multimodal agents, a…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.14598">Hugging Face Papers</source>
+      <guid isPermaLink="false">ace6f8a5886b848112ad76e851461e68</guid>
+    </item>
+    <item>
+      <title>SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions</title>
+      <link>https://huggingface.co/papers/2612.17741</link>
+      <description>SwingState evaluates AI forecasting agents on 2026 U.S.</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.17741">Hugging Face Papers</source>
+      <guid isPermaLink="false">7b8595e1019d9d6dd5df9a20a827df9d</guid>
+    </item>
+    <item>
+      <title>Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps</title>
+      <link>https://huggingface.co/papers/2612.18631</link>
+      <description>Unbiased random-feature linearization of causal softmax attention incurs exponentially growing kernel-approximation errors that can degrade downstream performance without addition…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.18631">Hugging Face Papers</source>
+      <guid isPermaLink="false">bee415aeedf5953474879b4f82741095</guid>
+    </item>
+    <item>
+      <title>RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement</title>
+      <link>https://huggingface.co/papers/2612.18769</link>
+      <description>RSI-Compass is an open evaluation framework and benchmark suite that measures autonomous research, self-improvement, and recursive self-improvement under leakage-free controls, re…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.18769">Hugging Face Papers</source>
+      <guid isPermaLink="false">80004b667322647501cd467671e4324e</guid>
+    </item>
+    <item>
+      <title>Harnessing Intact Semantic Representation for Discrete Visual Generation</title>
+      <link>https://huggingface.co/papers/2612.03282</link>
+      <description>Discrete diffusion for visual generation offers a promising path toward unified multimodal modeling through its compatibility with language models and efficient parallel sampling.</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.03282">Hugging Face Papers</source>
+      <guid isPermaLink="false">36bb7b6941f4712418d218309619eddb</guid>
+    </item>
+    <item>
+      <title>From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking</title>
+      <link>https://huggingface.co/papers/2612.17179</link>
+      <description>CheckmateRTL is an end-to-end post-training recipe that combines teacher distillation and reinforcement learning from verifiable rewards to improve SystemVerilog testbench stimulu…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.17179">Hugging Face Papers</source>
+      <guid isPermaLink="false">80220bb40c6c73de88325280f55f563a</guid>
+    </item>
+    <item>
+      <title>MAGE: Metric Agentic Geometry Estimation using Accidental Rulers</title>
+      <link>https://huggingface.co/papers/2612.17342</link>
+      <description>An agentic pipeline uses objects with known physical dimensions in images and videos as scale references to curate a large metric depth dataset and train a monocular metric depth…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.17342">Hugging Face Papers</source>
+      <guid isPermaLink="false">b46325cc28c266fc7a68ffe6f7979cbe</guid>
+    </item>
+    <item>
+      <title>WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models</title>
+      <link>https://huggingface.co/papers/2612.18324</link>
+      <description>WaveRL is a reinforcement learning framework that uses waveforms as a common interface to distill expressive speech generation from specialized TTS models into large audio languag…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.18324">Hugging Face Papers</source>
+      <guid isPermaLink="false">e0183a9a70944636a8ac54b3630efced</guid>
+    </item>
+    <item>
+      <title>SuperArt: Articulated Object Decomposition with Consistent Superquadrics</title>
+      <link>https://huggingface.co/papers/2612.10413</link>
+      <description>SuperArt jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds by alternating attention within and across states, improving rec…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.10413">Hugging Face Papers</source>
+      <guid isPermaLink="false">a20068b1665dc8f8be4444b66e8b7392</guid>
+    </item>
+    <item>
+      <title>ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation</title>
+      <link>https://huggingface.co/papers/2612.16368</link>
+      <description>ResiSight is an on-policy self-distillation framework that adapts a single decoder across visual-token budgets by using teacher disagreement between full and retained visual-token…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.16368">Hugging Face Papers</source>
+      <guid isPermaLink="false">ab78392d414ab6bd41f9d37cb8800e53</guid>
+    </item>
+    <item>
+      <title>TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection</title>
+      <link>https://huggingface.co/papers/2612.18922</link>
+      <description>TRACER detects diverse image forgeries by jointly modeling fine-grained and logical deviations from real-image distributions, achieving strong generalization to unseen synthetic i…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.18922">Hugging Face Papers</source>
+      <guid isPermaLink="false">768d5fb621d637e229d8f7dc294b6ef7</guid>
+    </item>
+    <item>
+      <title>DecisionScore: Exploring Decision Models for Summarization Evaluation</title>
+      <link>https://huggingface.co/papers/2612.15773</link>
+      <description>A decision-model-based framework for summarization evaluation achieves strong faithfulness and coverage judgments with lower cost and efficient single-pass inference.</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.15773">Hugging Face Papers</source>
+      <guid isPermaLink="false">11fb0ecfbf009c0ed6283d13684e2833</guid>
+    </item>
+    <item>
+      <title>Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding</title>
+      <link>https://huggingface.co/papers/2612.17323</link>
+      <description>A framework supervises vision-language models to ground task-driven 3D evidence and reason over it for video spatial question answering, improving accuracy over answer-only traini…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.17323">Hugging Face Papers</source>
+      <guid isPermaLink="false">7a4a3bec3cd87dd5e8c3e5a8cb3aa8e9</guid>
+    </item>
+    <item>
+      <title>AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization</title>
+      <link>https://huggingface.co/papers/2612.12533</link>
+      <description>AnyTool-Agent uses API specifications and sandbox execution to synthesize verified tool-use tasks and optimize policies with execution-grounded action scoring, improving adaptatio…</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.12533">Hugging Face Papers</source>
+      <guid isPermaLink="false">953cd8264a28f15f75ca9616cb011bc7</guid>
+    </item>
+    <item>
+      <title>Async Attention</title>
+      <link>https://huggingface.co/papers/2612.13771</link>
+      <description>Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory.</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.13771">Hugging Face Papers</source>
+      <guid isPermaLink="false">2f1df256d1fd28de7c7e6dbc9f506a92</guid>
+    </item>
+    <item>
+      <title>Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines</title>
+      <link>https://huggingface.co/papers/2612.12662</link>
+      <description>Evaluating video generation pipelines requires assessing both the quality of generated videos and how user requirements are preserved and realized across pipeline stages.</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.12662">Hugging Face Papers</source>
+      <guid isPermaLink="false">c4100c68736dd0f57b5dfefff44c5c28</guid>
+    </item>
+    <item>
+      <title>PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?</title>
+      <link>https://huggingface.co/papers/2612.13924</link>
+      <description>When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it.</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.13924">Hugging Face Papers</source>
+      <guid isPermaLink="false">e02519bd16305e4cd21757684103f76e</guid>
+    </item>
+    <item>
+      <title>Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice</title>
+      <link>https://huggingface.co/papers/2612.18043</link>
+      <description>Precision assembly can leave parts tilted or partially seated even when visual observations suggest success.</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.18043">Hugging Face Papers</source>
+      <guid isPermaLink="false">3a3501c3a2908cde96272615df638732</guid>
+    </item>
+    <item>
+      <title>Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views</title>
+      <link>https://huggingface.co/papers/2612.16782</link>
+      <description>Grog3D grounds a voxel-based 3D generator in points from a feed-forward reconstructor to produce complete textured scene meshes from unposed images and generalize to real captures.</description>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.16782">Hugging Face Papers</source>
+      <guid isPermaLink="false">42d58a8ff4ce6dad241e63970a4ae0d6</guid>
+    </item>
     <item>
       <title>🥇Top AI Papers of the Week</title>
       <link>https://nlp.elvissaravia.com/p/top-ai-papers-of-the-week-d09</link>
@@ -142,321 +457,6 @@
       <category>papers</category>
       <source url="https://huggingface.co/papers/2612.17284">Hugging Face Papers</source>
       <guid isPermaLink="false">11239ba8e5e930727c1fe15b7a3adcd4</guid>
-    </item>
-    <item>
-      <title>Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images</title>
-      <link>https://huggingface.co/papers/2612.16118</link>
-      <description>TrustCC enhances remote sensing image change captioning reliability by grounding scene-level semantics from a vision-language model and modeling asymmetric addition/removal change…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.16118">Hugging Face Papers</source>
-      <guid isPermaLink="false">5fb06e8cc5e3a26cb0096b627af84499</guid>
-    </item>
-    <item>
-      <title>Code as Pixels: Language Model Programs for Better Image Diffusion</title>
-      <link>https://huggingface.co/papers/2612.17346</link>
-      <description>A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editin…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.17346">Hugging Face Papers</source>
-      <guid isPermaLink="false">bb9645338af05a83746bc9f720590dad</guid>
-    </item>
-    <item>
-      <title>KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning</title>
-      <link>https://huggingface.co/papers/2612.13730</link>
-      <description>Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by P…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.13730">Hugging Face Papers</source>
-      <guid isPermaLink="false">538a541f520c20f8cc1dc16cb88808ef</guid>
-    </item>
-    <item>
-      <title>JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models</title>
-      <link>https://huggingface.co/papers/2612.16321</link>
-      <description>JoyAI-Retail-VL is a family of retail-focused multimodal language models in 27B dense, 35B-A3B mixture-of-experts, and 4B dense sizes that combines e-commerce domain data, progres…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.16321">Hugging Face Papers</source>
-      <guid isPermaLink="false">b6a52a6d5fd7f425eff4481dbe358bd0</guid>
-    </item>
-    <item>
-      <title>Into the Continuum: Efficient Semi-Continuous Diffusion LLMs</title>
-      <link>https://huggingface.co/papers/2612.16310</link>
-      <description>A low-data conversion method turns pretrained autoregressive language models into blockwise continuous-state generators through joint endpoint reconstruction and interior denoisin…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.16310">Hugging Face Papers</source>
-      <guid isPermaLink="false">2eadcf1bce9a922e22ca6732b6774b03</guid>
-    </item>
-    <item>
-      <title>3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications</title>
-      <link>https://huggingface.co/papers/2612.17181</link>
-      <description>3D coding unifies programmatic representations of spatial and dynamic content, surveys generation and evaluation methods, and outlines applications and open challenges for editabl…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.17181">Hugging Face Papers</source>
-      <guid isPermaLink="false">1b20f522b0e96a2b546a50f4d8f63f83</guid>
-    </item>
-    <item>
-      <title>C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions</title>
-      <link>https://huggingface.co/papers/2612.16893</link>
-      <description>A benchmark and training-free agent are developed to systematically evaluate and improve complex instruction-guided image editing, exposing limitations in existing models and achi…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.16893">Hugging Face Papers</source>
-      <guid isPermaLink="false">c95296bb966d33832edaf4003b1bc24f</guid>
-    </item>
-    <item>
-      <title>Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</title>
-      <link>https://huggingface.co/papers/2612.15631</link>
-      <description>Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform.</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.15631">Hugging Face Papers</source>
-      <guid isPermaLink="false">dbe7984a40887ae48719e6cc76a6d794</guid>
-    </item>
-    <item>
-      <title>Understanding and Harnessing Latent Knowledge in Large Foundation Models</title>
-      <link>https://huggingface.co/papers/2612.17246</link>
-      <description>Latent knowledge in large foundation models is defined and examined through behavioral comparisons, probes, interventions, and reuse tests to determine when models access, use, or…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.17246">Hugging Face Papers</source>
-      <guid isPermaLink="false">c7905777023bb852d4a2b70051af45c1</guid>
-    </item>
-    <item>
-      <title>H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection</title>
-      <link>https://huggingface.co/papers/2612.14489</link>
-      <description>A hierarchical hybrid vision transformer detector distills multi-scale features from a plain ViT teacher to improve small-object detection and achieves state-of-the-art real-time…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.14489">Hugging Face Papers</source>
-      <guid isPermaLink="false">a0898a0dd54f8496de279ba12f9768d8</guid>
-    </item>
-    <item>
-      <title>Can Coding Agents Build Search Engines?</title>
-      <link>https://huggingface.co/papers/2612.16984</link>
-      <description>A benchmark of 47 realistic tasks evaluates coding agents on building and optimizing search engines, revealing limitations in task adaptation, quality-latency trade-offs, validati…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.16984">Hugging Face Papers</source>
-      <guid isPermaLink="false">d89126c1f06cadb0640c91cd84d9518b</guid>
-    </item>
-    <item>
-      <title>Planopolis: From a Single Layout to a Realistic 3D Urban World</title>
-      <link>https://huggingface.co/papers/2612.16851</link>
-      <description>Planopolis generates detailed semantic urban meshes from semantic and height maps by cascading semantic conditioning across generation stages and using video diffusion for realist…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.16851">Hugging Face Papers</source>
-      <guid isPermaLink="false">b45e7c2123dcd47b3cc4c1bacf4a4ae7</guid>
-    </item>
-    <item>
-      <title>MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos</title>
-      <link>https://huggingface.co/papers/2612.16918</link>
-      <description>A framework learns latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling, uses them as pseudo-labels to pretrain vision-language-action mod…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.16918">Hugging Face Papers</source>
-      <guid isPermaLink="false">59b6d0bb3d29cbd0db5312e39da0aa30</guid>
-    </item>
-    <item>
-      <title>Multi-LoRA Training: Synchronization Is All Devices Don't Need</title>
-      <link>https://huggingface.co/papers/2612.15016</link>
-      <description>Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads.</description>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.15016">Hugging Face Papers</source>
-      <guid isPermaLink="false">be99ebba7854aea473bc5420c8719cd7</guid>
-    </item>
-    <item>
-      <title>PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent</title>
-      <link>https://huggingface.co/papers/2612.17172</link>
-      <description>Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization.</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.17172">Hugging Face Papers</source>
-      <guid isPermaLink="false">276049784bdb83e3dddde200cefd83d1</guid>
-    </item>
-    <item>
-      <title>4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution</title>
-      <link>https://huggingface.co/papers/2612.01299</link>
-      <description>4K4World reconstructs 3D Gaussian scenes from fewer than ten forward-facing 4K images in about two seconds, using a sparse non-uniform frustum voxel grid and progressive feature i…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.01299">Hugging Face Papers</source>
-      <guid isPermaLink="false">60b09ec5acdfa24a52d866f4baf02b82</guid>
-    </item>
-    <item>
-      <title>Object Anchor:Scaling Instance-Centric Generative Video Rendering</title>
-      <link>https://huggingface.co/papers/2612.14777</link>
-      <description>Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generati…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.14777">Hugging Face Papers</source>
-      <guid isPermaLink="false">ab97c270366c286606250e21cefc811c</guid>
-    </item>
-    <item>
-      <title>MobileRUA: An Agent Framework for Household Mobile Manipulation</title>
-      <link>https://huggingface.co/papers/2612.14377</link>
-      <description>Household mobile manipulation alternates between cross-room search and bimanual manipulation.</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.14377">Hugging Face Papers</source>
-      <guid isPermaLink="false">c77a2944353da1f8d4676cc6ed0e9bd5</guid>
-    </item>
-    <item>
-      <title>Steer-S1: Scaling World-Action Models via Steerability Pretraining</title>
-      <link>https://huggingface.co/papers/2612.15277</link>
-      <description>Robotic manipulation requires both task-level reasoning and precise, efficient action execution.</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.15277">Hugging Face Papers</source>
-      <guid isPermaLink="false">fb388c032eeac91e2681d4edc09d6871</guid>
-    </item>
-    <item>
-      <title>StruC: Structured SVG Generation via Contour Latent Flow</title>
-      <link>https://huggingface.co/papers/2612.15910</link>
-      <description>StruC generates editable SVGs from raster images by learning layered contour occupancy and local contour fragments with structured latent flow models, improving structural recover…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.15910">Hugging Face Papers</source>
-      <guid isPermaLink="false">554d5d0d792ce8cb4beea1e675eb2350</guid>
-    </item>
-    <item>
-      <title>Agentic Video Motion Editing with Point Tracks</title>
-      <link>https://huggingface.co/papers/2612.17336</link>
-      <description>An agentic framework edits video motion from text by converting source point tracks into target tracks and using a track-conditioned video-to-video model to generate and review th…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.17336">Hugging Face Papers</source>
-      <guid isPermaLink="false">a52af97bfe682c332a4f1af43069f425</guid>
-    </item>
-    <item>
-      <title>JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces</title>
-      <link>https://huggingface.co/papers/2611.40844</link>
-      <description>JARVIS-Bench evaluates personal intelligence agents using real long-term multimodal user traces, personas, and implicit-preference surveys across four tasks, showing that memory a…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2611.40844">Hugging Face Papers</source>
-      <guid isPermaLink="false">f87c0372631d732bc6d0465a2944a7d0</guid>
-    </item>
-    <item>
-      <title>Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies</title>
-      <link>https://huggingface.co/papers/2612.14093</link>
-      <description>Long-lived agent memory fails after indexing, not only during retrieval: sources go stale or get retracted, shared entities bridge conflicting eras, flat entity graphs lose themat…</description>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.14093">Hugging Face Papers</source>
-      <guid isPermaLink="false">1b0512e51bdf523804917cbd361aacd2</guid>
-    </item>
-    <item>
-      <title>Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors</title>
-      <link>https://huggingface.co/papers/2612.09618</link>
-      <description>A multi-agent video world model uses shared 3D anchors and 3D Anchor Attention to align video tokens across agents by scene geometry, improving cross-agent scene consistency and v…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.09618">Hugging Face Papers</source>
-      <guid isPermaLink="false">b7c5b2af80ee0f29cebc1569f8a7216c</guid>
-    </item>
-    <item>
-      <title>Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval</title>
-      <link>https://huggingface.co/papers/2612.17335</link>
-      <description>Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations ar…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.17335">Hugging Face Papers</source>
-      <guid isPermaLink="false">6a27774abf4c0bea6942fc45ec7172d6</guid>
-    </item>
-    <item>
-      <title>Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast</title>
-      <link>https://huggingface.co/papers/2612.15464</link>
-      <description>EditAnimate enables text-guided edits to motion attributes in character image animation while preserving the reference video's remaining motion, using instruction contrast in a fl…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.15464">Hugging Face Papers</source>
-      <guid isPermaLink="false">51f6275a8df648b87f188def3ba7a71f</guid>
-    </item>
-    <item>
-      <title>Unlocking Compositional Visual Generation via Reinforcement Learning</title>
-      <link>https://huggingface.co/papers/2612.16496</link>
-      <description>We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation.</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.16496">Hugging Face Papers</source>
-      <guid isPermaLink="false">7dfa71766af4593ee23a34e8bed8e513</guid>
-    </item>
-    <item>
-      <title>Perdura: The Model Decides, the Runtime Keeps State</title>
-      <link>https://huggingface.co/papers/2612.05288</link>
-      <description>Language-model agents work inside a harness, the loop that builds the model's context and executes its actions. As models grow stronger, how much should the harness still do?</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.05288">Hugging Face Papers</source>
-      <guid isPermaLink="false">e5478de41478912f568439c56329b354</guid>
-    </item>
-    <item>
-      <title>GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion</title>
-      <link>https://huggingface.co/papers/2612.08438</link>
-      <description>A geometry-aware refinement method for sparse-view 3D Gaussian splatting uses a geometric foundation model’s latent space and warped training views to reduce artifacts and improve…</description>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.08438">Hugging Face Papers</source>
-      <guid isPermaLink="false">5bc550e0a26652bfb58af4811e6e8299</guid>
-    </item>
-    <item>
-      <title>CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping</title>
-      <link>https://huggingface.co/papers/2612.17119</link>
-      <description>CAFE reduces token consumption in automated sparse autoencoder feature explanation by terminating unproductive refinement and using output-side evidence while maintaining competit…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.17119">Hugging Face Papers</source>
-      <guid isPermaLink="false">7e069ba8939d3e0f87eac6f419757153</guid>
-    </item>
-    <item>
-      <title>VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing</title>
-      <link>https://huggingface.co/papers/2612.17345</link>
-      <description>Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.17345">Hugging Face Papers</source>
-      <guid isPermaLink="false">00f455805bd025f36aa80920e3ea1677</guid>
-    </item>
-    <item>
-      <title>Casual Exo2Ego: From Third-Person Recordings to First-Person Videos</title>
-      <link>https://huggingface.co/papers/2612.16424</link>
-      <description>A framework generates egocentric video from a single monocular exocentric recording by combining scene geometry, human motion, and camera cues to guide a pretrained video generato…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.16424">Hugging Face Papers</source>
-      <guid isPermaLink="false">4619f0b7083de4c6079891b7ffe993f9</guid>
-    </item>
-    <item>
-      <title>FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions</title>
-      <link>https://huggingface.co/papers/2612.15683</link>
-      <description>Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move.</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.15683">Hugging Face Papers</source>
-      <guid isPermaLink="false">8e4e9b5e9f589e1e2bb25185d48d27aa</guid>
-    </item>
-    <item>
-      <title>When Gates Block Context: Faint Visual Inputs in Multimodal Models</title>
-      <link>https://huggingface.co/papers/2612.15170</link>
-      <description>Visual supervision gradients in gated language models are governed by gate type and block location, with sigmoid gates preventing the extreme amplification seen in SiLU or linear…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.15170">Hugging Face Papers</source>
-      <guid isPermaLink="false">114146c775c91cfee23b31e979537515</guid>
-    </item>
-    <item>
-      <title>VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models</title>
-      <link>https://huggingface.co/papers/2612.13611</link>
-      <description>A method uses visual changes in individual robot body-part motion to detect action boundaries and guide a vision-language model in annotating subtasks, improving temporal annotati…</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.13611">Hugging Face Papers</source>
-      <guid isPermaLink="false">5d0a1c4cf9673bc36fd61b68bd2d5fee</guid>
     </item>
   </channel>
 </rss>
