@@ -5,9 +5,54 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:56:56 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:39:31 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Pixel Agents: 여러 Claude Code 에이전트의 작업 상태를 픽셀 아트 사무실로 한눈에 보여주는 도구</title>
+      <link>https://discuss.pytorch.kr/t/pixel-agents-claude-code/12855</link>
+      <description>핵심 요약 Pixel Agents 는 터미널에서 실행 중인 Claude Code 세션마다 픽셀 아트 캐릭터를 하나씩 배정하고, 파일 편집과 검색, 입력 대기 같은 상태를 사무실 속 캐릭터의 동작으로 보여주는 도구입니다.</description>
+      <pubDate>Tue, 15 Dec 2026 11:30:26 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/pixel-agents-claude-code/12855">PyTorch Korea</source>
+      <guid isPermaLink="false">4f356e1f40f51b6e7268d12f39f06758</guid>
+    </item>
+    <item>
+      <title>OpenAI, 화면을 실시간 영상으로 보며 Mac을 조작하는 ChatGPT Skydive 출시 (Pro, Business 요금제 한정)</title>
+      <link>https://discuss.pytorch.kr/t/openai-mac-chatgpt-skydive-pro-business/12862</link>
+      <description>핵심 요약 OpenAI가 2026년 12월 14일 Skydive 발표 글 에서 macOS용 ChatGPT 데스크톱 앱의 새 컴퓨터 사용 인터페이스 Skydive를 공개했습니다. 음성이나 글로 지시하면 화면을 보고 직접 클릭하고 입력합니다.</description>
+      <pubDate>Tue, 15 Dec 2026 08:30:53 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/openai-mac-chatgpt-skydive-pro-business/12862">PyTorch Korea</source>
+      <guid isPermaLink="false">f577cced250898e1f0b99d4551c5b0d2</guid>
+    </item>
+    <item>
+      <title>P-Accept: 내가 작성한 논문 초안을 전년도 채택 논문 10편과 블라인드로 비교하여 학회 채택 확률을 추정하는 도구</title>
+      <link>https://discuss.pytorch.kr/t/p-accept-10/12854</link>
+      <description>핵심 요약 P-Accept 는 논문 초안을 목표 학회의 전년도 채택 논문 10편과 이름을 가린 채 섞어 LLM이 순위를 매기게 하는 명령줄 도구이자 에이전트 스킬입니다. 이 순위를 ICLR 2023 OpenReview 데이터로 보정해 채택 확률로 바꿉니다.</description>
+      <pubDate>Tue, 15 Dec 2026 15:30:44 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/p-accept-10/12854">PyTorch Korea</source>
+      <guid isPermaLink="false">bdaac43ba9ec76fd04ab7962415d62f2</guid>
+    </item>
+    <item>
+      <title>Google, 한국 포함 4개국에 Gemini 에이전트 무료 출시: 하나의 대화에서 백그라운드 작업과 선제 알림 (단, 한국은 전화와 결제 제외)</title>
+      <link>https://discuss.pytorch.kr/t/google-4-gemini/12865</link>
+      <description>핵심 요약 Google은 12월 14일 Gemini 에이전트 발표 글 에서 새 Gemini 에이전트를 공개했습니다. 질문, 진행 중인 계획, 백그라운드 작업을 하나의 연속된 대화로 묶었고, 미국, 캐나다, 호주, 한국에서 무료로 순차 제공합니다.</description>
+      <pubDate>Tue, 15 Dec 2026 09:30:08 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/google-4-gemini/12865">PyTorch Korea</source>
+      <guid isPermaLink="false">86ba40bfeaa0d48081ddeb9e2975081d</guid>
+    </item>
+    <item>
+      <title>DeepSeek, 병렬 도구 호출로 작업 시간을 줄이고 Computer Use를 지원하는 V4.1-Flash-1214 공개 (구조와 API 가격은 그대로)</title>
+      <link>https://discuss.pytorch.kr/t/deepseek-computer-use-v4-1-flash-1214-api/12864</link>
+      <description>핵심 요약 DeepSeek이 V4.1-Flash의 세 번째 체크포인트 DeepSeek-V4.1-Flash-1214 를 MIT 라이선스로 공개하고, 웹, 앱, API의 deepseek-flash 를 이 모델로 바꿨습니다. 모델 구조( config.json )는 10월의 1017과 같고, API 호출 방법과 가격도 그대로입니다. 변경 이력 이 꼽은 변화는 세 가지입니다.</description>
+      <pubDate>Tue, 15 Dec 2026 09:00:05 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/deepseek-computer-use-v4-1-flash-1214-api/12864">PyTorch Korea</source>
+      <guid isPermaLink="false">48073d404acf0ebf3b6ad5848a680b50</guid>
+    </item>
     <item>
       <title>SoloSpec: NVIDIA가 공개한, LoRA로 LLM이 스스로 초안을 쓰고 검증하는 추측 디코딩에 대한 연구</title>
       <link>https://discuss.pytorch.kr/t/solospec-nvidia-lora-llm/12849</link>
@@ -412,51 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/vlm-loc-3d-point-cloud-map/12746">PyTorch Korea</source>
       <guid isPermaLink="false">06bab7378cb5359d284ff2a217cf9209</guid>
-    </item>
-    <item>
-      <title>AutoFA: NVIDIA가 공개한, 코딩 에이전트로 평가 기록을 읽어 실패 원인을 찾아 탐지기 코드로 남기는 도구 프로젝트 (feat. Failure Taxonomy)</title>
-      <link>https://discuss.pytorch.kr/t/autofa-nvidia-feat-failure-taxonomy/12699</link>
-      <description>핵심 요약 NVIDIA가 AutoFA 소개 블로그 에서 평가 실행(Evaluation Run)의 실패 기록을 읽고 실패 원인을 설명하는 오픈소스 도구 AutoFA를 공개했습니다. 현재 버전은 0.1.0이며 연구 미리보기(Research Preview) 단계입니다. 두 가지 분석을 함께 씁니다.</description>
-      <pubDate>Fri, 04 Dec 2026 11:30:39 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/autofa-nvidia-feat-failure-taxonomy/12699">PyTorch Korea</source>
-      <guid isPermaLink="false">03ddbf9dda1413b6b8628f967c755997</guid>
-    </item>
-    <item>
-      <title>Unlimited SVG: 사진과 도면을 편집 가능한 SVG 코드로 다시 그리는, 활성 파라미터 0.5B 규모의 모델</title>
-      <link>https://discuss.pytorch.kr/t/unlimited-svg-svg-0-5b/12714</link>
-      <description>핵심 요약 Baidu ERNIE 멀티모달 팀이 사진, 도면, 차트 같은 이미지 한 장을 편집 가능한 SVG 코드로 다시 그리는 모델 Unlimited SVG 를 2026년 12월 1일 MIT 라이선스로 공개했습니다. Hugging Face 모델 카드 기준 전체 파라미터는 3.34B(BF16 가중치 6.67GB)이고, 토큰마다 활성화되는 파라미터는 약 0.5B입니다.</description>
-      <pubDate>Fri, 04 Dec 2026 08:30:54 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/unlimited-svg-svg-0-5b/12714">PyTorch Korea</source>
-      <guid isPermaLink="false">7911acdf54c0a076b5cd427ab2fc1ccf</guid>
-    </item>
-    <item>
-      <title>MiniMax M4 출시: 화웨이 Ascend 950DT에서 서빙하는 2.74T 멀티모달 MoE 모델 (가중치는 공개 예정)</title>
-      <link>https://discuss.pytorch.kr/t/minimax-m4-ascend-950dt-2-74t-moe/12743</link>
-      <description>핵심 요약 MiniMax가 총 파라미터 2.74T, 토큰당 활성 파라미터 66B, 컨텍스트 1M 토큰의 네이티브 멀티모달 MoE 모델 MiniMax-M4 를 공개했습니다. 지금은 MiniMax가 직접 서빙하는 MiniMax API (OpenRouter 경유 포함), M Plan, MiniMax Code로만 쓸 수 있습니다. 저장소에는 가중치를 곧 공개한다는 안내와 기술 보고서만 있습니다.</description>
-      <pubDate>Fri, 04 Dec 2026 16:00:01 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/minimax-m4-ascend-950dt-2-74t-moe/12743">PyTorch Korea</source>
-      <guid isPermaLink="false">73f4233468e636540590c3f9e139fc45</guid>
-    </item>
-    <item>
-      <title>MolmoWeb 2: 화면을 보고 브라우저를 조작하는 오픈 웹 에이전트, 27B 가중치 공개 (실행 조건과 주의점)</title>
-      <link>https://discuss.pytorch.kr/t/molmoweb-2-27b/12742</link>
-      <description>핵심 요약 Ai2가 12월 2일 공개한 MolmoWeb 2는 브라우저 화면을 보고 클릭, 입력, 스크롤을 한 번에 하나씩 고르는 열린 웹 에이전트입니다. 4B, 9B, 27B 세 크기로 나오고, 27B 가중치 카드는 Apache-2.0입니다. 가중치와 학습 데이터, 학습·평가 코드를 함께 공개했습니다.</description>
-      <pubDate>Fri, 04 Dec 2026 14:35:23 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/molmoweb-2-27b/12742">PyTorch Korea</source>
-      <guid isPermaLink="false">9196528fb5e1a5837fcc4958ebae6f0f</guid>
-    </item>
-    <item>
-      <title>e-means: Meta FAIR가 공개한, k-means의 25 epoch 오차를 10분의 1 epoch로 따라잡는 미니배치 클러스터링 기법에 대한 연구</title>
-      <link>https://discuss.pytorch.kr/t/e-means-meta-fair-k-means-25-epoch-10-1-epoch/12726</link>
-      <description>핵심 요약 Meta FAIR 연구진이 e-means 논문 에서 미니배치와 지수 이동 평균(EMA)으로 중심점을 갱신하는 k-means 학습 방법을 발표했습니다. 임베딩 데이터셋에서 Lloyd k-means가 25 epoch에 도달하는 테스트 오차를 0.7~1.6 epoch 만에 넘었고, GPU에서는 Flash-KMeans 대비 13.4~102.1배 빨랐다고 보고합니다(논문 v2 기준).</description>
-      <pubDate>Thu, 03 Dec 2026 20:00:50 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/e-means-meta-fair-k-means-25-epoch-10-1-epoch/12726">PyTorch Korea</source>
-      <guid isPermaLink="false">af1ccb1b361c7e051ceacc6f9a709f2b</guid>
     </item>
   </channel>
 </rss>
