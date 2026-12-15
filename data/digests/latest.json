@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T19:24:41.886215+09:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T01:22:59.079663+09:00",
   "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
   "item_count": 7,
   "sections": [
@@ -10,54 +10,54 @@
       "title": "📄 Papers",
       "items": [
         {
-          "id": "7724495c6509588416cb6ade53ab3834",
+          "id": "15cc39b562eb27286eb3b05e06ea4b70",
           "index": 1,
-          "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-          "title_ko": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-          "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retai…",
-          "summary_ko": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoni…",
-          "url": "https://huggingface.co/papers/2612.16318",
+          "title": "Irodori-TTS v5 Technical Report",
+          "title_ko": "Irodori-TTS v5 Technical Report",
+          "summary": "Irodori-TTS v5 is an open Japanese text-to-speech diffusion transformer trained with flow matching on audio VAE latents that supports zero-shot voice cloning, voice design, style and local control, and continuation, wit…",
+          "summary_ko": "Irodori-TTS v5 is an open Japanese text-to-speech diffusion transformer trained with flow matching on audio VAE latents that supports zero-shot voice cloning, voice design, style…",
+          "url": "https://huggingface.co/papers/2612.20156",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-14T09:00:00+09:00",
-          "popularity": 240,
-          "upvotes": 115,
-          "score": 29.29,
-          "importance_score": 22.12,
+          "published_at": "2026-12-15T09:00:00+09:00",
+          "popularity": 1892,
+          "upvotes": 4,
+          "score": 29.59,
+          "importance_score": 21.17,
           "matched_keywords": [
             "ai",
-            "reasoning",
-            "open-weight"
+            "transformer",
+            "diffusion"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 115
+            "value": 4
           }
         },
         {
-          "id": "1ee78fa2e10bb689a811171217d2622d",
+          "id": "23b41b231304bb745c71bfbca6dba3c2",
           "index": 2,
-          "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
-          "title_ko": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
-          "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics.",
-          "summary_ko": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics.",
-          "url": "https://huggingface.co/papers/2612.18943",
+          "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+          "title_ko": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+          "summary": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks.",
+          "summary_ko": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validate…",
+          "url": "https://huggingface.co/papers/2612.18082",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-14T09:00:00+09:00",
-          "popularity": 2376,
-          "upvotes": 11,
-          "score": 28.83,
-          "importance_score": 23.66,
+          "published_at": "2026-12-15T09:00:00+09:00",
+          "popularity": 18182,
+          "upvotes": 31,
+          "score": 27.59,
+          "importance_score": 21.17,
           "matched_keywords": [
-            "ai",
-            "foundation model"
+            "agent",
+            "benchmark"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 11
+            "value": 31
           }
         }
       ]
@@ -67,42 +67,43 @@
       "title": "📰 News",
       "items": [
         {
-          "id": "2d66adf6559af742b93313ca82c592f2",
+          "id": "a6da1adeb71d06ca9ee3295c3a9a9a58",
           "index": 3,
-          "title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
+          "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
           "title_ko": null,
-          "summary": "정부가 전 국민 대상 AI 서비스인 \\'모두의 AI\\'의 무료 이용을 위해 최소 2030년까지 현재의 지원 구조를 유지할 계획이라고 밝혔다.",
+          "summary": "오픈AI가 \\'챗GPT\\'의 일반 대화와 업무용 에이전트인 \\'워크(Work)\\'를 통합했다.",
           "summary_ko": null,
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218437",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
           "source": "AI Times",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-14T18:26:06+09:00",
+          "published_at": "2026-12-15T18:56:17+09:00",
           "popularity": 100,
           "upvotes": 0,
-          "score": 19.8,
-          "importance_score": 19.59,
+          "score": 21.66,
+          "importance_score": 17.32,
           "matched_keywords": [
-            "ai"
+            "ai",
+            "gpt"
           ],
           "engagement": null
         },
         {
-          "id": "ea07f10a181001656372165b873e3c7c",
+          "id": "8af3fc0fe10e0979b6514ffd44d96f14",
           "index": 4,
-          "title": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+          "title": "카카오 플레이MCP 서버 500개 돌파…AI 에이전트 생태계 확장 채비",
           "title_ko": null,
-          "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 실사에 가까운 ai 인물을 만들고 이를 이용해서 긴 영상을 만드는데 필요한 프롬프트 작성 방법을 공유합니다.",
+          "summary": "카카오의 개방형 인공지능(AI) 에이전트 플랫폼 '플레이MCP'에 공개 등록된 서버가 500개를 돌파했다. AI가 활용할 수 있는 도구(툴) 수도 3000개를 넘어섰다. 카카오는 15일 '모두의 AI'를 시작으로 AI 에이전트 서비스를 잇달아 출시하면서 외부 서비스를 바탕으로 한 에이전틱 AI 생태계도 확대한다는 방침이다.",
           "summary_ko": null,
-          "url": "https://d2.naver.com/helloworld/3951194",
-          "source": "NAVER D2",
+          "url": "https://www.etnews.com/20261215000269",
+          "source": "전자신문 IT",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-14T13:33:37+09:00",
-          "popularity": 100,
+          "published_at": "2026-12-15T16:26:00+09:00",
+          "popularity": 93,
           "upvotes": 0,
-          "score": 21.78,
-          "importance_score": 17.56,
+          "score": 20.44,
+          "importance_score": 15.57,
           "matched_keywords": [
             "ai",
             "mcp"
@@ -116,8 +117,33 @@
       "title": "🔥 Trending",
       "items": [
         {
-          "id": "1d918bbd73bac4d2ecae34eee451f19f",
+          "id": "44160f617ac5c8cede396cf673836169",
           "index": 5,
+          "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
+          "title_ko": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "summary_ko": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "source": "GitHub Trending",
+          "section": "🔥 Trending",
+          "section_id": "trending",
+          "published_at": "2026-12-15T22:58:24+09:00",
+          "popularity": 3765,
+          "upvotes": 3765,
+          "score": 37.0,
+          "importance_score": 33.5,
+          "matched_keywords": [
+            "ai",
+            "agent"
+          ],
+          "engagement": {
+            "label": "Stars",
+            "value": 3765
+          }
+        },
+        {
+          "id": "1d918bbd73bac4d2ecae34eee451f19f",
+          "index": 6,
           "title": "51bodila/jailbreak-ai — Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please re",
           "title_ko": "51bodila/jailbreak-ai — Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please re",
           "summary": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
@@ -127,10 +153,10 @@
           "section": "🔥 Trending",
           "section_id": "trending",
           "published_at": "2026-12-12T05:03:46+09:00",
-          "popularity": 264,
-          "upvotes": 264,
-          "score": 36.53,
-          "importance_score": 19.53,
+          "popularity": 282,
+          "upvotes": 282,
+          "score": 36.76,
+          "importance_score": 19.76,
           "matched_keywords": [
             "ai",
             "gpt",
@@ -140,33 +166,7 @@
           ],
           "engagement": {
             "label": "Stars",
-            "value": 264
-          }
-        },
-        {
-          "id": "8d91c70bad42e0bfc23a865c0ff34168",
-          "index": 6,
-          "title": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
-          "title_ko": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
-          "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
-          "summary_ko": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
-          "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-          "source": "GitHub Trending",
-          "section": "🔥 Trending",
-          "section_id": "trending",
-          "published_at": "2026-12-12T20:46:44+09:00",
-          "popularity": 1019,
-          "upvotes": 1019,
-          "score": 35.25,
-          "importance_score": 24.25,
-          "matched_keywords": [
-            "ai",
-            "agent",
-            "gpt"
-          ],
-          "engagement": {
-            "label": "Stars",
-            "value": 1019
+            "value": 282
           }
         }
       ]
@@ -176,25 +176,23 @@
       "title": "💬 Community",
       "items": [
         {
-          "id": "941e71d4836bf90edd624e71a9e51caa",
+          "id": "51109705862c4cb0ba161e7ce5272de5",
           "index": 7,
-          "title": "[2026/12/14 ~ 20] 이번 주에 살펴볼 만한 AI/ML 논문 모음",
+          "title": "ACE Music V1 Flash: 8GB GPU에서도 재생보다 빠르게 완성곡을 만드는 로컬 음악 생성 모델 (단, 가중치는 별도 라이선스)",
           "title_ko": null,
-          "summary": "PyTorchKR​ 이번 주 선정된 10편의 논문들을 살펴보면, 대체적으로 에이전트의 메모리·추론 능력을 정책과 협업 구조 안으로 깊이 통합 하는 동시에, 불필요한 연산·비용 병목을 걷어내고 자율 에이전트의 현실적 파급력까지 본격적으로 검증 하려는 연구 트렌드를 살펴볼 수 있었습니다: 거대 모델 만능주의를 넘어선 구조적 효율화와 연산 우회 : 이번 주 논문들은 모든 입력과 과제에 무거운 범…",
+          "summary": "핵심 요약 ACE Music V1 Flash 는 음악 생성 서비스 acemusic.ai를 운영하는 TimeDomain이 2026년 12월 11일 공개한 로컬 음악 생성 모델과 실행 프로그램입니다. 곡 설명과 가사(선택)를 넣으면 최대 10분 길이의 48kHz 스테레오 노래를 30개 언어 또는 연주곡으로 만듭니다.",
           "summary_ko": null,
-          "url": "https://discuss.pytorch.kr/t/2026-12-14-20-ai-ml/12844",
+          "url": "https://discuss.pytorch.kr/t/ace-music-v1-flash-8gb-gpu/12869",
           "source": "PyTorch Korea",
           "section": "💬 Community",
           "section_id": "community",
-          "published_at": "2026-12-14T06:30:50+09:00",
-          "popularity": 96,
+          "published_at": "2026-12-15T20:00:22+09:00",
+          "popularity": 100,
           "upvotes": 0,
-          "score": 25.91,
-          "importance_score": 14.23,
+          "score": 21.88,
+          "importance_score": 17.76,
           "matched_keywords": [
             "ai",
-            "추론",
-            "연구",
             "모델"
           ],
           "engagement": null
@@ -204,93 +202,94 @@
   ],
   "items": [
     {
-      "id": "7724495c6509588416cb6ade53ab3834",
+      "id": "15cc39b562eb27286eb3b05e06ea4b70",
       "index": 1,
-      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-      "title_ko": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-      "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retai…",
-      "summary_ko": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoni…",
-      "url": "https://huggingface.co/papers/2612.16318",
+      "title": "Irodori-TTS v5 Technical Report",
+      "title_ko": "Irodori-TTS v5 Technical Report",
+      "summary": "Irodori-TTS v5 is an open Japanese text-to-speech diffusion transformer trained with flow matching on audio VAE latents that supports zero-shot voice cloning, voice design, style and local control, and continuation, wit…",
+      "summary_ko": "Irodori-TTS v5 is an open Japanese text-to-speech diffusion transformer trained with flow matching on audio VAE latents that supports zero-shot voice cloning, voice design, style…",
+      "url": "https://huggingface.co/papers/2612.20156",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-14T09:00:00+09:00",
-      "popularity": 240,
-      "upvotes": 115,
-      "score": 29.29,
-      "importance_score": 22.12,
+      "published_at": "2026-12-15T09:00:00+09:00",
+      "popularity": 1892,
+      "upvotes": 4,
+      "score": 29.59,
+      "importance_score": 21.17,
       "matched_keywords": [
         "ai",
-        "reasoning",
-        "open-weight"
+        "transformer",
+        "diffusion"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 115
+        "value": 4
       }
     },
     {
-      "id": "1ee78fa2e10bb689a811171217d2622d",
+      "id": "23b41b231304bb745c71bfbca6dba3c2",
       "index": 2,
-      "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
-      "title_ko": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
-      "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics.",
-      "summary_ko": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics.",
-      "url": "https://huggingface.co/papers/2612.18943",
+      "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+      "title_ko": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+      "summary": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks.",
+      "summary_ko": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validate…",
+      "url": "https://huggingface.co/papers/2612.18082",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-14T09:00:00+09:00",
-      "popularity": 2376,
-      "upvotes": 11,
-      "score": 28.83,
-      "importance_score": 23.66,
+      "published_at": "2026-12-15T09:00:00+09:00",
+      "popularity": 18182,
+      "upvotes": 31,
+      "score": 27.59,
+      "importance_score": 21.17,
       "matched_keywords": [
-        "ai",
-        "foundation model"
+        "agent",
+        "benchmark"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 11
+        "value": 31
       }
     },
     {
-      "id": "2d66adf6559af742b93313ca82c592f2",
+      "id": "a6da1adeb71d06ca9ee3295c3a9a9a58",
       "index": 3,
-      "title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
+      "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
       "title_ko": null,
-      "summary": "정부가 전 국민 대상 AI 서비스인 \\'모두의 AI\\'의 무료 이용을 위해 최소 2030년까지 현재의 지원 구조를 유지할 계획이라고 밝혔다.",
+      "summary": "오픈AI가 \\'챗GPT\\'의 일반 대화와 업무용 에이전트인 \\'워크(Work)\\'를 통합했다.",
       "summary_ko": null,
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218437",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
       "source": "AI Times",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-14T18:26:06+09:00",
+      "published_at": "2026-12-15T18:56:17+09:00",
       "popularity": 100,
       "upvotes": 0,
-      "score": 19.8,
-      "importance_score": 19.59,
+      "score": 21.66,
+      "importance_score": 17.32,
       "matched_keywords": [
-        "ai"
+        "ai",
+        "gpt"
       ],
       "engagement": null
     },
     {
-      "id": "ea07f10a181001656372165b873e3c7c",
+      "id": "8af3fc0fe10e0979b6514ffd44d96f14",
       "index": 4,
-      "title": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+      "title": "카카오 플레이MCP 서버 500개 돌파…AI 에이전트 생태계 확장 채비",
       "title_ko": null,
-      "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 실사에 가까운 ai 인물을 만들고 이를 이용해서 긴 영상을 만드는데 필요한 프롬프트 작성 방법을 공유합니다.",
+      "summary": "카카오의 개방형 인공지능(AI) 에이전트 플랫폼 '플레이MCP'에 공개 등록된 서버가 500개를 돌파했다. AI가 활용할 수 있는 도구(툴) 수도 3000개를 넘어섰다. 카카오는 15일 '모두의 AI'를 시작으로 AI 에이전트 서비스를 잇달아 출시하면서 외부 서비스를 바탕으로 한 에이전틱 AI 생태계도 확대한다는 방침이다.",
       "summary_ko": null,
-      "url": "https://d2.naver.com/helloworld/3951194",
-      "source": "NAVER D2",
+      "url": "https://www.etnews.com/20261215000269",
+      "source": "전자신문 IT",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-14T13:33:37+09:00",
-      "popularity": 100,
+      "published_at": "2026-12-15T16:26:00+09:00",
+      "popularity": 93,
       "upvotes": 0,
-      "score": 21.78,
-      "importance_score": 17.56,
+      "score": 20.44,
+      "importance_score": 15.57,
       "matched_keywords": [
         "ai",
         "mcp"
@@ -298,8 +297,33 @@
       "engagement": null
     },
     {
-      "id": "1d918bbd73bac4d2ecae34eee451f19f",
+      "id": "44160f617ac5c8cede396cf673836169",
       "index": 5,
+      "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
+      "title_ko": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "summary_ko": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "GitHub Trending",
+      "section": "🔥 Trending",
+      "section_id": "trending",
+      "published_at": "2026-12-15T22:58:24+09:00",
+      "popularity": 3765,
+      "upvotes": 3765,
+      "score": 37.0,
+      "importance_score": 33.5,
+      "matched_keywords": [
+        "ai",
+        "agent"
+      ],
+      "engagement": {
+        "label": "Stars",
+        "value": 3765
+      }
+    },
+    {
+      "id": "1d918bbd73bac4d2ecae34eee451f19f",
+      "index": 6,
       "title": "51bodila/jailbreak-ai — Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please re",
       "title_ko": "51bodila/jailbreak-ai — Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please re",
       "summary": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
@@ -309,10 +333,10 @@
       "section": "🔥 Trending",
       "section_id": "trending",
       "published_at": "2026-12-12T05:03:46+09:00",
-      "popularity": 264,
-      "upvotes": 264,
-      "score": 36.53,
-      "importance_score": 19.53,
+      "popularity": 282,
+      "upvotes": 282,
+      "score": 36.76,
+      "importance_score": 19.76,
       "matched_keywords": [
         "ai",
         "gpt",
@@ -322,55 +346,27 @@
       ],
       "engagement": {
         "label": "Stars",
-        "value": 264
+        "value": 282
       }
     },
     {
-      "id": "8d91c70bad42e0bfc23a865c0ff34168",
-      "index": 6,
-      "title": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
-      "title_ko": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
-      "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
-      "summary_ko": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
-      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-      "source": "GitHub Trending",
-      "section": "🔥 Trending",
-      "section_id": "trending",
-      "published_at": "2026-12-12T20:46:44+09:00",
-      "popularity": 1019,
-      "upvotes": 1019,
-      "score": 35.25,
-      "importance_score": 24.25,
-      "matched_keywords": [
-        "ai",
-        "agent",
-        "gpt"
-      ],
-      "engagement": {
-        "label": "Stars",
-        "value": 1019
-      }
-    },
-    {
-      "id": "941e71d4836bf90edd624e71a9e51caa",
+      "id": "51109705862c4cb0ba161e7ce5272de5",
       "index": 7,
-      "title": "[2026/12/14 ~ 20] 이번 주에 살펴볼 만한 AI/ML 논문 모음",
+      "title": "ACE Music V1 Flash: 8GB GPU에서도 재생보다 빠르게 완성곡을 만드는 로컬 음악 생성 모델 (단, 가중치는 별도 라이선스)",
       "title_ko": null,
-      "summary": "PyTorchKR​ 이번 주 선정된 10편의 논문들을 살펴보면, 대체적으로 에이전트의 메모리·추론 능력을 정책과 협업 구조 안으로 깊이 통합 하는 동시에, 불필요한 연산·비용 병목을 걷어내고 자율 에이전트의 현실적 파급력까지 본격적으로 검증 하려는 연구 트렌드를 살펴볼 수 있었습니다: 거대 모델 만능주의를 넘어선 구조적 효율화와 연산 우회 : 이번 주 논문들은 모든 입력과 과제에 무거운 범…",
+      "summary": "핵심 요약 ACE Music V1 Flash 는 음악 생성 서비스 acemusic.ai를 운영하는 TimeDomain이 2026년 12월 11일 공개한 로컬 음악 생성 모델과 실행 프로그램입니다. 곡 설명과 가사(선택)를 넣으면 최대 10분 길이의 48kHz 스테레오 노래를 30개 언어 또는 연주곡으로 만듭니다.",
       "summary_ko": null,
-      "url": "https://discuss.pytorch.kr/t/2026-12-14-20-ai-ml/12844",
+      "url": "https://discuss.pytorch.kr/t/ace-music-v1-flash-8gb-gpu/12869",
       "source": "PyTorch Korea",
       "section": "💬 Community",
       "section_id": "community",
-      "published_at": "2026-12-14T06:30:50+09:00",
-      "popularity": 96,
+      "published_at": "2026-12-15T20:00:22+09:00",
+      "popularity": 100,
       "upvotes": 0,
-      "score": 25.91,
-      "importance_score": 14.23,
+      "score": 21.88,
+      "importance_score": 17.76,
       "matched_keywords": [
         "ai",
-        "추론",
-        "연구",
         "모델"
       ],
       "engagement": null
