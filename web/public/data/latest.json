@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T01:22:59.079663+09:00",
+  "generated_at": "2026-12-16T19:03:21.494411+09:00",
   "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
   "item_count": 7,
   "sections": [
@@ -10,54 +10,56 @@
       "title": "📄 Papers",
       "items": [
         {
-          "id": "15cc39b562eb27286eb3b05e06ea4b70",
+          "id": "a8ab4519d7b8391225400b309e0dde34",
           "index": 1,
-          "title": "Irodori-TTS v5 Technical Report",
-          "title_ko": "Irodori-TTS v5 Technical Report",
-          "summary": "Irodori-TTS v5 is an open Japanese text-to-speech diffusion transformer trained with flow matching on audio VAE latents that supports zero-shot voice cloning, voice design, style and local control, and continuation, wit…",
-          "summary_ko": "Irodori-TTS v5 is an open Japanese text-to-speech diffusion transformer trained with flow matching on audio VAE latents that supports zero-shot voice cloning, voice design, style…",
-          "url": "https://huggingface.co/papers/2612.20156",
+          "title": "360°-JEPA: Latent Prediction Is All You Need",
+          "title_ko": "360°-JEPA: Latent Prediction Is All You Need",
+          "summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
+          "summary_ko": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
+          "url": "https://huggingface.co/papers/2612.22573",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-15T09:00:00+09:00",
-          "popularity": 1892,
-          "upvotes": 4,
-          "score": 29.59,
-          "importance_score": 21.17,
+          "published_at": "2026-12-16T09:00:00+09:00",
+          "popularity": 255,
+          "upvotes": 125,
+          "score": 27.54,
+          "importance_score": 22.45,
           "matched_keywords": [
             "ai",
-            "transformer",
-            "diffusion"
+            "inference"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 4
+            "value": 125
           }
         },
         {
-          "id": "23b41b231304bb745c71bfbca6dba3c2",
+          "id": "5354730851065967222595012c3081ae",
           "index": 2,
-          "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
-          "title_ko": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
-          "summary": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks.",
-          "summary_ko": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validate…",
-          "url": "https://huggingface.co/papers/2612.18082",
+          "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+          "title_ko": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+          "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training.",
+          "summary_ko": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training.",
+          "url": "https://huggingface.co/papers/2612.21970",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
           "published_at": "2026-12-15T09:00:00+09:00",
-          "popularity": 18182,
-          "upvotes": 31,
-          "score": 27.59,
-          "importance_score": 21.17,
+          "popularity": 85,
+          "upvotes": 20,
+          "score": 27.36,
+          "importance_score": 13.36,
           "matched_keywords": [
+            "ai",
+            "llm",
             "agent",
-            "benchmark"
+            "reinforcement learning",
+            "training"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 31
+            "value": 20
           }
         }
       ]
@@ -67,46 +69,45 @@
       "title": "📰 News",
       "items": [
         {
-          "id": "a6da1adeb71d06ca9ee3295c3a9a9a58",
+          "id": "b573b5b1aa652db97fb3c3b02c4081b4",
           "index": 3,
-          "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
+          "title": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
           "title_ko": null,
-          "summary": "오픈AI가 \\'챗GPT\\'의 일반 대화와 업무용 에이전트인 \\'워크(Work)\\'를 통합했다.",
+          "summary": "오픈AI가 개인용 AI 에이전트 \\'닷츠(Dots)\\'에 사용자를 대신해 외부 사람에게 이메일을 보내고 답장을 받아 후속 업무를 수행하는 기능을 추가했다.",
           "summary_ko": null,
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218503",
           "source": "AI Times",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-15T18:56:17+09:00",
+          "published_at": "2026-12-16T18:02:12+09:00",
           "popularity": 100,
           "upvotes": 0,
-          "score": 21.66,
-          "importance_score": 17.32,
+          "score": 19.79,
+          "importance_score": 19.58,
           "matched_keywords": [
-            "ai",
-            "gpt"
+            "ai"
           ],
           "engagement": null
         },
         {
-          "id": "8af3fc0fe10e0979b6514ffd44d96f14",
+          "id": "e75c35e443eee5c7a444774f3abce709",
           "index": 4,
-          "title": "카카오 플레이MCP 서버 500개 돌파…AI 에이전트 생태계 확장 채비",
+          "title": "'지금 주문해도 내년 5월'…삼성·젠틀몬스터 'AI 안경' 초기 흥행",
           "title_ko": null,
-          "summary": "카카오의 개방형 인공지능(AI) 에이전트 플랫폼 '플레이MCP'에 공개 등록된 서버가 500개를 돌파했다. AI가 활용할 수 있는 도구(툴) 수도 3000개를 넘어섰다. 카카오는 15일 '모두의 AI'를 시작으로 AI 에이전트 서비스를 잇달아 출시하면서 외부 서비스를 바탕으로 한 에이전틱 AI 생태계도 확대한다는 방침이다.",
+          "summary": "삼성전자와 구글, 젠틀몬스터가 협업한 인공지능(AI) 스마트안경 '인텔리전트 아이웨어'가 초기 흥행을 이어가고 있다. 출시 일주일 만에 전체 16종 중 4종이 품절됐고 일부 모델의 출고 대기 기간은 5개월에 달한다. 젠틀몬스터는 예상보다 높은 구매 수요에 대응하기 위해 삼성전자에 추가 발주를 요청한 것으로 알려졌다.",
           "summary_ko": null,
-          "url": "https://www.etnews.com/20261215000269",
+          "url": "https://www.etnews.com/20261216000304",
           "source": "전자신문 IT",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-15T16:26:00+09:00",
-          "popularity": 93,
+          "published_at": "2026-12-16T14:30:44+09:00",
+          "popularity": 81,
           "upvotes": 0,
-          "score": 20.44,
-          "importance_score": 15.57,
+          "score": 20.15,
+          "importance_score": 16.21,
           "matched_keywords": [
             "ai",
-            "mcp"
+            "모델"
           ],
           "engagement": null
         }
@@ -117,33 +118,8 @@
       "title": "🔥 Trending",
       "items": [
         {
-          "id": "44160f617ac5c8cede396cf673836169",
-          "index": 5,
-          "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
-          "title_ko": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "summary_ko": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "source": "GitHub Trending",
-          "section": "🔥 Trending",
-          "section_id": "trending",
-          "published_at": "2026-12-15T22:58:24+09:00",
-          "popularity": 3765,
-          "upvotes": 3765,
-          "score": 37.0,
-          "importance_score": 33.5,
-          "matched_keywords": [
-            "ai",
-            "agent"
-          ],
-          "engagement": {
-            "label": "Stars",
-            "value": 3765
-          }
-        },
-        {
           "id": "1d918bbd73bac4d2ecae34eee451f19f",
-          "index": 6,
+          "index": 5,
           "title": "51bodila/jailbreak-ai — Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please re",
           "title_ko": "51bodila/jailbreak-ai — Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please re",
           "summary": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
@@ -153,10 +129,10 @@
           "section": "🔥 Trending",
           "section_id": "trending",
           "published_at": "2026-12-12T05:03:46+09:00",
-          "popularity": 282,
-          "upvotes": 282,
-          "score": 36.76,
-          "importance_score": 19.76,
+          "popularity": 303,
+          "upvotes": 303,
+          "score": 37.01,
+          "importance_score": 20.01,
           "matched_keywords": [
             "ai",
             "gpt",
@@ -166,7 +142,33 @@
           ],
           "engagement": {
             "label": "Stars",
-            "value": 282
+            "value": 303
+          }
+        },
+        {
+          "id": "8d91c70bad42e0bfc23a865c0ff34168",
+          "index": 6,
+          "title": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
+          "title_ko": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
+          "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
+          "summary_ko": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
+          "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+          "source": "GitHub Trending",
+          "section": "🔥 Trending",
+          "section_id": "trending",
+          "published_at": "2026-12-15T04:25:22+09:00",
+          "popularity": 1138,
+          "upvotes": 1138,
+          "score": 35.5,
+          "importance_score": 24.5,
+          "matched_keywords": [
+            "ai",
+            "agent",
+            "gpt"
+          ],
+          "engagement": {
+            "label": "Stars",
+            "value": 1138
           }
         }
       ]
@@ -176,24 +178,25 @@
       "title": "💬 Community",
       "items": [
         {
-          "id": "51109705862c4cb0ba161e7ce5272de5",
+          "id": "25217e79f821d9841e1b3a8050e776db",
           "index": 7,
-          "title": "ACE Music V1 Flash: 8GB GPU에서도 재생보다 빠르게 완성곡을 만드는 로컬 음악 생성 모델 (단, 가중치는 별도 라이선스)",
+          "title": "Gingerbread House: LLM 공격 에이전트를 실제 서버가 아닌 격리된 섀도 복제본으로 유인하는 소스 기반 허니팟 (feat. ARTEX, CVE-Bench)",
           "title_ko": null,
-          "summary": "핵심 요약 ACE Music V1 Flash 는 음악 생성 서비스 acemusic.ai를 운영하는 TimeDomain이 2026년 12월 11일 공개한 로컬 음악 생성 모델과 실행 프로그램입니다. 곡 설명과 가사(선택)를 넣으면 최대 10분 길이의 48kHz 스테레오 노래를 30개 언어 또는 연주곡으로 만듭니다.",
+          "summary": "핵심 요약 숭실대학교 연구팀이 11월에 arXiv에 올린 논문입니다. AI 해킹 에이전트를 막는 대신, 공격자로 판정되는 순간부터 진짜 서버와 똑같이 생긴 격리된 복제본(섀도, shadow)으로 몰래 보내는 방어 방식을 다룹니다. 제목의 과자집(Gingerbread House)은 헨젤과 그레텔 이야기에서 따온 것으로, 미끼로 끌어들인 뒤 진짜 집과 분리된 곳에 가둔다는 뜻입니다.",
           "summary_ko": null,
-          "url": "https://discuss.pytorch.kr/t/ace-music-v1-flash-8gb-gpu/12869",
+          "url": "https://discuss.pytorch.kr/t/gingerbread-house-llm-feat-artex-cve-bench/12884",
           "source": "PyTorch Korea",
           "section": "💬 Community",
           "section_id": "community",
-          "published_at": "2026-12-15T20:00:22+09:00",
-          "popularity": 100,
+          "published_at": "2026-12-16T17:30:38+09:00",
+          "popularity": 99,
           "upvotes": 0,
-          "score": 21.88,
-          "importance_score": 17.76,
+          "score": 25.58,
+          "importance_score": 19.26,
           "matched_keywords": [
             "ai",
-            "모델"
+            "llm",
+            "연구"
           ],
           "engagement": null
         }
@@ -202,128 +205,104 @@
   ],
   "items": [
     {
-      "id": "15cc39b562eb27286eb3b05e06ea4b70",
+      "id": "a8ab4519d7b8391225400b309e0dde34",
       "index": 1,
-      "title": "Irodori-TTS v5 Technical Report",
-      "title_ko": "Irodori-TTS v5 Technical Report",
-      "summary": "Irodori-TTS v5 is an open Japanese text-to-speech diffusion transformer trained with flow matching on audio VAE latents that supports zero-shot voice cloning, voice design, style and local control, and continuation, wit…",
-      "summary_ko": "Irodori-TTS v5 is an open Japanese text-to-speech diffusion transformer trained with flow matching on audio VAE latents that supports zero-shot voice cloning, voice design, style…",
-      "url": "https://huggingface.co/papers/2612.20156",
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "title_ko": "360°-JEPA: Latent Prediction Is All You Need",
+      "summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
+      "summary_ko": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
+      "url": "https://huggingface.co/papers/2612.22573",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-15T09:00:00+09:00",
-      "popularity": 1892,
-      "upvotes": 4,
-      "score": 29.59,
-      "importance_score": 21.17,
+      "published_at": "2026-12-16T09:00:00+09:00",
+      "popularity": 255,
+      "upvotes": 125,
+      "score": 27.54,
+      "importance_score": 22.45,
       "matched_keywords": [
         "ai",
-        "transformer",
-        "diffusion"
+        "inference"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 4
+        "value": 125
       }
     },
     {
-      "id": "23b41b231304bb745c71bfbca6dba3c2",
+      "id": "5354730851065967222595012c3081ae",
       "index": 2,
-      "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
-      "title_ko": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
-      "summary": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks.",
-      "summary_ko": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validate…",
-      "url": "https://huggingface.co/papers/2612.18082",
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "title_ko": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training.",
+      "summary_ko": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training.",
+      "url": "https://huggingface.co/papers/2612.21970",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
       "published_at": "2026-12-15T09:00:00+09:00",
-      "popularity": 18182,
-      "upvotes": 31,
-      "score": 27.59,
-      "importance_score": 21.17,
+      "popularity": 85,
+      "upvotes": 20,
+      "score": 27.36,
+      "importance_score": 13.36,
       "matched_keywords": [
+        "ai",
+        "llm",
         "agent",
-        "benchmark"
+        "reinforcement learning",
+        "training"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 31
+        "value": 20
       }
     },
     {
-      "id": "a6da1adeb71d06ca9ee3295c3a9a9a58",
+      "id": "b573b5b1aa652db97fb3c3b02c4081b4",
       "index": 3,
-      "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
+      "title": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
       "title_ko": null,
-      "summary": "오픈AI가 \\'챗GPT\\'의 일반 대화와 업무용 에이전트인 \\'워크(Work)\\'를 통합했다.",
+      "summary": "오픈AI가 개인용 AI 에이전트 \\'닷츠(Dots)\\'에 사용자를 대신해 외부 사람에게 이메일을 보내고 답장을 받아 후속 업무를 수행하는 기능을 추가했다.",
       "summary_ko": null,
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218503",
       "source": "AI Times",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-15T18:56:17+09:00",
+      "published_at": "2026-12-16T18:02:12+09:00",
       "popularity": 100,
       "upvotes": 0,
-      "score": 21.66,
-      "importance_score": 17.32,
+      "score": 19.79,
+      "importance_score": 19.58,
       "matched_keywords": [
-        "ai",
-        "gpt"
+        "ai"
       ],
       "engagement": null
     },
     {
-      "id": "8af3fc0fe10e0979b6514ffd44d96f14",
+      "id": "e75c35e443eee5c7a444774f3abce709",
       "index": 4,
-      "title": "카카오 플레이MCP 서버 500개 돌파…AI 에이전트 생태계 확장 채비",
+      "title": "'지금 주문해도 내년 5월'…삼성·젠틀몬스터 'AI 안경' 초기 흥행",
       "title_ko": null,
-      "summary": "카카오의 개방형 인공지능(AI) 에이전트 플랫폼 '플레이MCP'에 공개 등록된 서버가 500개를 돌파했다. AI가 활용할 수 있는 도구(툴) 수도 3000개를 넘어섰다. 카카오는 15일 '모두의 AI'를 시작으로 AI 에이전트 서비스를 잇달아 출시하면서 외부 서비스를 바탕으로 한 에이전틱 AI 생태계도 확대한다는 방침이다.",
+      "summary": "삼성전자와 구글, 젠틀몬스터가 협업한 인공지능(AI) 스마트안경 '인텔리전트 아이웨어'가 초기 흥행을 이어가고 있다. 출시 일주일 만에 전체 16종 중 4종이 품절됐고 일부 모델의 출고 대기 기간은 5개월에 달한다. 젠틀몬스터는 예상보다 높은 구매 수요에 대응하기 위해 삼성전자에 추가 발주를 요청한 것으로 알려졌다.",
       "summary_ko": null,
-      "url": "https://www.etnews.com/20261215000269",
+      "url": "https://www.etnews.com/20261216000304",
       "source": "전자신문 IT",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-15T16:26:00+09:00",
-      "popularity": 93,
+      "published_at": "2026-12-16T14:30:44+09:00",
+      "popularity": 81,
       "upvotes": 0,
-      "score": 20.44,
-      "importance_score": 15.57,
+      "score": 20.15,
+      "importance_score": 16.21,
       "matched_keywords": [
         "ai",
-        "mcp"
+        "모델"
       ],
       "engagement": null
     },
     {
-      "id": "44160f617ac5c8cede396cf673836169",
-      "index": 5,
-      "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
-      "title_ko": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
-      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "summary_ko": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "source": "GitHub Trending",
-      "section": "🔥 Trending",
-      "section_id": "trending",
-      "published_at": "2026-12-15T22:58:24+09:00",
-      "popularity": 3765,
-      "upvotes": 3765,
-      "score": 37.0,
-      "importance_score": 33.5,
-      "matched_keywords": [
-        "ai",
-        "agent"
-      ],
-      "engagement": {
-        "label": "Stars",
-        "value": 3765
-      }
-    },
-    {
       "id": "1d918bbd73bac4d2ecae34eee451f19f",
-      "index": 6,
+      "index": 5,
       "title": "51bodila/jailbreak-ai — Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please re",
       "title_ko": "51bodila/jailbreak-ai — Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please re",
       "summary": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
@@ -333,10 +312,10 @@
       "section": "🔥 Trending",
       "section_id": "trending",
       "published_at": "2026-12-12T05:03:46+09:00",
-      "popularity": 282,
-      "upvotes": 282,
-      "score": 36.76,
-      "importance_score": 19.76,
+      "popularity": 303,
+      "upvotes": 303,
+      "score": 37.01,
+      "importance_score": 20.01,
       "matched_keywords": [
         "ai",
         "gpt",
@@ -346,28 +325,55 @@
       ],
       "engagement": {
         "label": "Stars",
-        "value": 282
+        "value": 303
       }
     },
     {
-      "id": "51109705862c4cb0ba161e7ce5272de5",
+      "id": "8d91c70bad42e0bfc23a865c0ff34168",
+      "index": 6,
+      "title": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
+      "title_ko": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
+      "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
+      "summary_ko": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "source": "GitHub Trending",
+      "section": "🔥 Trending",
+      "section_id": "trending",
+      "published_at": "2026-12-15T04:25:22+09:00",
+      "popularity": 1138,
+      "upvotes": 1138,
+      "score": 35.5,
+      "importance_score": 24.5,
+      "matched_keywords": [
+        "ai",
+        "agent",
+        "gpt"
+      ],
+      "engagement": {
+        "label": "Stars",
+        "value": 1138
+      }
+    },
+    {
+      "id": "25217e79f821d9841e1b3a8050e776db",
       "index": 7,
-      "title": "ACE Music V1 Flash: 8GB GPU에서도 재생보다 빠르게 완성곡을 만드는 로컬 음악 생성 모델 (단, 가중치는 별도 라이선스)",
+      "title": "Gingerbread House: LLM 공격 에이전트를 실제 서버가 아닌 격리된 섀도 복제본으로 유인하는 소스 기반 허니팟 (feat. ARTEX, CVE-Bench)",
       "title_ko": null,
-      "summary": "핵심 요약 ACE Music V1 Flash 는 음악 생성 서비스 acemusic.ai를 운영하는 TimeDomain이 2026년 12월 11일 공개한 로컬 음악 생성 모델과 실행 프로그램입니다. 곡 설명과 가사(선택)를 넣으면 최대 10분 길이의 48kHz 스테레오 노래를 30개 언어 또는 연주곡으로 만듭니다.",
+      "summary": "핵심 요약 숭실대학교 연구팀이 11월에 arXiv에 올린 논문입니다. AI 해킹 에이전트를 막는 대신, 공격자로 판정되는 순간부터 진짜 서버와 똑같이 생긴 격리된 복제본(섀도, shadow)으로 몰래 보내는 방어 방식을 다룹니다. 제목의 과자집(Gingerbread House)은 헨젤과 그레텔 이야기에서 따온 것으로, 미끼로 끌어들인 뒤 진짜 집과 분리된 곳에 가둔다는 뜻입니다.",
       "summary_ko": null,
-      "url": "https://discuss.pytorch.kr/t/ace-music-v1-flash-8gb-gpu/12869",
+      "url": "https://discuss.pytorch.kr/t/gingerbread-house-llm-feat-artex-cve-bench/12884",
       "source": "PyTorch Korea",
       "section": "💬 Community",
       "section_id": "community",
-      "published_at": "2026-12-15T20:00:22+09:00",
-      "popularity": 100,
+      "published_at": "2026-12-16T17:30:38+09:00",
+      "popularity": 99,
       "upvotes": 0,
-      "score": 21.88,
-      "importance_score": 17.76,
+      "score": 25.58,
+      "importance_score": 19.26,
       "matched_keywords": [
         "ai",
-        "모델"
+        "llm",
+        "연구"
       ],
       "engagement": null
     }
