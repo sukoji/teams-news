@@ -5,9 +5,36 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:03:22 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:55:17 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>LLM 추론 엔진 밑바닥부터 만들기 (Building an LLM Inference Engine from Scratch)</title>
+      <link>https://discuss.pytorch.kr/t/llm-building-an-llm-inference-engine-from-scratch/12790</link>
+      <description>Eason Huang 님의 허락을 받아 ' Building an LLM Inference Engine from Scratch ' 글을 번역하여 공유합니다. 원문은 2026년 11월 20일에 게시되었고, 이 번역은 2026년 12월 5일 수정본을 기준으로 합니다.</description>
+      <pubDate>Wed, 16 Dec 2026 19:30:33 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/llm-building-an-llm-inference-engine-from-scratch/12790">PyTorch Korea</source>
+      <guid isPermaLink="false">754f3412eb91d453aed7a40f89c614ad</guid>
+    </item>
+    <item>
+      <title>Gingerbread House: LLM 공격 에이전트를 실제 서버가 아닌 격리된 섀도 복제본으로 유인하는 소스 기반 허니팟 (feat. ARTEX, CVE-Bench)</title>
+      <link>https://discuss.pytorch.kr/t/gingerbread-house-llm-feat-artex-cve-bench/12884</link>
+      <description>핵심 요약 숭실대학교 연구팀이 11월에 arXiv에 올린 논문입니다. AI 해킹 에이전트를 막는 대신, 공격자로 판정되는 순간부터 진짜 서버와 똑같이 생긴 격리된 복제본(섀도, shadow)으로 몰래 보내는 방어 방식을 다룹니다. 제목의 과자집(Gingerbread House)은 헨젤과 그레텔 이야기에서 따온 것으로, 미끼로 끌어들인 뒤 진짜 집과 분리된 곳에 가둔다는 뜻입니다.</description>
+      <pubDate>Wed, 16 Dec 2026 17:30:38 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/gingerbread-house-llm-feat-artex-cve-bench/12884">PyTorch Korea</source>
+      <guid isPermaLink="false">25217e79f821d9841e1b3a8050e776db</guid>
+    </item>
+    <item>
+      <title>Go 팀이 공개한 LLM 시대의 기여 정책: 직접 검토한 기여만 받고 AI 공동 저자 표기는 금지 (및 Lobsters 토론 정리)</title>
+      <link>https://discuss.pytorch.kr/t/go-llm-ai-lobsters/12880</link>
+      <description>핵심 요약 Go 팀은 2026년 12월 14일 블로그 글 Go Contributions in the LLM Era 에서 새 기여 정책을 밝혔습니다. 기여자는 직접 검토하고 바뀐 코드를 한 줄씩 설명할 수 있어야 리뷰를 요청할 수 있습니다. Go 팀에 따르면 최근 3개월 동안 들어온 CL은 1년 전 같은 기간의 두 배를 넘었습니다.</description>
+      <pubDate>Wed, 16 Dec 2026 18:00:26 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/go-llm-ai-lobsters/12880">PyTorch Korea</source>
+      <guid isPermaLink="false">5f18116e7b3a30748cac745380392ddc</guid>
+    </item>
     <item>
       <title>Thinking Machines Lab, Tinker의 RL 학습기와 샘플러 출력을 비트 단위로 맞춘 KL0 적용 (단, 일부 모델 제외)</title>
       <link>https://discuss.pytorch.kr/t/thinking-machines-lab-tinker-rl-kl0/12867</link>
@@ -430,33 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/on-hwp-hwpx-mcp/12760">PyTorch Korea</source>
       <guid isPermaLink="false">d090996e1588c02ab9c564a5dda28a91</guid>
-    </item>
-    <item>
-      <title>Qwen4-35B-A3B 공개: 활성 3B, 최대 1M 컨텍스트에 GPU 1장 서빙 레시피를 갖춘 첫 Qwen4 오픈 웨이트 (feat. SGLang, vLLM)</title>
-      <link>https://discuss.pytorch.kr/t/qwen4-35b-a3b-3b-1m-gpu-1-qwen4-feat-sglang-vllm/12752</link>
-      <description>핵심 요약 Qwen 팀이 Qwen4라는 이름을 단 첫 오픈 웨이트 모델 Qwen4-35B-A3B 를 Apache 2.0으로 공개했습니다. 총 35B, 토큰당 활성 3B의 MoE에 20B 규모의 N-gram 임베딩과 2B 규모의 MTP 모듈이 따로 붙고, 텍스트, 이미지, 영상을 입력받으며 1M 토큰 컨텍스트를 지원합니다.</description>
-      <pubDate>Mon, 07 Dec 2026 08:30:26 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/qwen4-35b-a3b-3b-1m-gpu-1-qwen4-feat-sglang-vllm/12752">PyTorch Korea</source>
-      <guid isPermaLink="false">4c0b44e5da2cb9273e58ecd31253f70b</guid>
-    </item>
-    <item>
-      <title>[2026/11/30 ~ 12/06] 이번 주에 살펴볼 만한 AI/ML 논문 모음</title>
-      <link>https://discuss.pytorch.kr/t/2026-11-30-12-06-ai-ml/12756</link>
-      <description>[2026/11/30 ~ 12/06] 이번 주에 살펴볼 만한 AI/ML 논문 모음 PyTorchKR​ 이번 주 선정된 10편의 논문들을 살펴보면, 대체적으로 모델의 규모나 단일 벤치마크 점수보다, 모델이 놓인 시스템의 구조와 실제 운영 결과를 함께 최적화 하는 트렌드를 살펴볼 수 있었습니다: 에이전트의 성능을 모델보다 하네스와 제어 구조까지 포함해 최적화 : 이번 주 논문들은 에이전트의 능…</description>
-      <pubDate>Mon, 07 Dec 2026 06:30:36 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/2026-11-30-12-06-ai-ml/12756">PyTorch Korea</source>
-      <guid isPermaLink="false">d3ad13e221ec9170f611551c25631e56</guid>
-    </item>
-    <item>
-      <title>Anthropic과 OpenAI, 암호 알고리즘의 약점에 대한 공동 성명 발표, NSA는 양자내성암호(PQC) 즉시 전환 권고</title>
-      <link>https://discuss.pytorch.kr/t/anthropic-openai-nsa-pqc/12750</link>
-      <description>핵심 요약 Anthropic과 OpenAI의 공동 성명 에 따르면, 두 회사 연구진은 최근 몇 달 동안 출시 전 모델을 시험하다가 인터넷을 보호하는 일부 암호에서 수학적 약점을 각자 찾았고, 이를 미국 정부에 신고했습니다. 두 회사는 이 약점이 NIST의 양자내성암호(PQC) 표준에는 영향을 주지 않고, 일반 대중에게 당장 위협이 되지도 않는다고 밝혔습니다.</description>
-      <pubDate>Sun, 06 Dec 2026 19:00:49 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/anthropic-openai-nsa-pqc/12750">PyTorch Korea</source>
-      <guid isPermaLink="false">13a4b79b010f5313d61e033925b12dc7</guid>
     </item>
   </channel>
 </rss>
