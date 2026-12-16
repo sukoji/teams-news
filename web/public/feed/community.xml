@@ -5,9 +5,45 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:22:59 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:58:22 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Thinking Machines Lab, Tinker의 RL 학습기와 샘플러 출력을 비트 단위로 맞춘 KL0 적용 (단, 일부 모델 제외)</title>
+      <link>https://discuss.pytorch.kr/t/thinking-machines-lab-tinker-rl-kl0/12867</link>
+      <description>핵심 요약 Thinking Machines Lab이 Zero Train-Inference Mismatch on Tinker 글에서 Tinker의 KL0 기능을 발표했습니다. KL0는 강화학습(RL)에서 학습기와 샘플러가 같은 토큰에 비트 단위로 같은 로그 확률을 내게 하며, 대부분의 모델에 기본으로 켜졌습니다.</description>
+      <pubDate>Wed, 16 Dec 2026 11:30:49 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/thinking-machines-lab-tinker-rl-kl0/12867">PyTorch Korea</source>
+      <guid isPermaLink="false">7071bd05f8316fe37ca06d3c8b3c5622</guid>
+    </item>
+    <item>
+      <title>RL-Kernel: 강화학습 사후 학습에서 롤아웃과 학습 엔진의 로그 확률을 비트 단위로 맞추는 연산자 라이브러리</title>
+      <link>https://discuss.pytorch.kr/t/rl-kernel/12847</link>
+      <description>핵심 요약 RL-Kernel 은 강화학습(RL) 사후 학습(post-training)용 연산자 라이브러리입니다. 롤아웃 엔진과 학습 엔진이 같은 결정론적 연산자를 쓰게 해서, 같은 토큰의 로그 확률(log probability)을 두 엔진이 비트 단위까지 똑같이 계산하게 합니다.</description>
+      <pubDate>Wed, 16 Dec 2026 08:30:55 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/rl-kernel/12847">PyTorch Korea</source>
+      <guid isPermaLink="false">bf837a2ed0a0c26bc49d888fb37f27c2</guid>
+    </item>
+    <item>
+      <title>[업데이트] AI 에이전트에서 셸 호출을 없앴는데, 테스트는 실패했습니다 — AITHOR Foundry</title>
+      <link>https://discuss.pytorch.kr/t/ai-aithor-foundry/12877</link>
+      <description>AI 에이전트가 사용자의 말을 그대로 컴퓨터 명령어로 실행한다면 어떨까요? 사용자가 입력할 수 있는 글자 수를 200자로 제한하더라도 위험한 명령어는 그보다 훨씬 짧을 수 있습니다. 지난 글 에 올린 LangGraph 예제가 딱 그랬습니다.</description>
+      <pubDate>Wed, 16 Dec 2026 13:22:10 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/ai-aithor-foundry/12877">PyTorch Korea</source>
+      <guid isPermaLink="false">7186a73dd3dc396cffdfb18ad3a24281</guid>
+    </item>
+    <item>
+      <title>ACE Music V1 Flash: 8GB GPU에서도 재생보다 빠르게 완성곡을 만드는 로컬 음악 생성 모델 (단, 가중치는 별도 라이선스)</title>
+      <link>https://discuss.pytorch.kr/t/ace-music-v1-flash-8gb-gpu/12869</link>
+      <description>핵심 요약 ACE Music V1 Flash 는 음악 생성 서비스 acemusic.ai를 운영하는 TimeDomain이 2026년 12월 11일 공개한 로컬 음악 생성 모델과 실행 프로그램입니다. 곡 설명과 가사(선택)를 넣으면 최대 10분 길이의 48kHz 스테레오 노래를 30개 언어 또는 연주곡으로 만듭니다.</description>
+      <pubDate>Tue, 15 Dec 2026 20:00:22 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/ace-music-v1-flash-8gb-gpu/12869">PyTorch Korea</source>
+      <guid isPermaLink="false">51109705862c4cb0ba161e7ce5272de5</guid>
+    </item>
     <item>
       <title>Pixel Agents: 여러 Claude Code 에이전트의 작업 상태를 픽셀 아트 사무실로 한눈에 보여주는 도구</title>
       <link>https://discuss.pytorch.kr/t/pixel-agents-claude-code/12855</link>
@@ -421,42 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/anthropic-openai-nsa-pqc/12750">PyTorch Korea</source>
       <guid isPermaLink="false">13a4b79b010f5313d61e033925b12dc7</guid>
-    </item>
-    <item>
-      <title>ColdWeight, 학습 없이 '지식을 모델 외부 가중치 구조로 구성'한 지식을 추론에 삽입해 벤치마크 기록 대폭 상승 기술</title>
-      <link>https://discuss.pytorch.kr/t/coldweight/12754</link>
-      <description>ColdWeight, 학습 없이 '지식을 모델 외부 가중치 구조로 구성'한 지식을 추론에 삽입해 벤치마크 기록 대폭 상승 기술 요약 항목 내용 한국어 사실 질의응답 (ColdWeight) MultiLoKo 한국어 dev(250문항) Exact-Match 20.0 → 56.0 (+36.0, 정답 50개 → 140개) 근거 위의 다단계 추론 (정답 근거 문장 직접 제공) HotpotQA(150…</description>
-      <pubDate>Sun, 06 Dec 2026 17:43:10 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/coldweight/12754">PyTorch Korea</source>
-      <guid isPermaLink="false">fa58ef10c67392b2817f3ad836f9bd17</guid>
-    </item>
-    <item>
-      <title>CodeFlow: LLM 없이 브라우저에서 저장소 의존성과 변경 영향 범위를 그려주는 도구</title>
-      <link>https://discuss.pytorch.kr/t/codeflow-llm/12733</link>
-      <description>핵심 요약 CodeFlow 는 GitHub 저장소 주소나 로컬 폴더를 받아 파일 의존성 그래프와 변경 영향 범위(Blast Radius), 건강 점수, 보안 경고를 보여주는 정적 분석 도구입니다. 분석은 서버 없이 브라우저 안에서 이뤄지고 LLM도 쓰지 않습니다. 웹 앱이 외부로 요청을 보내는 곳은 코드 기준으로 GitHub API 하나입니다.</description>
-      <pubDate>Sun, 06 Dec 2026 12:00:36 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/codeflow-llm/12733">PyTorch Korea</source>
-      <guid isPermaLink="false">2c7a701b34edd1b73bdbf840b53e57e1</guid>
-    </item>
-    <item>
-      <title>[도구 업데이트] receipts 0.3.0: 문서 속 인용문을 원문과 대조하기</title>
-      <link>https://discuss.pytorch.kr/t/receipts-0-3-0/12749</link>
-      <description>지난 글 에서는 receipts를 한국 공시(DART)에 연결한 이야기를 했습니다. receipts는 에이전트가 쓴 문서의 숫자마다 출처와 다시 계산한 값을 붙이는 Claude Code 스킬입니다. 이번 0.3.0에서는 숫자에 더해 인용문도 원문과 대조합니다.</description>
-      <pubDate>Sun, 06 Dec 2026 09:36:00 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/receipts-0-3-0/12749">PyTorch Korea</source>
-      <guid isPermaLink="false">d4bad5fbea3c642ce1caba225f2783fc</guid>
-    </item>
-    <item>
-      <title>VLM-Loc: 자연어 설명으로 3D Point Cloud Map에서 위치 찾기</title>
-      <link>https://discuss.pytorch.kr/t/vlm-loc-3d-point-cloud-map/12746</link>
-      <description>“I am locating on top of a road, south of a beige sidewalk, and west of a green pillar.” 논문에 나오는 위치 설명 하나를 짧게 옮긴 문장입니다. 지도를 보면서 이 사람을 찾는다면 어디부터 볼까요? 먼저 초록색 기둥을 찾을 것 같습니다.</description>
-      <pubDate>Fri, 04 Dec 2026 19:36:03 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/vlm-loc-3d-point-cloud-map/12746">PyTorch Korea</source>
-      <guid isPermaLink="false">06bab7378cb5359d284ff2a217cf9209</guid>
     </item>
   </channel>
 </rss>
