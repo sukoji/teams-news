@@ -5,9 +5,45 @@
     <link>https://sukoji.github.io/teams-news/feed/papers.xml</link>
     <description>📄 Papers — AI research from Hugging Face Daily Papers</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:50:06 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:07:42 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>DeFormer: Latent-Based Music Source Separation Beyond Four Stems</title>
+      <link>https://huggingface.co/papers/2612.27220</link>
+      <description>DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with train…</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.27220">Hugging Face Papers</source>
+      <guid isPermaLink="false">22763e8c5dc48905de93bc792cfb3e2f</guid>
+    </item>
+    <item>
+      <title>WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search</title>
+      <link>https://huggingface.co/papers/2612.26861</link>
+      <description>LLM agents can perform federated search across website-specific search engines discovered via schema.org SearchAction markup, and a benchmark shows an LLM reranker substantially o…</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.26861">Hugging Face Papers</source>
+      <guid isPermaLink="false">66d0a21dd4df8ff15d9de7284e829ce0</guid>
+    </item>
+    <item>
+      <title>Implicit Neural Tokenizers</title>
+      <link>https://huggingface.co/papers/2612.26601</link>
+      <description>We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers.</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.26601">Hugging Face Papers</source>
+      <guid isPermaLink="false">bd47030ca3090c4459d8abf015c0410f</guid>
+    </item>
+    <item>
+      <title>Online Context Distillation: Learning from a Single Forward Pass</title>
+      <link>https://huggingface.co/papers/2612.26372</link>
+      <description>Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model.</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.26372">Hugging Face Papers</source>
+      <guid isPermaLink="false">f55ad10fa2d3e16d09b9e3e5b0c7b666</guid>
+    </item>
     <item>
       <title>Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation</title>
       <link>https://huggingface.co/papers/2612.27215</link>
@@ -421,42 +457,6 @@
       <category>papers</category>
       <source url="https://huggingface.co/papers/2612.24370">Hugging Face Papers</source>
       <guid isPermaLink="false">962222790f0b18db0e69c3ff2015b7be</guid>
-    </item>
-    <item>
-      <title>Poisson-Kernel Attention Initialization for Sparse MoE Pretraining</title>
-      <link>https://huggingface.co/papers/2612.12933</link>
-      <description>Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in…</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.12933">Hugging Face Papers</source>
-      <guid isPermaLink="false">1bc9bb36e5c1edae7ad64d8ad6e4a7da</guid>
-    </item>
-    <item>
-      <title>Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models</title>
-      <link>https://huggingface.co/papers/2612.24482</link>
-      <description>A lightweight adaptation framework for Earth observation semantic segmentation improves over UPerNet-based fine-tuning by using efficient feature upsampling and detail-oriented in…</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.24482">Hugging Face Papers</source>
-      <guid isPermaLink="false">f9d44d49644ee870b7960aa242f65b7b</guid>
-    </item>
-    <item>
-      <title>Estimating LLM Serving Latency Near and Beyond the Training Data</title>
-      <link>https://huggingface.co/papers/2612.25078</link>
-      <description>A roofline-based estimator with learned corrections can predict LLM serving latency for unseen GPUs and models, and a single measurement on the target GPU substantially improves a…</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.25078">Hugging Face Papers</source>
-      <guid isPermaLink="false">7f5899b6517c21629a3b2557546e95fd</guid>
-    </item>
-    <item>
-      <title>From States to Transitions: Revisiting Representation Alignment in World-Action Models</title>
-      <link>https://huggingface.co/papers/2612.24271</link>
-      <description>DRAWAM uses learnable action queries to match latent action targets from a pretrained Unified Latent Action Model, separating physical dynamics from visual appearance and improvin…</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.24271">Hugging Face Papers</source>
-      <guid isPermaLink="false">4540e6d0f6d68461a3f26fcf56eb3cb9</guid>
     </item>
   </channel>
 </rss>
