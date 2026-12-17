@@ -5,9 +5,72 @@
     <link>https://sukoji.github.io/teams-news/feed/papers.xml</link>
     <description>📄 Papers — AI research from Hugging Face Daily Papers</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:58:11 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:05:34 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models</title>
+      <link>https://huggingface.co/papers/2612.25599</link>
+      <description>Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model?</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.25599">Hugging Face Papers</source>
+      <guid isPermaLink="false">a00fea0aaf6b3c94590b86b11d5b338d</guid>
+    </item>
+    <item>
+      <title>AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle</title>
+      <link>https://huggingface.co/papers/2612.22634</link>
+      <description>AS1Bench is an agent-lifecycle benchmark of 15,696 text items across 8 domains and 80 tasks for evaluating System-One decision models, revealing substantial headroom and bottlenec…</description>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.22634">Hugging Face Papers</source>
+      <guid isPermaLink="false">1c26fcd16b230f65c84f688e544b6df1</guid>
+    </item>
+    <item>
+      <title>Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies</title>
+      <link>https://huggingface.co/papers/2612.19947</link>
+      <description>A robot policy can solve a task and then undo its own work. Standard manipulation benchmarks hide this failure by ending an episode as soon as the simulator detects success.</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.19947">Hugging Face Papers</source>
+      <guid isPermaLink="false">d46dbb60f6f858a0868c91699c41ea44</guid>
+    </item>
+    <item>
+      <title>Concession Aversion: Why Skeptical Language Model Personas Reject True Claims</title>
+      <link>https://huggingface.co/papers/2612.25095</link>
+      <description>A skeptical persona often fails to acknowledge true claims even when a linear readout detects their truth, but a tagless checking instruction restores correct stance, while adapte…</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.25095">Hugging Face Papers</source>
+      <guid isPermaLink="false">dd117e576869c0e80b87a71bc56f2970</guid>
+    </item>
+    <item>
+      <title>RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation</title>
+      <link>https://huggingface.co/papers/2612.24939</link>
+      <description>Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible.</description>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.24939">Hugging Face Papers</source>
+      <guid isPermaLink="false">ef4f5cb12cb78ce9bac9c536edcbe469</guid>
+    </item>
+    <item>
+      <title>FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects</title>
+      <link>https://huggingface.co/papers/2612.19799</link>
+      <description>Synthesizing human-object interactions with articulated objects is a challenging task due to the need to coordinate whole-body motion with dexterous manipulation of moving object…</description>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.19799">Hugging Face Papers</source>
+      <guid isPermaLink="false">73ef8150ffb1efef9158ef06b4477dbf</guid>
+    </item>
+    <item>
+      <title>Follow the BEEP: Belief over Entities for Embodied Spatial Perception</title>
+      <link>https://huggingface.co/papers/2612.14252</link>
+      <description>We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views.</description>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.14252">Hugging Face Papers</source>
+      <guid isPermaLink="false">ce213d73f6e5e99a64e7d446a7c6f82a</guid>
+    </item>
     <item>
       <title>Theta: A Foundation Model of Neural Networks</title>
       <link>https://huggingface.co/papers/2612.25075</link>
@@ -394,69 +457,6 @@
       <category>papers</category>
       <source url="https://huggingface.co/papers/2612.18291">Hugging Face Papers</source>
       <guid isPermaLink="false">7dd299468f5f32b8f55f89588d06dd71</guid>
-    </item>
-    <item>
-      <title>OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport</title>
-      <link>https://huggingface.co/papers/2612.16641</link>
-      <description>OT-steering uses optimal transport to steer particle-based diffusion and flow-matching generation toward reward-tilted distributions while preserving particle geometry, improving…</description>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.16641">Hugging Face Papers</source>
-      <guid isPermaLink="false">73e9a3d55b761c3e5c8af70adbddb64e</guid>
-    </item>
-    <item>
-      <title>Operator Language Model: a world model of PDEs with the precision of numerical solvers</title>
-      <link>https://huggingface.co/papers/2612.22806</link>
-      <description>An operator language model trained with a joint-embedding predictive architecture learns a latent space of PDE operators, enabling fast predictions from descriptions, measurements…</description>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.22806">Hugging Face Papers</source>
-      <guid isPermaLink="false">0ffd2143b77aeba6c3cf79811b7aa6ac</guid>
-    </item>
-    <item>
-      <title>Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling</title>
-      <link>https://huggingface.co/papers/2612.20844</link>
-      <description>Delta-Softmax Attention uses thresholded cosine erasure and page-aligned positional mechanisms to enable efficient long-context memory removal, improved test-time scaling, and fro…</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.20844">Hugging Face Papers</source>
-      <guid isPermaLink="false">fcbe76b0c595e380614256039d95630c</guid>
-    </item>
-    <item>
-      <title>SciSchema.org: A Multidisciplinary Collection of Schemas for Structured Scientific Process Descriptions</title>
-      <link>https://huggingface.co/papers/2607.27955</link>
-      <description>Scientific processes are often described in heterogeneous article discourse, with details needed for comparison, reproducibility, reuse, and automation dispersed across prose, tab…</description>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2607.27955">Hugging Face Papers</source>
-      <guid isPermaLink="false">a81d98248a8aaf28688223dbc1a76d55</guid>
-    </item>
-    <item>
-      <title>Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions</title>
-      <link>https://huggingface.co/papers/2612.04027</link>
-      <description>Audio models are increasingly asked for decisions rather than text: which of these labels fits the clip, is this the same speaker, how good is this recording.</description>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.04027">Hugging Face Papers</source>
-      <guid isPermaLink="false">0b30422a966fba0b1418cbdff600edd1</guid>
-    </item>
-    <item>
-      <title>Dual Stream Visual Perception for High-Frame-Rate Video Understanding</title>
-      <link>https://huggingface.co/papers/2612.21727</link>
-      <description>A dual-stream visual perception framework for Video-LLMs, inspired by ventral and dorsal pathways, interleaves low-frame-rate semantic and high-frame-rate motion streams to improv…</description>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.21727">Hugging Face Papers</source>
-      <guid isPermaLink="false">5ba2aba829d1213584a1bd12fa855b50</guid>
-    </item>
-    <item>
-      <title>Auditing Rank-Based Evaluation with Finite Reference Banks</title>
-      <link>https://huggingface.co/papers/2612.21959</link>
-      <description>An earthquake rank test is audited for unsupported catalogs, revealing invalidity from sparse spatial support and grid refinement, with a derived support diagnostic and applicatio…</description>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.21959">Hugging Face Papers</source>
-      <guid isPermaLink="false">42a51d1ff446807d7e6a475371c13996</guid>
     </item>
   </channel>
 </rss>
