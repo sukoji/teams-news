@@ -5,9 +5,72 @@
     <link>https://sukoji.github.io/teams-news/feed/papers.xml</link>
     <description>📄 Papers — AI research from Hugging Face Daily Papers</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:07:42 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:53:14 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Apriel Agent Preview: Efficient Post-Training for Enterprise Agents</title>
+      <link>https://huggingface.co/papers/2612.25636</link>
+      <description>We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it.</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.25636">Hugging Face Papers</source>
+      <guid isPermaLink="false">3c34f9bf6a0ed7f44290a4a62eb3f1e0</guid>
+    </item>
+    <item>
+      <title>Memory Enables Continual Improvement of Biomedical AI Agents</title>
+      <link>https://huggingface.co/papers/2612.24873</link>
+      <description>Distilled Memory Evolution enables fixed language-model agents to continually improve from scientific experience by distilling unlabeled attempts into human-readable principles, y…</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.24873">Hugging Face Papers</source>
+      <guid isPermaLink="false">6c443d3903c6ffe029a378107a46df3e</guid>
+    </item>
+    <item>
+      <title>Evaluating AI Agents on Open-Ended Computer Architecture Design</title>
+      <link>https://huggingface.co/papers/2612.21142</link>
+      <description>A benchmark infrastructure and suite for computer architecture design tasks shows that current AI coding agents outperform published baselines but not improved baselines, while AI…</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.21142">Hugging Face Papers</source>
+      <guid isPermaLink="false">3608cf49e66c90a70a264497401a3d59</guid>
+    </item>
+    <item>
+      <title>Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles</title>
+      <link>https://huggingface.co/papers/2612.15943</link>
+      <description>PLAR distills privileged solver plans into latent multi-step lookahead and memory for vision-language agents, improving puzzle success with few latents and reinforcement learning.</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.15943">Hugging Face Papers</source>
+      <guid isPermaLink="false">4e7181f4f9456efa2e3cefb18d097cdd</guid>
+    </item>
+    <item>
+      <title>Fast Weight External Memory</title>
+      <link>https://huggingface.co/papers/2612.27029</link>
+      <description>A method augments pretrained language models with an external neural memory via fast weight programming, enabling fixed-window models to recall evicted long-context information wi…</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.27029">Hugging Face Papers</source>
+      <guid isPermaLink="false">9c4a4334a84eff2074b97647a18a86a9</guid>
+    </item>
+    <item>
+      <title>RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams</title>
+      <link>https://huggingface.co/papers/2612.25282</link>
+      <description>A rolling-verified workflow enables AI agents to improve continually from noisy interaction feedback by proposing changes and validating them on later tasks, achieving better held…</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.25282">Hugging Face Papers</source>
+      <guid isPermaLink="false">c6a71f8f101da98fc13a9d6903888a0a</guid>
+    </item>
+    <item>
+      <title>Magnitude-preserving Discriminators Enable Efficient GANs</title>
+      <link>https://huggingface.co/papers/2612.25388</link>
+      <description>Redesigning R3GAN's discriminator to prevent activation magnitude growth improves FID and parameter efficiency for GAN-based image generation.</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.25388">Hugging Face Papers</source>
+      <guid isPermaLink="false">d8e494804b09052d6e38ce47ef2eb79a</guid>
+    </item>
     <item>
       <title>DeFormer: Latent-Based Music Source Separation Beyond Four Stems</title>
       <link>https://huggingface.co/papers/2612.27220</link>
@@ -394,69 +457,6 @@
       <category>papers</category>
       <source url="https://huggingface.co/papers/2612.24780">Hugging Face Papers</source>
       <guid isPermaLink="false">d299b3d0cb426e390e18b5439c06d01b</guid>
-    </item>
-    <item>
-      <title>Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap</title>
-      <link>https://huggingface.co/papers/2612.20089</link>
-      <description>Visual reasoning is framed as compute-constrained active perceptual inference, where models decide what to observe, retain, and when to answer, and evaluation should test responsi…</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.20089">Hugging Face Papers</source>
-      <guid isPermaLink="false">d64063532cb59dad4d17aa5dc85629cf</guid>
-    </item>
-    <item>
-      <title>More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows</title>
-      <link>https://huggingface.co/papers/2612.24280</link>
-      <description>A training-free back-channel that reveals which facts each agent lacks prevents LLM multi-agent systems from over-weighting shared information, greatly improving decision accuracy…</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.24280">Hugging Face Papers</source>
-      <guid isPermaLink="false">940c91f5401d1709b15c8804fa56a3af</guid>
-    </item>
-    <item>
-      <title>CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers</title>
-      <link>https://huggingface.co/papers/2612.24625</link>
-      <description>Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction.</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.24625">Hugging Face Papers</source>
-      <guid isPermaLink="false">dace1e6e40dcfaa6269fc915096b1b99</guid>
-    </item>
-    <item>
-      <title>No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference</title>
-      <link>https://huggingface.co/papers/2612.18018</link>
-      <description>InferGen is a compiler and runtime that enables model-agnostic ad hoc inference by automatically transforming training forward computations into efficient incremental execution an…</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.18018">Hugging Face Papers</source>
-      <guid isPermaLink="false">9ba4991bada55002a20eb17ef30cc988</guid>
-    </item>
-    <item>
-      <title>Fish Audio Automatic Turn Detection Technical Report</title>
-      <link>https://huggingface.co/papers/2612.21921</link>
-      <description>Fish Audio Automatic Turn Detection is an open-weight multilingual streaming turn detector that uses a causal audio encoder and hybrid language-model backbone to decide when a voi…</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.21921">Hugging Face Papers</source>
-      <guid isPermaLink="false">5b7d9051d58fec12e15e7c99a032eda8</guid>
-    </item>
-    <item>
-      <title>Finding scientific opportunities for artificial intelligence</title>
-      <link>https://huggingface.co/papers/2612.23625</link>
-      <description>Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging.</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.23625">Hugging Face Papers</source>
-      <guid isPermaLink="false">b1c23a47c1e7bb575d8a0f9876f9bec8</guid>
-    </item>
-    <item>
-      <title>AstroWM: Recursive World Modeling for Astronomical Transient Forecasting</title>
-      <link>https://huggingface.co/papers/2612.24370</link>
-      <description>AstroWM is an astronomical world model that forecasts transients by using a bounded memory and self-consistency constraints on latent dynamics, achieving superior performance on Z…</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.24370">Hugging Face Papers</source>
-      <guid isPermaLink="false">962222790f0b18db0e69c3ff2015b7be</guid>
     </item>
   </channel>
 </rss>
