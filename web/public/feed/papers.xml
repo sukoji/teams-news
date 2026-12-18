@@ -5,9 +5,63 @@
     <link>https://sukoji.github.io/teams-news/feed/papers.xml</link>
     <description>📄 Papers — AI research from Hugging Face Daily Papers</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:46:19 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:33:59 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>FEAL: The First Exam for Agentic Laboratories</title>
+      <link>https://huggingface.co/papers/2612.25628</link>
+      <description>AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data.</description>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.25628">Hugging Face Papers</source>
+      <guid isPermaLink="false">c6a3e81b1529dea578a27a5e0ac824f2</guid>
+    </item>
+    <item>
+      <title>DECIDE Benchmark: Decision Evaluation in Calls</title>
+      <link>https://huggingface.co/papers/2612.28106</link>
+      <description>Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations.</description>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.28106">Hugging Face Papers</source>
+      <guid isPermaLink="false">cbd4baaefe0873abbfdffc84486e1014</guid>
+    </item>
+    <item>
+      <title>DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies</title>
+      <link>https://huggingface.co/papers/2612.29367</link>
+      <description>A controllable safety-critical world model generates safe and unsafe driving futures from visual history, ego meta-action, and safety labels, enabling safety benchmarking and poli…</description>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.29367">Hugging Face Papers</source>
+      <guid isPermaLink="false">a37ad8b22efab87a4b17674ec6f35542</guid>
+    </item>
+    <item>
+      <title>Benchmarking Embodied Fluid Intelligence</title>
+      <link>https://huggingface.co/papers/2612.29393</link>
+      <description>We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersiv…</description>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.29393">Hugging Face Papers</source>
+      <guid isPermaLink="false">d620ac5af80014de2b6b39d85cab28fd</guid>
+    </item>
+    <item>
+      <title>OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation</title>
+      <link>https://huggingface.co/papers/2612.29445</link>
+      <description>A framework called OctoPhys improves the physical plausibility of generated videos with multiple simultaneous events by separating independent events and aligning each with plausi…</description>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.29445">Hugging Face Papers</source>
+      <guid isPermaLink="false">35cf889e3cabd8acc78dddda1f417d50</guid>
+    </item>
+    <item>
+      <title>A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models</title>
+      <link>https://huggingface.co/papers/2612.28528</link>
+      <description>A$^2$-JEPA combines action excitation and action inference to improve goal-conditioned planning in JEPA world models on goals beyond expert demonstrations.</description>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.28528">Hugging Face Papers</source>
+      <guid isPermaLink="false">4c9e3a12a5b6ba02bed9e4f053abcc5b</guid>
+    </item>
     <item>
       <title>AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks</title>
       <link>https://huggingface.co/papers/2612.23279</link>
@@ -403,60 +457,6 @@
       <category>papers</category>
       <source url="https://huggingface.co/papers/2612.28819">Hugging Face Papers</source>
       <guid isPermaLink="false">61b919597182550544efb118bcf61bd0</guid>
-    </item>
-    <item>
-      <title>StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching</title>
-      <link>https://huggingface.co/papers/2612.29130</link>
-      <description>StereoGraft converts frozen text-to-video models into stereo video generators without training by branching a right view from the left view's sampling trajectory via depth-guided…</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.29130">Hugging Face Papers</source>
-      <guid isPermaLink="false">42cee57dd32600b03fabbde1e395d58b</guid>
-    </item>
-    <item>
-      <title>Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden</title>
-      <link>https://huggingface.co/papers/2612.29300</link>
-      <description>Backdooring language models requires a small constant number of poisoned documents, but clean counter-evidence raises the poisoning threshold while leaving the backdoor latent and…</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.29300">Hugging Face Papers</source>
-      <guid isPermaLink="false">5dadb4c990e2dd27710d24c0f08d8f68</guid>
-    </item>
-    <item>
-      <title>WoodCrafter: Functional Design of Wooden Assemblies through Joinery and Physical Reasoning</title>
-      <link>https://huggingface.co/papers/2612.09051</link>
-      <description>Turning a design brief into a geometric shape that can be built and used means supplying what the brief leaves out: the loads, the joints, and whether they will withstand loading.</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.09051">Hugging Face Papers</source>
-      <guid isPermaLink="false">1e5634b12320eca5c1e43dedfc15e783</guid>
-    </item>
-    <item>
-      <title>SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies</title>
-      <link>https://huggingface.co/papers/2612.24627</link>
-      <description>Research in artificial intelligence now moves faster than static surveys can capture.</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.24627">Hugging Face Papers</source>
-      <guid isPermaLink="false">2f3b7d7e5b69d2e73b4c57bdd0e21e75</guid>
-    </item>
-    <item>
-      <title>PMM: Physicalizing the Motion Manifold through Supervised Tracking</title>
-      <link>https://huggingface.co/papers/2612.26671</link>
-      <description>A framework jointly trains a kinematic motion generator and a physics-based tracking policy through a differentiable dynamics decoder, using execution gradients to produce physica…</description>
-      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.26671">Hugging Face Papers</source>
-      <guid isPermaLink="false">90f9afbd38025bdb5c44aabfaa01d639</guid>
-    </item>
-    <item>
-      <title>SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization</title>
-      <link>https://huggingface.co/papers/2612.25719</link>
-      <description>A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images.</description>
-      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.25719">Hugging Face Papers</source>
-      <guid isPermaLink="false">158554b0857a615e3a2b68ed8820e36f</guid>
     </item>
   </channel>
 </rss>
