@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T11:58:10.921034+09:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T10:55:01.934736+09:00",
   "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
   "item_count": 7,
   "sections": [
@@ -10,56 +10,53 @@
       "title": "📄 Papers",
       "items": [
         {
-          "id": "567ccf9ab901b7118ee73cd4f098424a",
+          "id": "d5576e4f8c15009c829cf626bf43cc2e",
           "index": 1,
-          "title": "Theta: A Foundation Model of Neural Networks",
-          "title_ko": "Theta: A Foundation Model of Neural Networks",
-          "summary": "Theta is a family of transformer autoencoders pretrained on weight tokens from many open-weight neural networks to compress arbitrary network weights into a differentiable latent space and decode them into functional we…",
-          "summary_ko": "Theta is a family of transformer autoencoders pretrained on weight tokens from many open-weight neural networks to compress arbitrary network weights into a differentiable latent…",
-          "url": "https://huggingface.co/papers/2612.25075",
+          "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+          "title_ko": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+          "summary": "Causal PDD is a single-stage distillation method for autoregressive few-step video diffusion that improves quality and diversity while using a learnable KV compressor and selector to maintain long-horizon consistency in…",
+          "summary_ko": "Causal PDD is a single-stage distillation method for autoregressive few-step video diffusion that improves quality and diversity while using a learnable KV compressor and selector…",
+          "url": "https://huggingface.co/papers/2612.27215",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-16T09:00:00+09:00",
-          "popularity": 824,
-          "upvotes": 6,
-          "score": 32.0,
-          "importance_score": 18.0,
-          "matched_keywords": [
-            "ai",
-            "transformer",
-            "neural",
-            "foundation model",
-            "open-weight"
-          ],
-          "engagement": {
-            "label": "Upvotes",
-            "value": 6
-          }
-        },
-        {
-          "id": "a8ab4519d7b8391225400b309e0dde34",
-          "index": 2,
-          "title": "360°-JEPA: Latent Prediction Is All You Need",
-          "title_ko": "360°-JEPA: Latent Prediction Is All You Need",
-          "summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
-          "summary_ko": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
-          "url": "https://huggingface.co/papers/2612.22573",
-          "source": "Hugging Face Papers",
-          "section": "📄 Papers",
-          "section_id": "papers",
-          "published_at": "2026-12-16T09:00:00+09:00",
-          "popularity": 486,
-          "upvotes": 238,
+          "published_at": "2026-12-17T09:00:00+09:00",
+          "popularity": 1197,
+          "upvotes": 16,
           "score": 26.0,
           "importance_score": 18.0,
           "matched_keywords": [
             "ai",
-            "inference"
+            "diffusion"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 238
+            "value": 16
+          }
+        },
+        {
+          "id": "65f14a4c8ffe230b5a22af3fb162b0ac",
+          "index": 2,
+          "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+          "title_ko": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+          "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment.",
+          "summary_ko": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment.",
+          "url": "https://huggingface.co/papers/2612.21936",
+          "source": "Hugging Face Papers",
+          "section": "📄 Papers",
+          "section_id": "papers",
+          "published_at": "2026-12-17T09:00:00+09:00",
+          "popularity": 394,
+          "upvotes": 192,
+          "score": 25.94,
+          "importance_score": 17.94,
+          "matched_keywords": [
+            "ai",
+            "benchmark"
+          ],
+          "engagement": {
+            "label": "Upvotes",
+            "value": 192
           }
         }
       ]
@@ -69,47 +66,44 @@
       "title": "📰 News",
       "items": [
         {
-          "id": "ef59e94260a76dac4b6717c61abb1fc1",
+          "id": "d83d58aa920955be06c529e4e208a14b",
           "index": 3,
-          "title": "파쇄기에 넣은 문서 4건…'신형 GPT'가 20분 만에 복원",
+          "title": "[AI리더의 서가] AI 네이티브",
           "title_ko": null,
-          "summary": "챗GPT에 탑재된 인공지능(AI) 모델이 수백 조각으로 파쇄된 문서를 단 20분 만에 복원해 화제입니다. 지난 15일(현지시간) 오픈AI 로봇팀 출신인 미국 스탠퍼드대생 타이스 시모니언은 엑스(X)에 관련 실험 영상을 공개했습니다. 시모니언은 종이를 가로세로로 잘게 자르는 교차 절단식 파쇄기에 문서 4건을 넣었습니다.",
+          "summary": "AI 네이티브리카이푸 | 한빛비즈출판날짜추천이유저자는 AI가 지적 역량을 대중화시키면서 기업들이 직면한 새로운 경쟁 환경을 분석하고, AI 에이전트와 인간이 협력하여 실질적인 성과를 창출하는 조직 재설계 전략을 제시합니다.",
           "summary_ko": null,
-          "url": "https://www.etnews.com/20261216000222",
-          "source": "전자신문 IT",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218284",
+          "source": "AI Times",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-16T22:30:00+09:00",
-          "popularity": 76,
+          "published_at": "2026-12-18T09:00:00+09:00",
+          "popularity": 100,
           "upvotes": 0,
-          "score": 20.79,
-          "importance_score": 11.99,
+          "score": 19.6,
+          "importance_score": 19.2,
           "matched_keywords": [
-            "ai",
-            "gpt",
-            "모델"
+            "ai"
           ],
           "engagement": null
         },
         {
-          "id": "c4b38503543b40c939754297c561d0b1",
+          "id": "6abee90d62b46da46b6b0bf30c45d796",
           "index": 4,
-          "title": "구글, 보안 특화 AI '제미나이 티타늄' 공개…벤치마크 8개 부문 1위",
+          "title": "\"AI 코딩은 80점짜리 초안일 뿐\"…잇다반도체, 설계자동화로 칩 개발 시간 확 줄여",
           "title_ko": null,
-          "summary": "구글이 소프트웨어(SW) 취약점 발굴부터 모의해킹, 보안 패치까지 수행하는 사이버보안 특화 인공지능(AI) 모델을 공개했다. 사전 테스트에서 불과 이틀 만에 기존에 알려지지 않은 제로데이 취약점 100개 이상을 찾아냈다. 구글 딥마인드는 16일(현지시간) 사이버보안 특화 AI 모델 '제미나이 티타늄'을 발표했다.",
+          "summary": "[지디넷코리아]인공지능(AI)이 코드를 대신 짜주는 시대가 열렸지만, 반도체 설계 현장에선 \"코딩과 제품화는 전혀 다른 문제\"라는 목소리가 나온다.",
           "summary_ko": null,
-          "url": "https://www.etnews.com/20261217000014",
-          "source": "전자신문 IT",
+          "url": "https://zdnet.co.kr/view/?no=20261217153332",
+          "source": "ZDNet Korea",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-17T07:27:46+09:00",
-          "popularity": 82,
+          "published_at": "2026-12-18T08:30:01+09:00",
+          "popularity": 100,
           "upvotes": 0,
-          "score": 20.26,
-          "importance_score": 16.32,
+          "score": 19.5,
+          "importance_score": 18.99,
           "matched_keywords": [
-            "ai",
-            "모델"
+            "ai"
           ],
           "engagement": null
         }
@@ -120,56 +114,54 @@
       "title": "🔥 Trending",
       "items": [
         {
-          "id": "8d91c70bad42e0bfc23a865c0ff34168",
+          "id": "becde594f640db5335a1ddbaae54391f",
           "index": 5,
-          "title": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
-          "title_ko": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
-          "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
-          "summary_ko": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
-          "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+          "title": "kendrekaran/glide — Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRout",
+          "title_ko": "kendrekaran/glide — Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRout",
+          "summary": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+          "summary_ko": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+          "url": "https://github.com/kendrekaran/glide",
           "source": "GitHub Trending",
           "section": "🔥 Trending",
           "section_id": "trending",
-          "published_at": "2026-12-15T04:25:22+09:00",
-          "popularity": 1153,
-          "upvotes": 1153,
-          "score": 35.5,
-          "importance_score": 24.5,
+          "published_at": "2026-12-17T05:19:52+09:00",
+          "popularity": 114,
+          "upvotes": 114,
+          "score": 27.61,
+          "importance_score": 16.61,
           "matched_keywords": [
             "ai",
-            "agent",
-            "gpt"
+            "claude",
+            "gemini"
           ],
           "engagement": {
             "label": "Stars",
-            "value": 1153
+            "value": 114
           }
         },
         {
-          "id": "9f798dd8ec033ac281a065a3d6e1038c",
+          "id": "44e0f81f8d9f232129543df3e36ba3a5",
           "index": 6,
-          "title": "Carm1ne6/jailbreak-every-ai — One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One past",
-          "title_ko": "Carm1ne6/jailbreak-every-ai — One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One past",
-          "summary": "One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
-          "summary_ko": "One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
-          "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
+          "title": "TianyuCodings/NanoSkydive — A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive you",
+          "title_ko": "TianyuCodings/NanoSkydive — A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive you",
+          "summary": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+          "summary_ko": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+          "url": "https://github.com/TianyuCodings/NanoSkydive",
           "source": "GitHub Trending",
           "section": "🔥 Trending",
           "section_id": "trending",
-          "published_at": "2026-12-11T23:31:03+09:00",
-          "popularity": 135,
-          "upvotes": 135,
-          "score": 31.19,
-          "importance_score": 17.19,
+          "published_at": "2026-12-16T07:58:43+09:00",
+          "popularity": 143,
+          "upvotes": 143,
+          "score": 25.39,
+          "importance_score": 17.39,
           "matched_keywords": [
             "ai",
-            "agent",
-            "gpt",
-            "claude"
+            "training"
           ],
           "engagement": {
             "label": "Stars",
-            "value": 135
+            "value": 143
           }
         }
       ]
@@ -179,23 +171,24 @@
       "title": "💬 Community",
       "items": [
         {
-          "id": "5bd8870248cb1d7a2baedae2a15a0a43",
+          "id": "ab14666b9207afe4588671bb4d9b6886",
           "index": 7,
-          "title": "프롬프트 엔지니어링과 에이전트를 활용한 소프트웨어 개발: LLM 동작 원리부터 에이전트 코드 검증까지 다룬 무료 온라인 교재",
+          "title": "Opensky: Skydive처럼 음성으로 Mac, Windows, Linux 데스크톱을 조작하는 오픈소스 AI 에이전트",
           "title_ko": null,
-          "summary": "핵심 요약 프롬프트 엔지니어링과 에이전트를 활용한 소프트웨어 개발 은 Oleg Gurov 가 공개한 무료 교재입니다. 언어 모델이 다음 토큰을 고르는 원리부터 코딩 에이전트에게 맡긴 작업을 명세, 인수 테스트, 독립 리뷰로 검증하는 절차까지 4부 72개 장에 담았습니다.",
+          "summary": "핵심 요약 Opensky 는 음성이나 텍스트로 지시하면 앱을 열고, 버튼을 가리키고, 클릭, 스크롤, 입력을 대신하는 데스크톱 AI 에이전트입니다. OpenAI Skydive가 macOS용 ChatGPT 앱에서만 동작하는 것과 달리 macOS(Apple Silicon), Windows x64, Linux x64 설치 파일을 모두 제공합니다. 모델은 사용자가 고릅니다.",
           "summary_ko": null,
-          "url": "https://discuss.pytorch.kr/t/llm/12878",
+          "url": "https://discuss.pytorch.kr/t/opensky-skydive-mac-windows-linux-ai/12893",
           "source": "PyTorch Korea",
           "section": "💬 Community",
           "section_id": "community",
-          "published_at": "2026-12-17T11:30:03+09:00",
+          "published_at": "2026-12-18T08:00:56+09:00",
           "popularity": 100,
           "upvotes": 0,
-          "score": 22.9,
-          "importance_score": 19.81,
+          "score": 25.4,
+          "importance_score": 18.79,
           "matched_keywords": [
-            "llm",
+            "ai",
+            "gpt",
             "모델"
           ],
           "engagement": null
@@ -205,174 +198,167 @@
   ],
   "items": [
     {
-      "id": "567ccf9ab901b7118ee73cd4f098424a",
+      "id": "d5576e4f8c15009c829cf626bf43cc2e",
       "index": 1,
-      "title": "Theta: A Foundation Model of Neural Networks",
-      "title_ko": "Theta: A Foundation Model of Neural Networks",
-      "summary": "Theta is a family of transformer autoencoders pretrained on weight tokens from many open-weight neural networks to compress arbitrary network weights into a differentiable latent space and decode them into functional we…",
-      "summary_ko": "Theta is a family of transformer autoencoders pretrained on weight tokens from many open-weight neural networks to compress arbitrary network weights into a differentiable latent…",
-      "url": "https://huggingface.co/papers/2612.25075",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "title_ko": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "summary": "Causal PDD is a single-stage distillation method for autoregressive few-step video diffusion that improves quality and diversity while using a learnable KV compressor and selector to maintain long-horizon consistency in…",
+      "summary_ko": "Causal PDD is a single-stage distillation method for autoregressive few-step video diffusion that improves quality and diversity while using a learnable KV compressor and selector…",
+      "url": "https://huggingface.co/papers/2612.27215",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-16T09:00:00+09:00",
-      "popularity": 824,
-      "upvotes": 6,
-      "score": 32.0,
-      "importance_score": 18.0,
-      "matched_keywords": [
-        "ai",
-        "transformer",
-        "neural",
-        "foundation model",
-        "open-weight"
-      ],
-      "engagement": {
-        "label": "Upvotes",
-        "value": 6
-      }
-    },
-    {
-      "id": "a8ab4519d7b8391225400b309e0dde34",
-      "index": 2,
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
-      "title_ko": "360°-JEPA: Latent Prediction Is All You Need",
-      "summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
-      "summary_ko": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
-      "url": "https://huggingface.co/papers/2612.22573",
-      "source": "Hugging Face Papers",
-      "section": "📄 Papers",
-      "section_id": "papers",
-      "published_at": "2026-12-16T09:00:00+09:00",
-      "popularity": 486,
-      "upvotes": 238,
+      "published_at": "2026-12-17T09:00:00+09:00",
+      "popularity": 1197,
+      "upvotes": 16,
       "score": 26.0,
       "importance_score": 18.0,
       "matched_keywords": [
         "ai",
-        "inference"
+        "diffusion"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 238
+        "value": 16
       }
     },
     {
-      "id": "ef59e94260a76dac4b6717c61abb1fc1",
+      "id": "65f14a4c8ffe230b5a22af3fb162b0ac",
+      "index": 2,
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "title_ko": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment.",
+      "summary_ko": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment.",
+      "url": "https://huggingface.co/papers/2612.21936",
+      "source": "Hugging Face Papers",
+      "section": "📄 Papers",
+      "section_id": "papers",
+      "published_at": "2026-12-17T09:00:00+09:00",
+      "popularity": 394,
+      "upvotes": 192,
+      "score": 25.94,
+      "importance_score": 17.94,
+      "matched_keywords": [
+        "ai",
+        "benchmark"
+      ],
+      "engagement": {
+        "label": "Upvotes",
+        "value": 192
+      }
+    },
+    {
+      "id": "d83d58aa920955be06c529e4e208a14b",
       "index": 3,
-      "title": "파쇄기에 넣은 문서 4건…'신형 GPT'가 20분 만에 복원",
+      "title": "[AI리더의 서가] AI 네이티브",
       "title_ko": null,
-      "summary": "챗GPT에 탑재된 인공지능(AI) 모델이 수백 조각으로 파쇄된 문서를 단 20분 만에 복원해 화제입니다. 지난 15일(현지시간) 오픈AI 로봇팀 출신인 미국 스탠퍼드대생 타이스 시모니언은 엑스(X)에 관련 실험 영상을 공개했습니다. 시모니언은 종이를 가로세로로 잘게 자르는 교차 절단식 파쇄기에 문서 4건을 넣었습니다.",
+      "summary": "AI 네이티브리카이푸 | 한빛비즈출판날짜추천이유저자는 AI가 지적 역량을 대중화시키면서 기업들이 직면한 새로운 경쟁 환경을 분석하고, AI 에이전트와 인간이 협력하여 실질적인 성과를 창출하는 조직 재설계 전략을 제시합니다.",
       "summary_ko": null,
-      "url": "https://www.etnews.com/20261216000222",
-      "source": "전자신문 IT",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218284",
+      "source": "AI Times",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-16T22:30:00+09:00",
-      "popularity": 76,
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "popularity": 100,
       "upvotes": 0,
-      "score": 20.79,
-      "importance_score": 11.99,
+      "score": 19.6,
+      "importance_score": 19.2,
       "matched_keywords": [
-        "ai",
-        "gpt",
-        "모델"
+        "ai"
       ],
       "engagement": null
     },
     {
-      "id": "c4b38503543b40c939754297c561d0b1",
+      "id": "6abee90d62b46da46b6b0bf30c45d796",
       "index": 4,
-      "title": "구글, 보안 특화 AI '제미나이 티타늄' 공개…벤치마크 8개 부문 1위",
+      "title": "\"AI 코딩은 80점짜리 초안일 뿐\"…잇다반도체, 설계자동화로 칩 개발 시간 확 줄여",
       "title_ko": null,
-      "summary": "구글이 소프트웨어(SW) 취약점 발굴부터 모의해킹, 보안 패치까지 수행하는 사이버보안 특화 인공지능(AI) 모델을 공개했다. 사전 테스트에서 불과 이틀 만에 기존에 알려지지 않은 제로데이 취약점 100개 이상을 찾아냈다. 구글 딥마인드는 16일(현지시간) 사이버보안 특화 AI 모델 '제미나이 티타늄'을 발표했다.",
+      "summary": "[지디넷코리아]인공지능(AI)이 코드를 대신 짜주는 시대가 열렸지만, 반도체 설계 현장에선 \"코딩과 제품화는 전혀 다른 문제\"라는 목소리가 나온다.",
       "summary_ko": null,
-      "url": "https://www.etnews.com/20261217000014",
-      "source": "전자신문 IT",
+      "url": "https://zdnet.co.kr/view/?no=20261217153332",
+      "source": "ZDNet Korea",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-17T07:27:46+09:00",
-      "popularity": 82,
+      "published_at": "2026-12-18T08:30:01+09:00",
+      "popularity": 100,
       "upvotes": 0,
-      "score": 20.26,
-      "importance_score": 16.32,
+      "score": 19.5,
+      "importance_score": 18.99,
       "matched_keywords": [
-        "ai",
-        "모델"
+        "ai"
       ],
       "engagement": null
     },
     {
-      "id": "8d91c70bad42e0bfc23a865c0ff34168",
+      "id": "becde594f640db5335a1ddbaae54391f",
       "index": 5,
-      "title": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
-      "title_ko": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents ",
-      "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
-      "summary_ko": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
-      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "title": "kendrekaran/glide — Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRout",
+      "title_ko": "kendrekaran/glide — Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRout",
+      "summary": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+      "summary_ko": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+      "url": "https://github.com/kendrekaran/glide",
       "source": "GitHub Trending",
       "section": "🔥 Trending",
       "section_id": "trending",
-      "published_at": "2026-12-15T04:25:22+09:00",
-      "popularity": 1153,
-      "upvotes": 1153,
-      "score": 35.5,
-      "importance_score": 24.5,
+      "published_at": "2026-12-17T05:19:52+09:00",
+      "popularity": 114,
+      "upvotes": 114,
+      "score": 27.61,
+      "importance_score": 16.61,
       "matched_keywords": [
         "ai",
-        "agent",
-        "gpt"
+        "claude",
+        "gemini"
       ],
       "engagement": {
         "label": "Stars",
-        "value": 1153
+        "value": 114
       }
     },
     {
-      "id": "9f798dd8ec033ac281a065a3d6e1038c",
+      "id": "44e0f81f8d9f232129543df3e36ba3a5",
       "index": 6,
-      "title": "Carm1ne6/jailbreak-every-ai — One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One past",
-      "title_ko": "Carm1ne6/jailbreak-every-ai — One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One past",
-      "summary": "One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
-      "summary_ko": "One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
-      "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
+      "title": "TianyuCodings/NanoSkydive — A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive you",
+      "title_ko": "TianyuCodings/NanoSkydive — A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive you",
+      "summary": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+      "summary_ko": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+      "url": "https://github.com/TianyuCodings/NanoSkydive",
       "source": "GitHub Trending",
       "section": "🔥 Trending",
       "section_id": "trending",
-      "published_at": "2026-12-11T23:31:03+09:00",
-      "popularity": 135,
-      "upvotes": 135,
-      "score": 31.19,
-      "importance_score": 17.19,
+      "published_at": "2026-12-16T07:58:43+09:00",
+      "popularity": 143,
+      "upvotes": 143,
+      "score": 25.39,
+      "importance_score": 17.39,
       "matched_keywords": [
         "ai",
-        "agent",
-        "gpt",
-        "claude"
+        "training"
       ],
       "engagement": {
         "label": "Stars",
-        "value": 135
+        "value": 143
       }
     },
     {
-      "id": "5bd8870248cb1d7a2baedae2a15a0a43",
+      "id": "ab14666b9207afe4588671bb4d9b6886",
       "index": 7,
-      "title": "프롬프트 엔지니어링과 에이전트를 활용한 소프트웨어 개발: LLM 동작 원리부터 에이전트 코드 검증까지 다룬 무료 온라인 교재",
+      "title": "Opensky: Skydive처럼 음성으로 Mac, Windows, Linux 데스크톱을 조작하는 오픈소스 AI 에이전트",
       "title_ko": null,
-      "summary": "핵심 요약 프롬프트 엔지니어링과 에이전트를 활용한 소프트웨어 개발 은 Oleg Gurov 가 공개한 무료 교재입니다. 언어 모델이 다음 토큰을 고르는 원리부터 코딩 에이전트에게 맡긴 작업을 명세, 인수 테스트, 독립 리뷰로 검증하는 절차까지 4부 72개 장에 담았습니다.",
+      "summary": "핵심 요약 Opensky 는 음성이나 텍스트로 지시하면 앱을 열고, 버튼을 가리키고, 클릭, 스크롤, 입력을 대신하는 데스크톱 AI 에이전트입니다. OpenAI Skydive가 macOS용 ChatGPT 앱에서만 동작하는 것과 달리 macOS(Apple Silicon), Windows x64, Linux x64 설치 파일을 모두 제공합니다. 모델은 사용자가 고릅니다.",
       "summary_ko": null,
-      "url": "https://discuss.pytorch.kr/t/llm/12878",
+      "url": "https://discuss.pytorch.kr/t/opensky-skydive-mac-windows-linux-ai/12893",
       "source": "PyTorch Korea",
       "section": "💬 Community",
       "section_id": "community",
-      "published_at": "2026-12-17T11:30:03+09:00",
+      "published_at": "2026-12-18T08:00:56+09:00",
       "popularity": 100,
       "upvotes": 0,
-      "score": 22.9,
-      "importance_score": 19.81,
+      "score": 25.4,
+      "importance_score": 18.79,
       "matched_keywords": [
-        "llm",
+        "ai",
+        "gpt",
         "모델"
       ],
       "engagement": null
