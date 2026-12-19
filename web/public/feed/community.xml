@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 19:30:55 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:43:46 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Programmatic Inference: IBM이 소개한, 요청을 검사 코드가 붙은 프로그램으로 바꿔 답하는 추론 기법 (단, 생성기 어댑터는 미공개)</title>
+      <link>https://discuss.pytorch.kr/t/programmatic-inference-ibm/12881</link>
+      <description>핵심 요약 IBM Research는 Programmatic Inference 블로그 글 에서, 언어 모델이 요청에 바로 답하는 대신 요청마다 검사 코드가 붙은 Python 프로그램을 만들고 실행해 답하는 방식(ProgInf)을 소개했습니다. 프로그램 생성기는 Granite 4.1에 학습한 LoRA 어댑터이고, 프로그램 안의 모델 호출은 어댑터 없는 같은 모델이 답합니다.</description>
+      <pubDate>Sat, 19 Dec 2026 19:30:19 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/programmatic-inference-ibm/12881">PyTorch Korea</source>
+      <guid isPermaLink="false">4223a9c5b13d12644dbfe10494bf4436</guid>
+    </item>
     <item>
       <title>Open Skydive: 말하는 도중에 클릭 대상을 찾고 별도 모델로 검토하는 오픈소스 데스크톱 에이전트 (≠ Opensky)</title>
       <link>https://discuss.pytorch.kr/t/open-skydive-opensky/12901</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/openai-net-nemesiis-codex-exchange-sharepoint/12785">PyTorch Korea</source>
       <guid isPermaLink="false">98de997c7385939c62efde7fd6cdf2e3</guid>
-    </item>
-    <item>
-      <title>Meta, 소형 에이전트 실행 모델 Muse Ember 1.1 출시: AA 지수 36 → 41, 토큰 가격 30% 인하 (12월 15일까지 무료)</title>
-      <link>https://discuss.pytorch.kr/t/meta-muse-ember-1-1-aa-36-41-30-12-15/12784</link>
-      <description>핵심 요약 Meta가 2026년 12월 8일 Muse Ember 1.1 발표 글 에서 소형 실행 모델 Muse Ember의 새 버전을 출시했습니다. Artificial Analysis 종합 지수는 1.0의 36점에서 41점으로 올랐고, 같은 최대 추론 강도(reasoning effort)에서 과제당 비용은 $0.136에서 $0.077로 약 43% 낮아졌습니다.</description>
-      <pubDate>Wed, 09 Dec 2026 14:00:12 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/meta-muse-ember-1-1-aa-36-41-30-12-15/12784">PyTorch Korea</source>
-      <guid isPermaLink="false">8d9f494078c59a664c18f2e95973ddbb</guid>
     </item>
   </channel>
 </rss>
