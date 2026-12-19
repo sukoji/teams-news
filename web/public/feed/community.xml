@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:17:26 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:30:55 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Open Skydive: 말하는 도중에 클릭 대상을 찾고 별도 모델로 검토하는 오픈소스 데스크톱 에이전트 (≠ Opensky)</title>
+      <link>https://discuss.pytorch.kr/t/open-skydive-opensky/12901</link>
+      <description>핵심 요약 Open Skydive 는 Valen Team 이 OpenAI Skydive의 오픈소스 대안으로 공개한 데스크톱 에이전트입니다. macOS(Apple silicon), Windows x64, Linux(X11)에서 음성이나 텍스트로 클릭, 입력, 화면 표시를 시킬 수 있습니다. PyTorchKR에서 앞서 소개한 Opensky와는 이름만 비슷한 별개 프로젝트입니다.</description>
+      <pubDate>Sat, 19 Dec 2026 15:30:45 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/open-skydive-opensky/12901">PyTorch Korea</source>
+      <guid isPermaLink="false">2f3826564301086a0a56a44fc1a51ae2</guid>
+    </item>
     <item>
       <title>code-proof: Meta가 공개한, 코딩 에이전트가 Lean 4로 버그를 찾고 C 코드의 정확성까지 증명하는 스킬</title>
       <link>https://discuss.pytorch.kr/t/code-proof-meta-lean-4-c/12866</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/meta-muse-ember-1-1-aa-36-41-30-12-15/12784">PyTorch Korea</source>
       <guid isPermaLink="false">8d9f494078c59a664c18f2e95973ddbb</guid>
-    </item>
-    <item>
-      <title>Seedream 5.5 10장 참조 이미지 배치 단가 비교와 GPT Image 2.6 토큰 과금 구조 정리 (2026-12-06)</title>
-      <link>https://discuss.pytorch.kr/t/seedream-5-5-10-gpt-image-2-6-2026-12-06/12782</link>
-      <description>이미지 생성 모델을 프로덕션 추론 파이프라인에 붙일 때, 단순 1장 출력 단가보다 멀티 레퍼런스 입력 과금 구조 와 **고정 과금(Beta) vs 토큰 과금(Standard)**의 차이를 먼저 설계해야 배치 비용 폭증을 막을 수 있습니다.</description>
-      <pubDate>Wed, 09 Dec 2026 12:04:52 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/seedream-5-5-10-gpt-image-2-6-2026-12-06/12782">PyTorch Korea</source>
-      <guid isPermaLink="false">83e3d1d6af2dacc69d1249813116992a</guid>
     </item>
   </channel>
 </rss>
