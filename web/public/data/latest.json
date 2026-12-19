@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T10:55:01.934736+09:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T10:51:20.854106+09:00",
   "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
   "item_count": 7,
   "sections": [
@@ -10,53 +10,58 @@
       "title": "📄 Papers",
       "items": [
         {
-          "id": "d5576e4f8c15009c829cf626bf43cc2e",
+          "id": "b6d08aa98e0cb498153ce177bab1a8c2",
           "index": 1,
-          "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-          "title_ko": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-          "summary": "Causal PDD is a single-stage distillation method for autoregressive few-step video diffusion that improves quality and diversity while using a learnable KV compressor and selector to maintain long-horizon consistency in…",
-          "summary_ko": "Causal PDD is a single-stage distillation method for autoregressive few-step video diffusion that improves quality and diversity while using a learnable KV compressor and selector…",
-          "url": "https://huggingface.co/papers/2612.27215",
+          "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+          "title_ko": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+          "summary": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
+          "summary_ko": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy an…",
+          "url": "https://huggingface.co/papers/2612.28290",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-17T09:00:00+09:00",
-          "popularity": 1197,
-          "upvotes": 16,
-          "score": 26.0,
-          "importance_score": 18.0,
+          "published_at": "2026-12-18T09:00:00+09:00",
+          "popularity": 76,
+          "upvotes": 8,
+          "score": 27.03,
+          "importance_score": 13.03,
           "matched_keywords": [
             "ai",
-            "diffusion"
+            "agent",
+            "reinforcement learning",
+            "benchmark",
+            "training"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 16
+            "value": 8
           }
         },
         {
-          "id": "65f14a4c8ffe230b5a22af3fb162b0ac",
+          "id": "db47c8f72a6ba7cc76afdd0aac2a80f2",
           "index": 2,
-          "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-          "title_ko": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-          "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment.",
-          "summary_ko": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment.",
-          "url": "https://huggingface.co/papers/2612.21936",
+          "title": "PEAR-Go: Learning to Use Robots Efficiently",
+          "title_ko": "PEAR-Go: Learning to Use Robots Efficiently",
+          "summary": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context…",
+          "summary_ko": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking all…",
+          "url": "https://huggingface.co/papers/2612.29072",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-17T09:00:00+09:00",
-          "popularity": 394,
-          "upvotes": 192,
-          "score": 25.94,
-          "importance_score": 17.94,
+          "published_at": "2026-12-18T09:00:00+09:00",
+          "popularity": 140,
+          "upvotes": 40,
+          "score": 26.85,
+          "importance_score": 14.85,
           "matched_keywords": [
             "ai",
-            "benchmark"
+            "agent",
+            "inference",
+            "training"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 192
+            "value": 40
           }
         }
       ]
@@ -66,44 +71,48 @@
       "title": "📰 News",
       "items": [
         {
-          "id": "d83d58aa920955be06c529e4e208a14b",
+          "id": "374a2f09a4ba44b2d2064b0e0381287c",
           "index": 3,
-          "title": "[AI리더의 서가] AI 네이티브",
+          "title": "AI 모델 개방성·시장 집중도 '역U자형 관계'…韓 AI 기업, 생태계 선점 경쟁",
           "title_ko": null,
-          "summary": "AI 네이티브리카이푸 | 한빛비즈출판날짜추천이유저자는 AI가 지적 역량을 대중화시키면서 기업들이 직면한 새로운 경쟁 환경을 분석하고, AI 에이전트와 인간이 협력하여 실질적인 성과를 창출하는 조직 재설계 전략을 제시합니다.",
+          "summary": "인공지능(AI) 파운데이션 모델 개방 정책이 단순 기술 공유를 넘어 시장 주도권을 확보하기 위한 전략적 수단이라는 국내 연구진의 분석이 나왔다. 국내 AI 기업들도 상업적 이용과 파생 모델 개발을 허용하는 등 라이선스 정책을 앞세워 글로벌 AI 생태계 확장에 나서고 있다.",
           "summary_ko": null,
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218284",
-          "source": "AI Times",
+          "url": "https://www.etnews.com/20261219000005",
+          "source": "전자신문 IT",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-18T09:00:00+09:00",
-          "popularity": 100,
+          "published_at": "2026-12-19T08:43:49+09:00",
+          "popularity": 96,
           "upvotes": 0,
-          "score": 19.6,
-          "importance_score": 19.2,
+          "score": 25.16,
+          "importance_score": 18.71,
           "matched_keywords": [
-            "ai"
+            "ai",
+            "연구",
+            "모델"
           ],
           "engagement": null
         },
         {
-          "id": "6abee90d62b46da46b6b0bf30c45d796",
+          "id": "83f3529c9a67ae66f827f2b3f27e9cb9",
           "index": 4,
-          "title": "\"AI 코딩은 80점짜리 초안일 뿐\"…잇다반도체, 설계자동화로 칩 개발 시간 확 줄여",
+          "title": "스마트폰 화면 안 보여도 뚫렸다?… AI, 손가락 움직임만으로 비밀번호 추측",
           "title_ko": null,
-          "summary": "[지디넷코리아]인공지능(AI)이 코드를 대신 짜주는 시대가 열렸지만, 반도체 설계 현장에선 \"코딩과 제품화는 전혀 다른 문제\"라는 목소리가 나온다.",
+          "summary": "스마트폰에 비밀번호를 입력할 때 다른 사람이 볼 수 없도록 가려도 인공지능(AI)이 이를 알아낼 가능성이 제기됐다. 18일 업계에 따르면 AI 성능 비교 플랫폼 디자인아레나를 운영하는 미국 인텔리전스는 최근 오픈AI의 최신 AI 모델 'GPT-6.3 아스트라'가 스마트폰 화면이 차단된 상태에서도 잠금 해제용 개인식별번호(PIN)를 추정한 테스트 결과를 발표했다.",
           "summary_ko": null,
-          "url": "https://zdnet.co.kr/view/?no=20261217153332",
-          "source": "ZDNet Korea",
+          "url": "https://www.etnews.com/20261218000413",
+          "source": "전자신문 IT",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-18T08:30:01+09:00",
-          "popularity": 100,
+          "published_at": "2026-12-19T06:00:00+09:00",
+          "popularity": 91,
           "upvotes": 0,
-          "score": 19.5,
-          "importance_score": 18.99,
+          "score": 24.09,
+          "importance_score": 17.08,
           "matched_keywords": [
-            "ai"
+            "ai",
+            "gpt",
+            "모델"
           ],
           "engagement": null
         }
@@ -114,8 +123,34 @@
       "title": "🔥 Trending",
       "items": [
         {
-          "id": "becde594f640db5335a1ddbaae54391f",
+          "id": "feac4da893974367f831d0fcb198aaca",
           "index": 5,
+          "title": "yyexee/stocks-agent — stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed b",
+          "title_ko": "yyexee/stocks-agent — stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed b",
+          "summary": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+          "summary_ko": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+          "url": "https://github.com/yyexee/stocks-agent",
+          "source": "GitHub Trending",
+          "section": "🔥 Trending",
+          "section_id": "trending",
+          "published_at": "2026-12-19T00:35:08+09:00",
+          "popularity": 103,
+          "upvotes": 103,
+          "score": 30.12,
+          "importance_score": 21.98,
+          "matched_keywords": [
+            "llm",
+            "agent",
+            "benchmark"
+          ],
+          "engagement": {
+            "label": "Stars",
+            "value": 103
+          }
+        },
+        {
+          "id": "becde594f640db5335a1ddbaae54391f",
+          "index": 6,
           "title": "kendrekaran/glide — Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRout",
           "title_ko": "kendrekaran/glide — Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRout",
           "summary": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
@@ -125,10 +160,10 @@
           "section": "🔥 Trending",
           "section_id": "trending",
           "published_at": "2026-12-17T05:19:52+09:00",
-          "popularity": 114,
-          "upvotes": 114,
-          "score": 27.61,
-          "importance_score": 16.61,
+          "popularity": 156,
+          "upvotes": 156,
+          "score": 28.7,
+          "importance_score": 17.7,
           "matched_keywords": [
             "ai",
             "claude",
@@ -136,32 +171,7 @@
           ],
           "engagement": {
             "label": "Stars",
-            "value": 114
-          }
-        },
-        {
-          "id": "44e0f81f8d9f232129543df3e36ba3a5",
-          "index": 6,
-          "title": "TianyuCodings/NanoSkydive — A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive you",
-          "title_ko": "TianyuCodings/NanoSkydive — A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive you",
-          "summary": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
-          "summary_ko": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
-          "url": "https://github.com/TianyuCodings/NanoSkydive",
-          "source": "GitHub Trending",
-          "section": "🔥 Trending",
-          "section_id": "trending",
-          "published_at": "2026-12-16T07:58:43+09:00",
-          "popularity": 143,
-          "upvotes": 143,
-          "score": 25.39,
-          "importance_score": 17.39,
-          "matched_keywords": [
-            "ai",
-            "training"
-          ],
-          "engagement": {
-            "label": "Stars",
-            "value": 143
+            "value": 156
           }
         }
       ]
@@ -171,24 +181,26 @@
       "title": "💬 Community",
       "items": [
         {
-          "id": "ab14666b9207afe4588671bb4d9b6886",
+          "id": "4ebd4adc2dc574cafc6d34284262cf28",
           "index": 7,
-          "title": "Opensky: Skydive처럼 음성으로 Mac, Windows, Linux 데스크톱을 조작하는 오픈소스 AI 에이전트",
+          "title": "agx: 로그인한 Gemini 웹 세션을 Antigravity, Claude Code의 모델로 연결하는 비공식 브리지",
           "title_ko": null,
-          "summary": "핵심 요약 Opensky 는 음성이나 텍스트로 지시하면 앱을 열고, 버튼을 가리키고, 클릭, 스크롤, 입력을 대신하는 데스크톱 AI 에이전트입니다. OpenAI Skydive가 macOS용 ChatGPT 앱에서만 동작하는 것과 달리 macOS(Apple Silicon), Windows x64, Linux x64 설치 파일을 모두 제공합니다. 모델은 사용자가 고릅니다.",
+          "summary": "핵심 요약 agx 는 브라우저에 로그인된 Google 세션 쿠키로 Gemini 웹 앱( gemini.google.com )을 호출해, 그 결과를 MCP 서버와 OpenAI/Anthropic/Vertex AI 호환 API로 내놓는 비공식 브리지입니다.",
           "summary_ko": null,
-          "url": "https://discuss.pytorch.kr/t/opensky-skydive-mac-windows-linux-ai/12893",
+          "url": "https://discuss.pytorch.kr/t/agx-gemini-antigravity-claude-code/12861",
           "source": "PyTorch Korea",
           "section": "💬 Community",
           "section_id": "community",
-          "published_at": "2026-12-18T08:00:56+09:00",
-          "popularity": 100,
+          "published_at": "2026-12-18T11:30:36+09:00",
+          "popularity": 97,
           "upvotes": 0,
-          "score": 25.4,
-          "importance_score": 18.79,
+          "score": 26.84,
+          "importance_score": 9.97,
           "matched_keywords": [
             "ai",
-            "gpt",
+            "claude",
+            "gemini",
+            "mcp",
             "모델"
           ],
           "engagement": null
@@ -198,100 +210,135 @@
   ],
   "items": [
     {
-      "id": "d5576e4f8c15009c829cf626bf43cc2e",
+      "id": "b6d08aa98e0cb498153ce177bab1a8c2",
       "index": 1,
-      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-      "title_ko": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-      "summary": "Causal PDD is a single-stage distillation method for autoregressive few-step video diffusion that improves quality and diversity while using a learnable KV compressor and selector to maintain long-horizon consistency in…",
-      "summary_ko": "Causal PDD is a single-stage distillation method for autoregressive few-step video diffusion that improves quality and diversity while using a learnable KV compressor and selector…",
-      "url": "https://huggingface.co/papers/2612.27215",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "title_ko": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "summary": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
+      "summary_ko": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy an…",
+      "url": "https://huggingface.co/papers/2612.28290",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "popularity": 1197,
-      "upvotes": 16,
-      "score": 26.0,
-      "importance_score": 18.0,
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "popularity": 76,
+      "upvotes": 8,
+      "score": 27.03,
+      "importance_score": 13.03,
       "matched_keywords": [
         "ai",
-        "diffusion"
+        "agent",
+        "reinforcement learning",
+        "benchmark",
+        "training"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 16
+        "value": 8
       }
     },
     {
-      "id": "65f14a4c8ffe230b5a22af3fb162b0ac",
+      "id": "db47c8f72a6ba7cc76afdd0aac2a80f2",
       "index": 2,
-      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-      "title_ko": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-      "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment.",
-      "summary_ko": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment.",
-      "url": "https://huggingface.co/papers/2612.21936",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "title_ko": "PEAR-Go: Learning to Use Robots Efficiently",
+      "summary": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context…",
+      "summary_ko": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking all…",
+      "url": "https://huggingface.co/papers/2612.29072",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "popularity": 394,
-      "upvotes": 192,
-      "score": 25.94,
-      "importance_score": 17.94,
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "popularity": 140,
+      "upvotes": 40,
+      "score": 26.85,
+      "importance_score": 14.85,
       "matched_keywords": [
         "ai",
+        "agent",
+        "inference",
+        "training"
+      ],
+      "engagement": {
+        "label": "Upvotes",
+        "value": 40
+      }
+    },
+    {
+      "id": "374a2f09a4ba44b2d2064b0e0381287c",
+      "index": 3,
+      "title": "AI 모델 개방성·시장 집중도 '역U자형 관계'…韓 AI 기업, 생태계 선점 경쟁",
+      "title_ko": null,
+      "summary": "인공지능(AI) 파운데이션 모델 개방 정책이 단순 기술 공유를 넘어 시장 주도권을 확보하기 위한 전략적 수단이라는 국내 연구진의 분석이 나왔다. 국내 AI 기업들도 상업적 이용과 파생 모델 개발을 허용하는 등 라이선스 정책을 앞세워 글로벌 AI 생태계 확장에 나서고 있다.",
+      "summary_ko": null,
+      "url": "https://www.etnews.com/20261219000005",
+      "source": "전자신문 IT",
+      "section": "📰 News",
+      "section_id": "news",
+      "published_at": "2026-12-19T08:43:49+09:00",
+      "popularity": 96,
+      "upvotes": 0,
+      "score": 25.16,
+      "importance_score": 18.71,
+      "matched_keywords": [
+        "ai",
+        "연구",
+        "모델"
+      ],
+      "engagement": null
+    },
+    {
+      "id": "83f3529c9a67ae66f827f2b3f27e9cb9",
+      "index": 4,
+      "title": "스마트폰 화면 안 보여도 뚫렸다?… AI, 손가락 움직임만으로 비밀번호 추측",
+      "title_ko": null,
+      "summary": "스마트폰에 비밀번호를 입력할 때 다른 사람이 볼 수 없도록 가려도 인공지능(AI)이 이를 알아낼 가능성이 제기됐다. 18일 업계에 따르면 AI 성능 비교 플랫폼 디자인아레나를 운영하는 미국 인텔리전스는 최근 오픈AI의 최신 AI 모델 'GPT-6.3 아스트라'가 스마트폰 화면이 차단된 상태에서도 잠금 해제용 개인식별번호(PIN)를 추정한 테스트 결과를 발표했다.",
+      "summary_ko": null,
+      "url": "https://www.etnews.com/20261218000413",
+      "source": "전자신문 IT",
+      "section": "📰 News",
+      "section_id": "news",
+      "published_at": "2026-12-19T06:00:00+09:00",
+      "popularity": 91,
+      "upvotes": 0,
+      "score": 24.09,
+      "importance_score": 17.08,
+      "matched_keywords": [
+        "ai",
+        "gpt",
+        "모델"
+      ],
+      "engagement": null
+    },
+    {
+      "id": "feac4da893974367f831d0fcb198aaca",
+      "index": 5,
+      "title": "yyexee/stocks-agent — stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed b",
+      "title_ko": "yyexee/stocks-agent — stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed b",
+      "summary": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+      "summary_ko": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+      "url": "https://github.com/yyexee/stocks-agent",
+      "source": "GitHub Trending",
+      "section": "🔥 Trending",
+      "section_id": "trending",
+      "published_at": "2026-12-19T00:35:08+09:00",
+      "popularity": 103,
+      "upvotes": 103,
+      "score": 30.12,
+      "importance_score": 21.98,
+      "matched_keywords": [
+        "llm",
+        "agent",
         "benchmark"
       ],
       "engagement": {
-        "label": "Upvotes",
-        "value": 192
+        "label": "Stars",
+        "value": 103
       }
     },
     {
-      "id": "d83d58aa920955be06c529e4e208a14b",
-      "index": 3,
-      "title": "[AI리더의 서가] AI 네이티브",
-      "title_ko": null,
-      "summary": "AI 네이티브리카이푸 | 한빛비즈출판날짜추천이유저자는 AI가 지적 역량을 대중화시키면서 기업들이 직면한 새로운 경쟁 환경을 분석하고, AI 에이전트와 인간이 협력하여 실질적인 성과를 창출하는 조직 재설계 전략을 제시합니다.",
-      "summary_ko": null,
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218284",
-      "source": "AI Times",
-      "section": "📰 News",
-      "section_id": "news",
-      "published_at": "2026-12-18T09:00:00+09:00",
-      "popularity": 100,
-      "upvotes": 0,
-      "score": 19.6,
-      "importance_score": 19.2,
-      "matched_keywords": [
-        "ai"
-      ],
-      "engagement": null
-    },
-    {
-      "id": "6abee90d62b46da46b6b0bf30c45d796",
-      "index": 4,
-      "title": "\"AI 코딩은 80점짜리 초안일 뿐\"…잇다반도체, 설계자동화로 칩 개발 시간 확 줄여",
-      "title_ko": null,
-      "summary": "[지디넷코리아]인공지능(AI)이 코드를 대신 짜주는 시대가 열렸지만, 반도체 설계 현장에선 \"코딩과 제품화는 전혀 다른 문제\"라는 목소리가 나온다.",
-      "summary_ko": null,
-      "url": "https://zdnet.co.kr/view/?no=20261217153332",
-      "source": "ZDNet Korea",
-      "section": "📰 News",
-      "section_id": "news",
-      "published_at": "2026-12-18T08:30:01+09:00",
-      "popularity": 100,
-      "upvotes": 0,
-      "score": 19.5,
-      "importance_score": 18.99,
-      "matched_keywords": [
-        "ai"
-      ],
-      "engagement": null
-    },
-    {
       "id": "becde594f640db5335a1ddbaae54391f",
-      "index": 5,
+      "index": 6,
       "title": "kendrekaran/glide — Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRout",
       "title_ko": "kendrekaran/glide — Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRout",
       "summary": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
@@ -301,10 +348,10 @@
       "section": "🔥 Trending",
       "section_id": "trending",
       "published_at": "2026-12-17T05:19:52+09:00",
-      "popularity": 114,
-      "upvotes": 114,
-      "score": 27.61,
-      "importance_score": 16.61,
+      "popularity": 156,
+      "upvotes": 156,
+      "score": 28.7,
+      "importance_score": 17.7,
       "matched_keywords": [
         "ai",
         "claude",
@@ -312,53 +359,30 @@
       ],
       "engagement": {
         "label": "Stars",
-        "value": 114
+        "value": 156
       }
     },
     {
-      "id": "44e0f81f8d9f232129543df3e36ba3a5",
-      "index": 6,
-      "title": "TianyuCodings/NanoSkydive — A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive you",
-      "title_ko": "TianyuCodings/NanoSkydive — A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive you",
-      "summary": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
-      "summary_ko": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
-      "url": "https://github.com/TianyuCodings/NanoSkydive",
-      "source": "GitHub Trending",
-      "section": "🔥 Trending",
-      "section_id": "trending",
-      "published_at": "2026-12-16T07:58:43+09:00",
-      "popularity": 143,
-      "upvotes": 143,
-      "score": 25.39,
-      "importance_score": 17.39,
-      "matched_keywords": [
-        "ai",
-        "training"
-      ],
-      "engagement": {
-        "label": "Stars",
-        "value": 143
-      }
-    },
-    {
-      "id": "ab14666b9207afe4588671bb4d9b6886",
+      "id": "4ebd4adc2dc574cafc6d34284262cf28",
       "index": 7,
-      "title": "Opensky: Skydive처럼 음성으로 Mac, Windows, Linux 데스크톱을 조작하는 오픈소스 AI 에이전트",
+      "title": "agx: 로그인한 Gemini 웹 세션을 Antigravity, Claude Code의 모델로 연결하는 비공식 브리지",
       "title_ko": null,
-      "summary": "핵심 요약 Opensky 는 음성이나 텍스트로 지시하면 앱을 열고, 버튼을 가리키고, 클릭, 스크롤, 입력을 대신하는 데스크톱 AI 에이전트입니다. OpenAI Skydive가 macOS용 ChatGPT 앱에서만 동작하는 것과 달리 macOS(Apple Silicon), Windows x64, Linux x64 설치 파일을 모두 제공합니다. 모델은 사용자가 고릅니다.",
+      "summary": "핵심 요약 agx 는 브라우저에 로그인된 Google 세션 쿠키로 Gemini 웹 앱( gemini.google.com )을 호출해, 그 결과를 MCP 서버와 OpenAI/Anthropic/Vertex AI 호환 API로 내놓는 비공식 브리지입니다.",
       "summary_ko": null,
-      "url": "https://discuss.pytorch.kr/t/opensky-skydive-mac-windows-linux-ai/12893",
+      "url": "https://discuss.pytorch.kr/t/agx-gemini-antigravity-claude-code/12861",
       "source": "PyTorch Korea",
       "section": "💬 Community",
       "section_id": "community",
-      "published_at": "2026-12-18T08:00:56+09:00",
-      "popularity": 100,
+      "published_at": "2026-12-18T11:30:36+09:00",
+      "popularity": 97,
       "upvotes": 0,
-      "score": 25.4,
-      "importance_score": 18.79,
+      "score": 26.84,
+      "importance_score": 9.97,
       "matched_keywords": [
         "ai",
-        "gpt",
+        "claude",
+        "gemini",
+        "mcp",
         "모델"
       ],
       "engagement": null

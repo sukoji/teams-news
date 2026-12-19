@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T10:51:20.854106+09:00",
+  "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
+  "item_count": 7,
+  "sections": [
+    {
+      "id": "papers",
+      "title": "📄 Papers",
+      "items": [
+        {
+          "id": "b6d08aa98e0cb498153ce177bab1a8c2",
+          "index": 1,
+          "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+          "title_ko": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+          "summary": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
+          "summary_ko": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy an…",
+          "url": "https://huggingface.co/papers/2612.28290",
+          "source": "Hugging Face Papers",
+          "section": "📄 Papers",
+          "section_id": "papers",
+          "published_at": "2026-12-18T09:00:00+09:00",
+          "popularity": 76,
+          "upvotes": 8,
+          "score": 27.03,
+          "importance_score": 13.03,
+          "matched_keywords": [
+            "ai",
+            "agent",
+            "reinforcement learning",
+            "benchmark",
+            "training"
+          ],
+          "engagement": {
+            "label": "Upvotes",
+            "value": 8
+          }
+        },
+        {
+          "id": "db47c8f72a6ba7cc76afdd0aac2a80f2",
+          "index": 2,
+          "title": "PEAR-Go: Learning to Use Robots Efficiently",
+          "title_ko": "PEAR-Go: Learning to Use Robots Efficiently",
+          "summary": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context…",
+          "summary_ko": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking all…",
+          "url": "https://huggingface.co/papers/2612.29072",
+          "source": "Hugging Face Papers",
+          "section": "📄 Papers",
+          "section_id": "papers",
+          "published_at": "2026-12-18T09:00:00+09:00",
+          "popularity": 140,
+          "upvotes": 40,
+          "score": 26.85,
+          "importance_score": 14.85,
+          "matched_keywords": [
+            "ai",
+            "agent",
+            "inference",
+            "training"
+          ],
+          "engagement": {
+            "label": "Upvotes",
+            "value": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "title": "📰 News",
+      "items": [
+        {
+          "id": "374a2f09a4ba44b2d2064b0e0381287c",
+          "index": 3,
+          "title": "AI 모델 개방성·시장 집중도 '역U자형 관계'…韓 AI 기업, 생태계 선점 경쟁",
+          "title_ko": null,
+          "summary": "인공지능(AI) 파운데이션 모델 개방 정책이 단순 기술 공유를 넘어 시장 주도권을 확보하기 위한 전략적 수단이라는 국내 연구진의 분석이 나왔다. 국내 AI 기업들도 상업적 이용과 파생 모델 개발을 허용하는 등 라이선스 정책을 앞세워 글로벌 AI 생태계 확장에 나서고 있다.",
+          "summary_ko": null,
+          "url": "https://www.etnews.com/20261219000005",
+          "source": "전자신문 IT",
+          "section": "📰 News",
+          "section_id": "news",
+          "published_at": "2026-12-19T08:43:49+09:00",
+          "popularity": 96,
+          "upvotes": 0,
+          "score": 25.16,
+          "importance_score": 18.71,
+          "matched_keywords": [
+            "ai",
+            "연구",
+            "모델"
+          ],
+          "engagement": null
+        },
+        {
+          "id": "83f3529c9a67ae66f827f2b3f27e9cb9",
+          "index": 4,
+          "title": "스마트폰 화면 안 보여도 뚫렸다?… AI, 손가락 움직임만으로 비밀번호 추측",
+          "title_ko": null,
+          "summary": "스마트폰에 비밀번호를 입력할 때 다른 사람이 볼 수 없도록 가려도 인공지능(AI)이 이를 알아낼 가능성이 제기됐다. 18일 업계에 따르면 AI 성능 비교 플랫폼 디자인아레나를 운영하는 미국 인텔리전스는 최근 오픈AI의 최신 AI 모델 'GPT-6.3 아스트라'가 스마트폰 화면이 차단된 상태에서도 잠금 해제용 개인식별번호(PIN)를 추정한 테스트 결과를 발표했다.",
+          "summary_ko": null,
+          "url": "https://www.etnews.com/20261218000413",
+          "source": "전자신문 IT",
+          "section": "📰 News",
+          "section_id": "news",
+          "published_at": "2026-12-19T06:00:00+09:00",
+          "popularity": 91,
+          "upvotes": 0,
+          "score": 24.09,
+          "importance_score": 17.08,
+          "matched_keywords": [
+            "ai",
+            "gpt",
+            "모델"
+          ],
+          "engagement": null
+        }
+      ]
+    },
+    {
+      "id": "trending",
+      "title": "🔥 Trending",
+      "items": [
+        {
+          "id": "feac4da893974367f831d0fcb198aaca",
+          "index": 5,
+          "title": "yyexee/stocks-agent — stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed b",
+          "title_ko": "yyexee/stocks-agent — stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed b",
+          "summary": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+          "summary_ko": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+          "url": "https://github.com/yyexee/stocks-agent",
+          "source": "GitHub Trending",
+          "section": "🔥 Trending",
+          "section_id": "trending",
+          "published_at": "2026-12-19T00:35:08+09:00",
+          "popularity": 103,
+          "upvotes": 103,
+          "score": 30.12,
+          "importance_score": 21.98,
+          "matched_keywords": [
+            "llm",
+            "agent",
+            "benchmark"
+          ],
+          "engagement": {
+            "label": "Stars",
+            "value": 103
+          }
+        },
+        {
+          "id": "becde594f640db5335a1ddbaae54391f",
+          "index": 6,
+          "title": "kendrekaran/glide — Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRout",
+          "title_ko": "kendrekaran/glide — Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRout",
+          "summary": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+          "summary_ko": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+          "url": "https://github.com/kendrekaran/glide",
+          "source": "GitHub Trending",
+          "section": "🔥 Trending",
+          "section_id": "trending",
+          "published_at": "2026-12-17T05:19:52+09:00",
+          "popularity": 156,
+          "upvotes": 156,
+          "score": 28.7,
+          "importance_score": 17.7,
+          "matched_keywords": [
+            "ai",
+            "claude",
+            "gemini"
+          ],
+          "engagement": {
+            "label": "Stars",
+            "value": 156
+          }
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "💬 Community",
+      "items": [
+        {
+          "id": "4ebd4adc2dc574cafc6d34284262cf28",
+          "index": 7,
+          "title": "agx: 로그인한 Gemini 웹 세션을 Antigravity, Claude Code의 모델로 연결하는 비공식 브리지",
+          "title_ko": null,
+          "summary": "핵심 요약 agx 는 브라우저에 로그인된 Google 세션 쿠키로 Gemini 웹 앱( gemini.google.com )을 호출해, 그 결과를 MCP 서버와 OpenAI/Anthropic/Vertex AI 호환 API로 내놓는 비공식 브리지입니다.",
+          "summary_ko": null,
+          "url": "https://discuss.pytorch.kr/t/agx-gemini-antigravity-claude-code/12861",
+          "source": "PyTorch Korea",
+          "section": "💬 Community",
+          "section_id": "community",
+          "published_at": "2026-12-18T11:30:36+09:00",
+          "popularity": 97,
+          "upvotes": 0,
+          "score": 26.84,
+          "importance_score": 9.97,
+          "matched_keywords": [
+            "ai",
+            "claude",
+            "gemini",
+            "mcp",
+            "모델"
+          ],
+          "engagement": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "b6d08aa98e0cb498153ce177bab1a8c2",
+      "index": 1,
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "title_ko": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "summary": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
+      "summary_ko": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy an…",
+      "url": "https://huggingface.co/papers/2612.28290",
+      "source": "Hugging Face Papers",
+      "section": "📄 Papers",
+      "section_id": "papers",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "popularity": 76,
+      "upvotes": 8,
+      "score": 27.03,
+      "importance_score": 13.03,
+      "matched_keywords": [
+        "ai",
+        "agent",
+        "reinforcement learning",
+        "benchmark",
+        "training"
+      ],
+      "engagement": {
+        "label": "Upvotes",
+        "value": 8
+      }
+    },
+    {
+      "id": "db47c8f72a6ba7cc76afdd0aac2a80f2",
+      "index": 2,
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "title_ko": "PEAR-Go: Learning to Use Robots Efficiently",
+      "summary": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context…",
+      "summary_ko": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking all…",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "source": "Hugging Face Papers",
+      "section": "📄 Papers",
+      "section_id": "papers",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "popularity": 140,
+      "upvotes": 40,
+      "score": 26.85,
+      "importance_score": 14.85,
+      "matched_keywords": [
+        "ai",
+        "agent",
+        "inference",
+        "training"
+      ],
+      "engagement": {
+        "label": "Upvotes",
+        "value": 40
+      }
+    },
+    {
+      "id": "374a2f09a4ba44b2d2064b0e0381287c",
+      "index": 3,
+      "title": "AI 모델 개방성·시장 집중도 '역U자형 관계'…韓 AI 기업, 생태계 선점 경쟁",
+      "title_ko": null,
+      "summary": "인공지능(AI) 파운데이션 모델 개방 정책이 단순 기술 공유를 넘어 시장 주도권을 확보하기 위한 전략적 수단이라는 국내 연구진의 분석이 나왔다. 국내 AI 기업들도 상업적 이용과 파생 모델 개발을 허용하는 등 라이선스 정책을 앞세워 글로벌 AI 생태계 확장에 나서고 있다.",
+      "summary_ko": null,
+      "url": "https://www.etnews.com/20261219000005",
+      "source": "전자신문 IT",
+      "section": "📰 News",
+      "section_id": "news",
+      "published_at": "2026-12-19T08:43:49+09:00",
+      "popularity": 96,
+      "upvotes": 0,
+      "score": 25.16,
+      "importance_score": 18.71,
+      "matched_keywords": [
+        "ai",
+        "연구",
+        "모델"
+      ],
+      "engagement": null
+    },
+    {
+      "id": "83f3529c9a67ae66f827f2b3f27e9cb9",
+      "index": 4,
+      "title": "스마트폰 화면 안 보여도 뚫렸다?… AI, 손가락 움직임만으로 비밀번호 추측",
+      "title_ko": null,
+      "summary": "스마트폰에 비밀번호를 입력할 때 다른 사람이 볼 수 없도록 가려도 인공지능(AI)이 이를 알아낼 가능성이 제기됐다. 18일 업계에 따르면 AI 성능 비교 플랫폼 디자인아레나를 운영하는 미국 인텔리전스는 최근 오픈AI의 최신 AI 모델 'GPT-6.3 아스트라'가 스마트폰 화면이 차단된 상태에서도 잠금 해제용 개인식별번호(PIN)를 추정한 테스트 결과를 발표했다.",
+      "summary_ko": null,
+      "url": "https://www.etnews.com/20261218000413",
+      "source": "전자신문 IT",
+      "section": "📰 News",
+      "section_id": "news",
+      "published_at": "2026-12-19T06:00:00+09:00",
+      "popularity": 91,
+      "upvotes": 0,
+      "score": 24.09,
+      "importance_score": 17.08,
+      "matched_keywords": [
+        "ai",
+        "gpt",
+        "모델"
+      ],
+      "engagement": null
+    },
+    {
+      "id": "feac4da893974367f831d0fcb198aaca",
+      "index": 5,
+      "title": "yyexee/stocks-agent — stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed b",
+      "title_ko": "yyexee/stocks-agent — stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed b",
+      "summary": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+      "summary_ko": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+      "url": "https://github.com/yyexee/stocks-agent",
+      "source": "GitHub Trending",
+      "section": "🔥 Trending",
+      "section_id": "trending",
+      "published_at": "2026-12-19T00:35:08+09:00",
+      "popularity": 103,
+      "upvotes": 103,
+      "score": 30.12,
+      "importance_score": 21.98,
+      "matched_keywords": [
+        "llm",
+        "agent",
+        "benchmark"
+      ],
+      "engagement": {
+        "label": "Stars",
+        "value": 103
+      }
+    },
+    {
+      "id": "becde594f640db5335a1ddbaae54391f",
+      "index": 6,
+      "title": "kendrekaran/glide — Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRout",
+      "title_ko": "kendrekaran/glide — Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRout",
+      "summary": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+      "summary_ko": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+      "url": "https://github.com/kendrekaran/glide",
+      "source": "GitHub Trending",
+      "section": "🔥 Trending",
+      "section_id": "trending",
+      "published_at": "2026-12-17T05:19:52+09:00",
+      "popularity": 156,
+      "upvotes": 156,
+      "score": 28.7,
+      "importance_score": 17.7,
+      "matched_keywords": [
+        "ai",
+        "claude",
+        "gemini"
+      ],
+      "engagement": {
+        "label": "Stars",
+        "value": 156
+      }
+    },
+    {
+      "id": "4ebd4adc2dc574cafc6d34284262cf28",
+      "index": 7,
+      "title": "agx: 로그인한 Gemini 웹 세션을 Antigravity, Claude Code의 모델로 연결하는 비공식 브리지",
+      "title_ko": null,
+      "summary": "핵심 요약 agx 는 브라우저에 로그인된 Google 세션 쿠키로 Gemini 웹 앱( gemini.google.com )을 호출해, 그 결과를 MCP 서버와 OpenAI/Anthropic/Vertex AI 호환 API로 내놓는 비공식 브리지입니다.",
+      "summary_ko": null,
+      "url": "https://discuss.pytorch.kr/t/agx-gemini-antigravity-claude-code/12861",
+      "source": "PyTorch Korea",
+      "section": "💬 Community",
+      "section_id": "community",
+      "published_at": "2026-12-18T11:30:36+09:00",
+      "popularity": 97,
+      "upvotes": 0,
+      "score": 26.84,
+      "importance_score": 9.97,
+      "matched_keywords": [
+        "ai",
+        "claude",
+        "gemini",
+        "mcp",
+        "모델"
+      ],
+      "engagement": null
+    }
+  ]
+}
