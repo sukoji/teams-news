@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:38:54 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:43:29 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Anyone3D: 인물 사진 한 장을 기반으로 머리 전체를 표정 조절이 되는 Blender 3D 모델로 만드는 에이전트 스킬</title>
+      <link>https://discuss.pytorch.kr/t/anyone3d-blender-3d/12906</link>
+      <description>핵심 요약 Anyone3D 는 인물 사진 한 장으로 Blender에서 표정을 조절할 수 있는 3D 머리 모델( Head.blend )을 만드는 에이전트 스킬입니다. 결과물에는 입 안의 치아, 잇몸, 혀와 smile , jawOpen 두 개의 Shape Key가 들어 있으며, README 데모의 표정 5개(Smile, Open, Blink, Frown, Sad)는 별도로 다듬은 예시 장면입니…</description>
+      <pubDate>Sun, 20 Dec 2026 10:30:23 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/anyone3d-blender-3d/12906">PyTorch Korea</source>
+      <guid isPermaLink="false">9e13f434f149d9ac495a3bf8ae3c3e4a</guid>
+    </item>
     <item>
       <title>Programmatic Inference: IBM이 소개한, 요청을 검사 코드가 붙은 프로그램으로 바꿔 답하는 추론 기법 (단, 생성기 어댑터는 미공개)</title>
       <link>https://discuss.pytorch.kr/t/programmatic-inference-ibm/12881</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/claude-code-hwp-hwpx-json/12794">PyTorch Korea</source>
       <guid isPermaLink="false">5963906066d47a3c222634e5b6065b72</guid>
-    </item>
-    <item>
-      <title>OpenAI가 공유한 .NET 취약점 NemesIIS 대응 사례: Codex로 Exchange, SharePoint 위험 확인</title>
-      <link>https://discuss.pytorch.kr/t/openai-net-nemesiis-codex-exchange-sharepoint/12785</link>
-      <description>핵심 요약 OpenAI는 2026년 12월 8일 Scaling a coordinated response to critical vulnerabilities 글을 냈습니다. .NET Framework 원격 코드 실행 취약점 NemesIIS의 공동 대응 과정을 공유한 글입니다. 발견은 Searchlight Cyber 의 Adam Kues가 Codex와 Daybreak 모델을 써서 했습니다.</description>
-      <pubDate>Wed, 09 Dec 2026 20:00:37 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/openai-net-nemesiis-codex-exchange-sharepoint/12785">PyTorch Korea</source>
-      <guid isPermaLink="false">98de997c7385939c62efde7fd6cdf2e3</guid>
     </item>
   </channel>
 </rss>
