@@ -5,9 +5,36 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:29:02 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:41:59 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>GPT-6.3 Astra 전환 가이드: 프롬프트는 덜어내고, 평가는 OpenAI Evals 대신 Promptfoo 권장</title>
+      <link>https://discuss.pytorch.kr/t/gpt-6-3-astra-openai-evals-promptfoo/12923</link>
+      <description>핵심 요약 OpenAI의 GPT-6.3 사용 가이드 에 따르면 GPT-6.2 Astra에서 옮길 때는 모델 이름을 바꾸고 나머지 API 설정, 도구, 추론 강도는 대부분 그대로 둘 수 있습니다. 예외는 GPT-6.3 Astra가 지원하지 않는 Pro 모드와 Ultrafast 모드로, 이를 썼다면 reasoning.mode 를 지우고 service_tier 를 바꿔야 합니다.</description>
+      <pubDate>Mon, 21 Dec 2026 14:00:31 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/gpt-6-3-astra-openai-evals-promptfoo/12923">PyTorch Korea</source>
+      <guid isPermaLink="false">7bfd4b52df705b180f8f90688772822c</guid>
+    </item>
+    <item>
+      <title>DSpine: Tencent가 공개한, 병렬 초안에 앞 토큰 예측을 층마다 주입해 수락 길이를 늘린 추측 디코딩 초안 모델(Drafter)</title>
+      <link>https://discuss.pytorch.kr/t/dspine-tencent-drafter/12908</link>
+      <description>핵심 요약 DSpine 은 추측 디코딩(Speculative Decoding)에서 여러 토큰을 한 번에 제안하는 병렬 초안 모델(Drafter)입니다. 초안 모델의 층마다 각 위치가 바로 앞 위치의 예측 특징을 넘겨받아, 병렬로 쓴 토큰들이 서로 어긋나는 문제를 줄입니다. 공개된 초안 가중치는 Qwen3-8B, Qwen3.8-27B, Qwen4-35B-A3B용 3종입니다.</description>
+      <pubDate>Mon, 21 Dec 2026 20:00:33 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/dspine-tencent-drafter/12908">PyTorch Korea</source>
+      <guid isPermaLink="false">7e03ebda7d8ca3a52f1bcd641945cb51</guid>
+    </item>
+    <item>
+      <title>Anthropic, Claude Code 모범 사례 가이드 공개: 프롬프트 대신 거부 규칙, 샌드박스, Stop 훅으로 강제</title>
+      <link>https://discuss.pytorch.kr/t/anthropic-claude-code-stop/12913</link>
+      <description>핵심 요약 Rethinking Claude Code best practices 는 Anthropic의 Lydia Hallie가 2026년 12월 16일에 공개한 가이드입니다. 저자는 Claude Code 모범 사례의 중심이 프롬프트 작성에서 설정(setup)으로 옮겨 갔다고 설명합니다.</description>
+      <pubDate>Mon, 21 Dec 2026 16:30:31 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/anthropic-claude-code-stop/12913">PyTorch Korea</source>
+      <guid isPermaLink="false">647fc63558514fa88f06b4236d1272aa</guid>
+    </item>
     <item>
       <title>Anthropic, 다음 Opus 모델부터 LLM 사전 학습 연구 차단: 데이터, 토크나이저, 아키텍처 등 5개 영역에서, 차단 시 이전 모델로 대체</title>
       <link>https://discuss.pytorch.kr/t/anthropic-opus-llm-5/12916</link>
@@ -430,33 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/specter3-ai2-4-specter-bench/12786">PyTorch Korea</source>
       <guid isPermaLink="false">33ce7b159facba839eb1436afbbb1494</guid>
-    </item>
-    <item>
-      <title>macOS에서 로컬 MCP를 오프라인으로 실행하고 도구 호출까지 확인하기</title>
-      <link>https://discuss.pytorch.kr/t/macos-mcp/12803</link>
-      <description>로컬 파일만 읽는 MCP 서버를 연결할 때는 네트워크를 꺼도 실제 도구 호출이 동작하는지 확인해야 합니다. FinShield 개발에 참여하고 있습니다. macOS 26.6.1과 FinShield CLI 0.11.48에서 직접 만든 작은 stdio 서버로 이 조건을 시험했습니다.</description>
-      <pubDate>Thu, 10 Dec 2026 17:56:30 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/macos-mcp/12803">PyTorch Korea</source>
-      <guid isPermaLink="false">86fd452f63de7c76821c66815babbf6f</guid>
-    </item>
-    <item>
-      <title>Qwen4 - 실사용 환경에서 언어 혼용을 막기 위한 출력 어휘 프루닝</title>
-      <link>https://discuss.pytorch.kr/t/qwen4/12799</link>
-      <description>안녕하세요. 큐웬4의 언어혼용에 다들 고통받는거 같아. 작업한 모델을 소개합니다.</description>
-      <pubDate>Thu, 10 Dec 2026 13:36:55 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/qwen4/12799">PyTorch Korea</source>
-      <guid isPermaLink="false">a5cb75b6c2a26ff6abc2b39d1d23d54e</guid>
-    </item>
-    <item>
-      <title>AITHOR Foundry: AI 에이전트 코드를 실행하지 않고 검사하고 승인한 변경만 내보내는 오픈소스 배포 관문</title>
-      <link>https://discuss.pytorch.kr/t/aithor-foundry-ai/12797</link>
-      <description>안녕하세요. 제가 만든 오픈소스 도구를 소개드립니다. AI 에이전트 코드를 배포하기 전에 검토하고, 사람이 승인한 변경만 내보내는 도구입니다.</description>
-      <pubDate>Thu, 10 Dec 2026 11:51:56 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/aithor-foundry-ai/12797">PyTorch Korea</source>
-      <guid isPermaLink="false">7bbdcf52b6154e773568f3c752690305</guid>
     </item>
   </channel>
 </rss>
