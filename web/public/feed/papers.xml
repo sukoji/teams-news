@@ -5,9 +5,81 @@
     <link>https://sukoji.github.io/teams-news/feed/papers.xml</link>
     <description>📄 Papers — AI research from Hugging Face Daily Papers</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:41:59 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:30:18 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors</title>
+      <link>https://huggingface.co/papers/2612.22925</link>
+      <description>GenMap combines pretrained video diffusion transformers with direct geometric decoding to predict scene geometry, camera poses, intrinsics, and metric scale from sparse unposed im…</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.22925">Hugging Face Papers</source>
+      <guid isPermaLink="false">26c9f76a6ae7728c5d1fc892ce68bd4d</guid>
+    </item>
+    <item>
+      <title>Privacy-Preserving Video Understanding with Small Vision-Language Models</title>
+      <link>https://huggingface.co/papers/2612.08468</link>
+      <description>A privacy-preserving framework trains an on-device VLM encoder with a Linkability Suppression Loss to produce video embeddings for a frozen cloud VLM decoder, reducing identificat…</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.08468">Hugging Face Papers</source>
+      <guid isPermaLink="false">212c9f0d68ea256bfd0bf9afd1d08dfe</guid>
+    </item>
+    <item>
+      <title>SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions</title>
+      <link>https://huggingface.co/papers/2612.31328</link>
+      <description>SOLO enables on-policy reinforcement learning from recorded offline trajectories by turning them into self-supervised tasks that teach LLM agents to reason about environment dynam…</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.31328">Hugging Face Papers</source>
+      <guid isPermaLink="false">30c62b66c398a0543124acab598f3369</guid>
+    </item>
+    <item>
+      <title>jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities</title>
+      <link>https://huggingface.co/papers/2612.31221</link>
+      <description>Two omni-modal embedding models for text, image, documents, video, and audio improve multimodal benchmark performance while preserving multilingual text and visual document retrie…</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.31221">Hugging Face Papers</source>
+      <guid isPermaLink="false">551a1d05f5ad98b0b6acacbfeaca8766</guid>
+    </item>
+    <item>
+      <title>Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets</title>
+      <link>https://huggingface.co/papers/2612.29781</link>
+      <description>Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-…</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.29781">Hugging Face Papers</source>
+      <guid isPermaLink="false">846ec33ca972ae540c7f353cdc298b5b</guid>
+    </item>
+    <item>
+      <title>Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves</title>
+      <link>https://huggingface.co/papers/2612.29654</link>
+      <description>Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six…</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.29654">Hugging Face Papers</source>
+      <guid isPermaLink="false">12685617ac22853de5c11cfb40103c20</guid>
+    </item>
+    <item>
+      <title>RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking</title>
+      <link>https://huggingface.co/papers/2612.29448</link>
+      <description>A groupwise policy optimization method for video diffusion models learns from relative rankings of samples to avoid stochastic rollouts, preserving deterministic ODE sampling and…</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.29448">Hugging Face Papers</source>
+      <guid isPermaLink="false">db5d3716ecd9df550d2c71ccbfc5e8b8</guid>
+    </item>
+    <item>
+      <title>Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models</title>
+      <link>https://huggingface.co/papers/2612.04365</link>
+      <description>Synthetic instruction-tuning data is usually written by another language model.</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.04365">Hugging Face Papers</source>
+      <guid isPermaLink="false">7111082ecb78ea71bb904f183393630b</guid>
+    </item>
     <item>
       <title>Can Video Generation Models Really Learn to Reason?</title>
       <link>https://huggingface.co/papers/2612.19990</link>
@@ -385,78 +457,6 @@
       <category>papers</category>
       <source url="https://huggingface.co/papers/2612.28044">Hugging Face Papers</source>
       <guid isPermaLink="false">9dbe6bb1f8e3edf1c4332e10bf6d4a6a</guid>
-    </item>
-    <item>
-      <title>ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments</title>
-      <link>https://huggingface.co/papers/2612.28817</link>
-      <description>How well can agents execute tasks from abstract goals through visual interaction in 3D environments?</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.28817">Hugging Face Papers</source>
-      <guid isPermaLink="false">8466f936cf34892ebcd3cf7df72ee125</guid>
-    </item>
-    <item>
-      <title>ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models</title>
-      <link>https://huggingface.co/papers/2612.21677</link>
-      <description>ActAlign learns action-aware representations by aligning vision-language model representations with action embeddings and sharing an action decoder with a diffusion action head, i…</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.21677">Hugging Face Papers</source>
-      <guid isPermaLink="false">5202f25614128cd7fa1f1ddc03abbf86</guid>
-    </item>
-    <item>
-      <title>Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation</title>
-      <link>https://huggingface.co/papers/2612.29327</link>
-      <description>Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements.</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.29327">Hugging Face Papers</source>
-      <guid isPermaLink="false">d841447784b4d04d02ad556eb8804427</guid>
-    </item>
-    <item>
-      <title>What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models</title>
-      <link>https://huggingface.co/papers/2612.29446</link>
-      <description>In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questi…</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.29446">Hugging Face Papers</source>
-      <guid isPermaLink="false">4d6ff5e1cbdff06bd3e3064d476f64fb</guid>
-    </item>
-    <item>
-      <title>SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos</title>
-      <link>https://huggingface.co/papers/2612.26210</link>
-      <description>Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views.</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.26210">Hugging Face Papers</source>
-      <guid isPermaLink="false">44f4ae87dc84ac2cbbc4478ac5718b05</guid>
-    </item>
-    <item>
-      <title>In-Context Learning as a Rehearsal of Recovery for Depth Pruning</title>
-      <link>https://huggingface.co/papers/2612.29360</link>
-      <description>Scoring transformer block removals by their impact on in-context learning improves depth-pruning selection and post-repair quality across language and vision-language models.</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.29360">Hugging Face Papers</source>
-      <guid isPermaLink="false">b9aeaf782a6c7fec9924d73a7507d4c2</guid>
-    </item>
-    <item>
-      <title>ULoC: A Sparse Foundation Model for the Unified Ladder of Causation</title>
-      <link>https://huggingface.co/papers/2612.27545</link>
-      <description>ULoC is a pretrained prior-data fitted network that unifies causal graph discovery, observational prediction, intervention, data fusion, and individual counterfactual inference fo…</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.27545">Hugging Face Papers</source>
-      <guid isPermaLink="false">0f4e200eb2939c8c725fdc71d411a6f8</guid>
-    </item>
-    <item>
-      <title>FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation</title>
-      <link>https://huggingface.co/papers/2612.28814</link>
-      <description>FaithProfile-Bench evaluates whether natural-language user profiles in LLM-based recommender systems are faithful to user histories, distinguishing static descriptive from dynamic…</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.28814">Hugging Face Papers</source>
-      <guid isPermaLink="false">53b37140b48b8cb9432c6abab0454035</guid>
     </item>
   </channel>
 </rss>
