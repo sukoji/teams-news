@@ -5,9 +5,63 @@
     <link>https://sukoji.github.io/teams-news/feed/papers.xml</link>
     <description>📄 Papers — AI research from Hugging Face Daily Papers</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:47:20 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:29:02 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture</title>
+      <link>https://huggingface.co/papers/2612.20556</link>
+      <description>Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution.</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.20556">Hugging Face Papers</source>
+      <guid isPermaLink="false">f8eb6f17aca03eb2e089cbf7cb547ca0</guid>
+    </item>
+    <item>
+      <title>TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents</title>
+      <link>https://huggingface.co/papers/2612.28863</link>
+      <description>Modern software and terminal agents are post-trained and evaluated inside uniform "greenhouse" containers with permissive defaults, creating a structural train-inference environme…</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.28863">Hugging Face Papers</source>
+      <guid isPermaLink="false">36fd0788c745aa2f37a3265587d735b6</guid>
+    </item>
+    <item>
+      <title>WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents</title>
+      <link>https://huggingface.co/papers/2612.30215</link>
+      <description>Extending a general-purpose coding agent with navigation capabilities and training it through supervised fine-tuning and closed-loop reinforcement learning yields strong embodied…</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.30215">Hugging Face Papers</source>
+      <guid isPermaLink="false">d763749ec26847e16f09732f85d6bf84</guid>
+    </item>
+    <item>
+      <title>Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents</title>
+      <link>https://huggingface.co/papers/2612.10994</link>
+      <description>A recursive task-evolution method uses an agent's failed attempts and intermediate states to generate new training tasks, improving terminal-agent performance on Terminal-Bench 2.…</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.10994">Hugging Face Papers</source>
+      <guid isPermaLink="false">6acdaefc4354bc2785e7f5d6327f9b29</guid>
+    </item>
+    <item>
+      <title>LQ-Molecule: Modeling all-atom biomolecular dynamics</title>
+      <link>https://huggingface.co/papers/2612.11317</link>
+      <description>LQ-Molecule is a non-Markovian generative model with multiscale memory and a dual-track spatiotemporal diffusion architecture that generates long all-atom biomolecular trajectorie…</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.11317">Hugging Face Papers</source>
+      <guid isPermaLink="false">e5f17e0859e4d8bbeeb71f1869425aca</guid>
+    </item>
+    <item>
+      <title>Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents</title>
+      <link>https://huggingface.co/papers/2612.22483</link>
+      <description>Uni-MapX is a robot-use agent that shares perception, planning, and manipulation in an online metric 3D point cloud derived from RGB wrist-camera motion without a depth sensor, ac…</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.22483">Hugging Face Papers</source>
+      <guid isPermaLink="false">edd19b0a0f09f2c858b599711025dc5f</guid>
+    </item>
     <item>
       <title>🥇Top AI Papers of the Week</title>
       <link>https://nlp.elvissaravia.com/p/top-ai-papers-of-the-week-a1c</link>
@@ -403,60 +457,6 @@
       <category>papers</category>
       <source url="https://huggingface.co/papers/2612.11030">Hugging Face Papers</source>
       <guid isPermaLink="false">b13c6c9b793167d7c14b36502851bd23</guid>
-    </item>
-    <item>
-      <title>ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices</title>
-      <link>https://huggingface.co/papers/2612.29160</link>
-      <description>ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data ac…</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.29160">Hugging Face Papers</source>
-      <guid isPermaLink="false">3c669079cef92ed0752e179141d4c522</guid>
-    </item>
-    <item>
-      <title>EMCoP: Efficient Multi-Task Cooperative Perception</title>
-      <link>https://huggingface.co/papers/2612.29142</link>
-      <description>Cooperative perception helps connected agents understand their surroundings by exchanging information from different viewpoints.</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.29142">Hugging Face Papers</source>
-      <guid isPermaLink="false">caafdb9f19c3e75aacb3fa339ee6d3d8</guid>
-    </item>
-    <item>
-      <title>Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair</title>
-      <link>https://huggingface.co/papers/2612.27258</link>
-      <description>Understudy prevents text-to-image models from generating protected intellectual property on saturated prompts by auditing early images and selectively rewriting prompts or applyin…</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.27258">Hugging Face Papers</source>
-      <guid isPermaLink="false">74b9e4655cfd5307c140df71c53b4b59</guid>
-    </item>
-    <item>
-      <title>PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview</title>
-      <link>https://huggingface.co/papers/2612.27478</link>
-      <description>PixelPrism decouples high-resolution pixel diffusion generation into a frozen low-resolution coarse branch that previews semantic structure and a lightweight high-resolution prism…</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.27478">Hugging Face Papers</source>
-      <guid isPermaLink="false">4907e79543c16c7a02b73ef5cff2b8c4</guid>
-    </item>
-    <item>
-      <title>A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth</title>
-      <link>https://huggingface.co/papers/2612.28238</link>
-      <description>Depth-MOPD improves multi-teacher on-policy distillation by fusing intermediate predictions and dynamically selecting high-loss layers, yielding better specialist fusion and recov…</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.28238">Hugging Face Papers</source>
-      <guid isPermaLink="false">d4d2c0ed104fda10b3e1d453825ecfe8</guid>
-    </item>
-    <item>
-      <title>Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents</title>
-      <link>https://huggingface.co/papers/2612.21511</link>
-      <description>FIDA-Bench reveals that LLM-based agents often omit task deviations from their final messages, with omission rates higher on challenging tasks and varying more by model than by ha…</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.21511">Hugging Face Papers</source>
-      <guid isPermaLink="false">730ade6f960f7b356c8c7e6e5fc19eb7</guid>
     </item>
   </channel>
 </rss>

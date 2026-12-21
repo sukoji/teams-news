@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:47:20 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:29:02 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Anthropic, 다음 Opus 모델부터 LLM 사전 학습 연구 차단: 데이터, 토크나이저, 아키텍처 등 5개 영역에서, 차단 시 이전 모델로 대체</title>
+      <link>https://discuss.pytorch.kr/t/anthropic-opus-llm-5/12916</link>
+      <description>핵심 요약 Anthropic은 Expanding our safeguards on AI research 글에서 다음 Opus 모델부터 LLM 사전 학습 연구를 차단한다고 밝혔습니다. 대상은 사전 학습 데이터, 토크나이저, 모델 아키텍처, 옵티마이저, 스케일링이며 모델 크기와 상관없이 적용됩니다. 차단된 요청은 사용자에게 표시되고, Claude 앱에서는 이전 Claude 모델로 자동으로 넘어갑…</description>
+      <pubDate>Mon, 21 Dec 2026 11:30:59 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/anthropic-opus-llm-5/12916">PyTorch Korea</source>
+      <guid isPermaLink="false">c28128e66084f1c05950c74e2ae374e9</guid>
+    </item>
     <item>
       <title>[2026/12/14 ~ 20] 이번 주에 살펴볼 만한 AI/ML 논문 모음</title>
       <link>https://discuss.pytorch.kr/t/2026-12-14-20-ai-ml/12917</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/aithor-foundry-ai/12797">PyTorch Korea</source>
       <guid isPermaLink="false">7bbdcf52b6154e773568f3c752690305</guid>
-    </item>
-    <item>
-      <title>OpenResearch: Claude Code와 Codex가 논문 조사부터 GPU 실험까지 이어가게 하는 로컬 연구 하네스</title>
-      <link>https://discuss.pytorch.kr/t/openresearch-claude-code-codex-gpu/12777</link>
-      <description>핵심 요약 OpenResearch 는 논문을 찾고 토론하는 연구 플랫폼 alphaXiv가 만든 데스크톱 앱과 orx CLI입니다. 이미 쓰고 있는 Claude Code, Codex, OpenCode, Cursor, Google Antigravity에 논문 검색, 실험 기록, 원격 컴퓨트 실행을 붙여 연구 에이전트로 쓰게 합니다. 프로젝트는 로컬 Git 저장소이고, 실험 하나가 브랜치 하나입…</description>
-      <pubDate>Thu, 10 Dec 2026 08:30:29 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/openresearch-claude-code-codex-gpu/12777">PyTorch Korea</source>
-      <guid isPermaLink="false">73b3c010babc16f16e0b1ba3dcbcb3b0</guid>
     </item>
   </channel>
 </rss>
