@@ -5,9 +5,45 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:39:38 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:05:37 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>PaperDraw: 여러 AI 에이전트가 그린 논문 그림 시안 중 저자가 고른 것을 다듬어 LaTeX 원고에 넣는 도구</title>
+      <link>https://discuss.pytorch.kr/t/paperdraw-ai-latex/12902</link>
+      <description>핵심 요약 PaperDraw 는 Claude Code나 Codex 같은 코딩 에이전트가 LaTeX 논문의 Figure 1, 실험 그림, 실험 표, 부록의 그림과 표를 만들도록 짜 놓은 작업 틀입니다. Figure 1은 아티스트 역할의 모델 호출 4개가 서로의 작업을 보지 않고 각자 그립니다. 그중 어느 시안을 다듬을지는 논문 저자가 눈으로 보고 고릅니다.</description>
+      <pubDate>Tue, 22 Dec 2026 19:00:24 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/paperdraw-ai-latex/12902">PyTorch Korea</source>
+      <guid isPermaLink="false">4295b257607abae9d051849607045eb3</guid>
+    </item>
+    <item>
+      <title>에이전틱 코딩이 수동 코딩보다 더 피로한 이유: 인지 연구로 설명한 Google 엔지니어의 가설과 작업 습관에 대한 가설 제안</title>
+      <link>https://discuss.pytorch.kr/t/google/12926</link>
+      <description>핵심 요약 Why Agentic Coding Feels More Draining Than Manual Coding 은 Google Search의 소프트웨어 엔지니어 Bryan Bonnet이 쓴 3쪽 분량의 논문입니다(문서 날짜는 2026년 12월 3일). 코드를 직접 작성하다가 AI 에이전트에게 작업을 맡기는 방식으로 옮겨 간 엔지니어가 왜 더 지치는지를 설명합니다.</description>
+      <pubDate>Tue, 22 Dec 2026 15:30:33 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/google/12926">PyTorch Korea</source>
+      <guid isPermaLink="false">d34a21ca436daa693d0327bc3762030d</guid>
+    </item>
+    <item>
+      <title>Anthropic, 가격은 그대로인 Claude Opus 5.6과 Sonnet 5.6 출시 및 헌법 v2 공개 (단, Opus는 사전 학습 연구 차단)</title>
+      <link>https://discuss.pytorch.kr/t/anthropic-claude-opus-5-6-sonnet-5-6-v2-opus/12934</link>
+      <description>핵심 요약 Anthropic은 2026년 12월 21일 Claude Opus 5.6과 Sonnet 5.6 출시 글 에서 두 모델을 공개했습니다. API 가격은 이전 세대와 같아 Opus 5.6은 입력 100만 토큰당 $4, 출력 $20이고, Sonnet 5.6은 입력 $2, 출력 $10입니다.</description>
+      <pubDate>Tue, 22 Dec 2026 14:00:53 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/anthropic-claude-opus-5-6-sonnet-5-6-v2-opus/12934">PyTorch Korea</source>
+      <guid isPermaLink="false">1fb74fd40466df22a395d1dca4d2456b</guid>
+    </item>
+    <item>
+      <title>How Agents Work – 오픈소스 AI 에이전트 34개의 설계 사례를 정리한 가이드와 스킬</title>
+      <link>https://discuss.pytorch.kr/t/how-agents-work-ai-34/12933</link>
+      <description>안녕하세요. AI 에이전트를 공부하고 있는 컴퓨터공학 전공 학생입니다. 에이전트를 개발하면서 컨텍스트가 가득 찼을 때 요약 요청마저 실패하면 어떻게 복구하는지, 스트림이 중간에 끊겼을 때 어디서부터 재시도해야 하는지 궁금했습니다.</description>
+      <pubDate>Tue, 22 Dec 2026 13:42:14 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/how-agents-work-ai-34/12933">PyTorch Korea</source>
+      <guid isPermaLink="false">3c03022aa0e16e083b09bc3cb4ec0377</guid>
+    </item>
     <item>
       <title>Agent Skills로 에이전트 인가 표준의 빈자리 메우기: AAIF 블로그가 정리한 3가지 활용법과 4가지 한계</title>
       <link>https://discuss.pytorch.kr/t/agent-skills-aaif-3-4/12922</link>
@@ -421,42 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/anthropic-claude-duet-153/12817">PyTorch Korea</source>
       <guid isPermaLink="false">53094e17a7da6458debdb525525336fa</guid>
-    </item>
-    <item>
-      <title>GitSeed: 코딩 에이전트가 Git 푸시 권한 없이 PR을 만드는 자체 호스팅 컨트롤 플레인 프로젝트</title>
-      <link>https://discuss.pytorch.kr/t/gitseed-git-pr/12783</link>
-      <description>핵심 요약 GitSeed 는 Claude Code, Codex, Gemini CLI, OpenCode 같은 코딩 에이전트를 Git 자격증명이 없는 컨테이너에서 실행하는 자체 호스팅 컨트롤 플레인입니다. 브랜치 푸시는 변경 사항을 검사한 별도의 신뢰된 컨테이너가 맡습니다.</description>
-      <pubDate>Fri, 11 Dec 2026 19:30:18 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/gitseed-git-pr/12783">PyTorch Korea</source>
-      <guid isPermaLink="false">dfe84764eca949539ce69c3f64d7e32b</guid>
-    </item>
-    <item>
-      <title>Fuse: 사용자의 주관적인 설명만으로 타인의 숨은 동기를 맞히는지 보는 LLM 기반 사회적 추론 평가에 대한 연구</title>
-      <link>https://discuss.pytorch.kr/t/fuse-llm/12674</link>
-      <description>핵심 요약 Google Research가 블로그 글 과 논문 으로 공개한 Fuse는, 시뮬레이션 속 인물의 숨은 동기를 사용자의 이야기만 듣고 맞히게 해 정답이 처음부터 정해진 사회적 추론 평가입니다. 12개 LLM 중 최고점은 Gemini 3.7 Flash의 MSR 83.7로, 첫 메시지 표본 2,100개를 읽은 사람 다수결(89.8, 정답률 88%)보다 6점 넘게 낮았습니다.</description>
-      <pubDate>Fri, 11 Dec 2026 15:30:40 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/fuse-llm/12674">PyTorch Korea</source>
-      <guid isPermaLink="false">afc0aeb116a56233f2208b5fb3d00d70</guid>
-    </item>
-    <item>
-      <title>HUMAN.md: AI가 평균을 만들 때 사람이 할 일, 한 디자이너의 작업 원칙 10가지</title>
-      <link>https://discuss.pytorch.kr/t/human-md-ai-10/12651</link>
-      <description>핵심 요약 HUMAN.md 는 Briana (Mazzio) May가 쓴 개인 작업 선언문입니다. 모델이 잘하게 된 지금 사람이 맡을 일을 10개 원칙과 두 개의 짧은 목록으로 적었습니다. 저자는 모델이 평균을 학습한다고 보고, 규칙을 알고 일부러 깨기, 결과물에 대한 책임, 반복 작업을 사람의 몫으로 꼽습니다.</description>
-      <pubDate>Fri, 11 Dec 2026 11:30:36 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/human-md-ai-10/12651">PyTorch Korea</source>
-      <guid isPermaLink="false">7afe991626afd7d1b8c9a10ac770b740</guid>
-    </item>
-    <item>
-      <title>Fast-RUA: 3D 인식 도구와 짧은 추론으로 Qwen3.8-27B를 로봇 사용 에이전트로 만든 사후 학습에 대한 연구</title>
-      <link>https://discuss.pytorch.kr/t/fast-rua-3d-qwen3-8-27b/12779</link>
-      <description>핵심 요약 Fast-RUA GitHub 저장소 는 Qwen3.8-27B를 로봇 사용 에이전트로 사후 학습(Post-training)하는 SFT, 온라인 RL, 로컬 서빙, Franka 로봇 팔 연동 코드와 체크포인트 6종, SFT 데이터셋을 공개합니다. 3D 인식 도구가 공간 계산을 맡고, 모델은 턴마다 평균 100토큰 남짓의 짧은 계획과 Python 호출만 생성합니다.</description>
-      <pubDate>Thu, 10 Dec 2026 19:30:04 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/fast-rua-3d-qwen3-8-27b/12779">PyTorch Korea</source>
-      <guid isPermaLink="false">c3eb04271e2bf0058790a4422a2b836d</guid>
     </item>
   </channel>
 </rss>
