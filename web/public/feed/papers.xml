@@ -5,9 +5,72 @@
     <link>https://sukoji.github.io/teams-news/feed/papers.xml</link>
     <description>📄 Papers — AI research from Hugging Face Daily Papers</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:16:45 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:49:12 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation</title>
+      <link>https://huggingface.co/papers/2612.18237</link>
+      <description>SAFARI is a zero-shot ObjectNav framework that groups objects into functional regions and uses a VLM-guided policy with Region-Frontier Reasoning to mask unlikely frontiers and re…</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.18237">Hugging Face Papers</source>
+      <guid isPermaLink="false">774df79da4cbd1445bb33ab46049e49f</guid>
+    </item>
+    <item>
+      <title>VoxWM: A Self-Evolving Voxel World Model</title>
+      <link>https://huggingface.co/papers/2612.37697</link>
+      <description>VoxWM uses an explicit global voxel map as a shared state and independent neural operators for generation, evolution, and rendering to achieve persistent, editable, self-evolving…</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.37697">Hugging Face Papers</source>
+      <guid isPermaLink="false">945fd57124629b2673c542122b44a5de</guid>
+    </item>
+    <item>
+      <title>Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics</title>
+      <link>https://huggingface.co/papers/2612.25545</link>
+      <description>Language models have well-known scaling laws, popularized as "Chinchilla-optimal scaling": grow the model with the data, at about 20 tokens per parameter.</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.25545">Hugging Face Papers</source>
+      <guid isPermaLink="false">2ebce9b427d3f41e68ecf7ac5d5f6ff2</guid>
+    </item>
+    <item>
+      <title>ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels</title>
+      <link>https://huggingface.co/papers/2612.32866</link>
+      <description>Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p.</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.32866">Hugging Face Papers</source>
+      <guid isPermaLink="false">242e7c295dc706f9fb0209cb33e9ac72</guid>
+    </item>
+    <item>
+      <title>A Gated MLP Is a Mixture of Rank-1 Experts</title>
+      <link>https://huggingface.co/papers/2612.23584</link>
+      <description>A gated MLP is functionally equivalent to a mixture-of-experts layer with rank-1 experts and matching gating, and an MoE with gated-MLP experts can be computed by a single wide ga…</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.23584">Hugging Face Papers</source>
+      <guid isPermaLink="false">58db995c1da6892402686ae96aa5b84c</guid>
+    </item>
+    <item>
+      <title>Atlas: Persistent Spatial Memory for Map-Grounded World Generation</title>
+      <link>https://huggingface.co/papers/2612.35528</link>
+      <description>Atlas learns an implicit map-grounded world memory by jointly generating first-person views and top-down maps, enabling consistent revisits and dynamic updates in video world mode…</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.35528">Hugging Face Papers</source>
+      <guid isPermaLink="false">5905cd585f0e397ace9e537561d26ec5</guid>
+    </item>
+    <item>
+      <title>WAMology: What Matters in World Action Modeling</title>
+      <link>https://huggingface.co/papers/2612.29375</link>
+      <description>A large-scale study of world action models shows that future-conditioned action prediction, observation history, frozen vision-language features, and semantic video targets are ke…</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.29375">Hugging Face Papers</source>
+      <guid isPermaLink="false">134062a9b6b381bb831a9c260860171c</guid>
+    </item>
     <item>
       <title>WorkX: A Privacy-first and Cost-efficient AI Assistant</title>
       <link>https://huggingface.co/papers/2612.36899</link>
@@ -394,69 +457,6 @@
       <category>papers</category>
       <source url="https://huggingface.co/papers/2612.10888">Hugging Face Papers</source>
       <guid isPermaLink="false">240c7b85490ce092faaf44c35468a5ec</guid>
-    </item>
-    <item>
-      <title>Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards</title>
-      <link>https://huggingface.co/papers/2612.16076</link>
-      <description>Video question answering models often answer correctly without revealing where in the video the answer is supported, making predictions hard to verify.</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.16076">Hugging Face Papers</source>
-      <guid isPermaLink="false">fddbde238b5630958034586633abd4dc</guid>
-    </item>
-    <item>
-      <title>RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering</title>
-      <link>https://huggingface.co/papers/2612.35623</link>
-      <description>Game objects conventionally get their appearance from textures and materials that must be authored separately for every object.</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.35623">Hugging Face Papers</source>
-      <guid isPermaLink="false">cd294eca1db8543f3a534e54769e905b</guid>
-    </item>
-    <item>
-      <title>Contrastive Self-Distillation from User Feedback</title>
-      <link>https://huggingface.co/papers/2612.35151</link>
-      <description>A contrastive self-distillation method improves language models by using real user follow-ups and reference messages to cancel message-independent score shifts, without reward mod…</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.35151">Hugging Face Papers</source>
-      <guid isPermaLink="false">a3c3d1f56276407901a5737f1be1abe6</guid>
-    </item>
-    <item>
-      <title>Experience Prompting: In-context Adaptation to Object Physics in Video Models</title>
-      <link>https://huggingface.co/papers/2612.34022</link>
-      <description>A video generative model is adapted in context to object physics using reference videos, enabling physics-consistent generation and generalization to real-world and robotic scenar…</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.34022">Hugging Face Papers</source>
-      <guid isPermaLink="false">90c7cf45fec572cab911553e96545cf7</guid>
-    </item>
-    <item>
-      <title>The Cost of Sounding Different: Accent Bias in Audio Language Models</title>
-      <link>https://huggingface.co/papers/2612.35377</link>
-      <description>Audio language models show accent bias, assigning lower speech delivery scores to Chinese- and Nigerian-accented English speakers and scoring speech against an implicit American a…</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.35377">Hugging Face Papers</source>
-      <guid isPermaLink="false">37355f6734608194dfaac96feb28654c</guid>
-    </item>
-    <item>
-      <title>NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks</title>
-      <link>https://huggingface.co/papers/2612.31735</link>
-      <description>Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shel…</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.31735">Hugging Face Papers</source>
-      <guid isPermaLink="false">fb23a3e1bed1a1ebbb7e45ab245d225e</guid>
-    </item>
-    <item>
-      <title>HistoDelta: Forecasting Serial Histology by Learning Only What Changes</title>
-      <link>https://huggingface.co/papers/2612.31846</link>
-      <description>Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained.</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.31846">Hugging Face Papers</source>
-      <guid isPermaLink="false">4de3fcbb31c0725fe8be844145639191</guid>
     </item>
   </channel>
 </rss>
