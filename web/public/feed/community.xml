@@ -5,9 +5,27 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:08:40 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:16:45 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>맥북에서도 돌아가는 4B 디퓨전 LLM, 학습부터 서빙까지 (trida-stack)</title>
+      <link>https://discuss.pytorch.kr/t/4b-llm-trida-stack/12953</link>
+      <description>안녕하세요 멤버 여러분, 트릴리온랩스입니다. Qwen 기반 AR 모델을 디퓨전 LLM으로 바꿔 학습하고 서빙하는 trida-stack을 오픈소스로 공개했습니다. Repository trillion-labs/trida-stack GitHub - trillion-labs/trida-stack: One repo for turning an autoregressive LLM into a...</description>
+      <pubDate>Wed, 23 Dec 2026 15:52:33 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/4b-llm-trida-stack/12953">PyTorch Korea</source>
+      <guid isPermaLink="false">d01dd646d2a545b7393e47bbafdec66a</guid>
+    </item>
+    <item>
+      <title>PSIVal: Meta가 소개한 몇 달 단위 개인 에이전트 평가, 자사 최고 모델 통과율 27.6% (단, 평가 세트는 비공개)</title>
+      <link>https://discuss.pytorch.kr/t/psival-meta-27-6/12829</link>
+      <description>핵심 요약 Meta Superintelligence Labs(MSL)가 2026년 12월 11일 PSIVal 소개 글 에서 개인 에이전트 평가 PSIVal을 발표했습니다. 과제 하나가 아니라 몇 주에서 몇 달에 걸친 가상의 생활(시나리오)에서 에이전트가 사용자의 목표를 이루는지 평가합니다. 37개 시나리오에서 Meta의 Muse 모델 5종을 6개 설정으로 5번씩 돌렸습니다.</description>
+      <pubDate>Wed, 23 Dec 2026 15:30:29 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/psival-meta-27-6/12829">PyTorch Korea</source>
+      <guid isPermaLink="false">e8cad1c0b10e0c7e49615b187454a2da</guid>
+    </item>
     <item>
       <title>NVIDIA, Nemotron 3.5 Decision으로 코딩 에이전트가 더 작은 모델로 전환(Hand-off)하는 시점을 학습하여 비용을 절감한 사례 공유</title>
       <link>https://discuss.pytorch.kr/t/nvidia-nemotron-3-5-decision-hand-off/12904</link>
@@ -439,24 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/hwp-hwpx-rag-182/12839">PyTorch Korea</source>
       <guid isPermaLink="false">07c08859f222786427f08751b0a8687b</guid>
-    </item>
-    <item>
-      <title>Gavel-1: Grafana Labs가 공개한, AI 에이전트가 요청을 완수했는지 판정하는 결정 모델 (단, 27B는 클라우드 전용)</title>
-      <link>https://discuss.pytorch.kr/t/gavel-1-grafana-labs-ai-27b/12833</link>
-      <description>핵심 요약 Grafana Labs가 2026년 12월 10일 Gavel-1 소개 블로그 에서 AI 에이전트 세션을 읽고 에이전트가 사용자의 요청을 완수했는지를 실패, 부분, 통과 확률로 답하는 결정 모델 3종을 발표했습니다.</description>
-      <pubDate>Sun, 13 Dec 2026 10:00:44 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/gavel-1-grafana-labs-ai-27b/12833">PyTorch Korea</source>
-      <guid isPermaLink="false">cad18fa1b96fb44eca2baf8bb22cf276</guid>
-    </item>
-    <item>
-      <title>인간 뇌세포를 디지털뉴런으로 CPU 회로도에 배선하고, 지능 강화 학습에 도전하는 챌린지 공개</title>
-      <link>https://discuss.pytorch.kr/t/cpu/12840</link>
-      <description>인간 뇌세포의 전기생리 기록에서 출발한 CellOS NeuroCore의 기억·적응 실험과 Brain Challenge 신경세포는 앞서 받은 자극의 영향을 잠시 유지한다. 학습을 거친 신경회로에는 과거에 어떤 행동이 보상을 받았는지도 남는다. 지금 관찰한 행동이 직전 자극의 영향인지, 이전에 학습한 규칙을 적용한 결과인지 어떻게 구분할 수 있을까?</description>
-      <pubDate>Sun, 13 Dec 2026 14:44:05 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/cpu/12840">PyTorch Korea</source>
-      <guid isPermaLink="false">de0f1fd30967b4d44b449ac3a9bc63fb</guid>
     </item>
   </channel>
 </rss>
