@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:02:40 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:08:40 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>NVIDIA, Nemotron 3.5 Decision으로 코딩 에이전트가 더 작은 모델로 전환(Hand-off)하는 시점을 학습하여 비용을 절감한 사례 공유</title>
+      <link>https://discuss.pytorch.kr/t/nvidia-nemotron-3-5-decision-hand-off/12904</link>
+      <description>핵심 요약 NVIDIA가 Hugging Face 블로그 글 에서 8B 결정 모델 Nemotron 3.5 Decision의 LoRA 미세조정(Fine-tuning) 실험을 공개했습니다. 코딩 에이전트가 비싼 모델에서 저렴한 모델로 작업을 넘길 시점을 이 모델이 판단합니다. Terminal-Bench 2.1에서는 해결 과제 수를 비슷하게 유지하면서 코딩 모델 API 비용을 44.2% 줄였습니다.</description>
+      <pubDate>Wed, 23 Dec 2026 11:30:00 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/nvidia-nemotron-3-5-decision-hand-off/12904">PyTorch Korea</source>
+      <guid isPermaLink="false">b8bcdd00f0a9d236b2db2459acb95b84</guid>
+    </item>
     <item>
       <title>Fish Audio, 전사 없이 통화 음성을 듣는 보이스 에이전트 모델 Realtime1-Mini와 턴 감지 모델 ATD 공개</title>
       <link>https://discuss.pytorch.kr/t/fish-audio-realtime1-mini-atd/12919</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/cpu/12840">PyTorch Korea</source>
       <guid isPermaLink="false">de0f1fd30967b4d44b449ac3a9bc63fb</guid>
-    </item>
-    <item>
-      <title>OpenAI, 오디오와 동영상을 직접 이해하고 최대 24시간 작업하는 GPT-6.3 Astra 출시</title>
-      <link>https://discuss.pytorch.kr/t/openai-24-gpt-6-3-astra/12834</link>
-      <description>핵심 요약 OpenAI가 새로운 플래그십 모델인 GPT-6.3 Astra를 출시 ChatGPT와 Codex에서는 Plus, Pro, Business, Edu, Enterprise 사용자에게 순차 제공되고, API 모델 ID는 gpt-6.3-astra 이며 요금은 GPT-6.2 Astra와 같습니다(100만 토큰당 입력 $8, 출력 $40).</description>
-      <pubDate>Sat, 12 Dec 2026 18:00:22 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/openai-24-gpt-6-3-astra/12834">PyTorch Korea</source>
-      <guid isPermaLink="false">99d36e180ef8fbb1d7188e7ac2f327ab</guid>
     </item>
   </channel>
 </rss>
