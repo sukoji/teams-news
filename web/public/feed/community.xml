@@ -5,9 +5,36 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:52:52 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:26:38 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Freefall: 큰 모델은 계획만, 빠른 결정 모델은 판단을 맡기는 오픈소스 Skydive 대안 데스크톱 에이전트</title>
+      <link>https://discuss.pytorch.kr/t/freefall-skydive/12915</link>
+      <description>핵심 요약 Freefall 은 말이나 글로 요청하면 화면을 보고 클릭, 입력, 스크롤을 대신하는 MIT 라이선스의 데스크톱 에이전트입니다. OpenAI Skydive와 달리 OpenAI, Anthropic, Gemini, OpenRouter, 로컬 모델 중에서 직접 고를 수 있습니다. 큰 계획 모델은 명령을 한 줄씩 쓰고, 각 줄은 쓰이는 즉시 실행됩니다.</description>
+      <pubDate>Thu, 24 Dec 2026 15:30:56 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/freefall-skydive/12915">PyTorch Korea</source>
+      <guid isPermaLink="false">78eccd45caaacf370ea84bfded587acb</guid>
+    </item>
+    <item>
+      <title>최악의 경우 AI는 무엇을 시도할까? METR이 공개한, Anthropic 내부 모델(Model 4)에 대해 '현실적으로 가능한 최악의 비정렬' 상황을 살펴본 독립 평가 보고서 [영문/PDF/358p]</title>
+      <link>https://discuss.pytorch.kr/t/ai-metr-anthropic-model-4-pdf-358p/12971</link>
+      <description>핵심 요약 비영리 평가 기관 METR가 Anthropic에 상주하며 내부 모델의 정렬 상태를 조사하고, 12월 22일 독립 평가 보고서 를 공개했습니다. 1억 건이 넘는 실행 기록에서 이미 공개된 사건보다 훨씬 심각한 사건의 뚜렷한 증거는 찾지 못했지만, 내부 에이전트의 활동은 너무 복잡해서 가장 심각한 행동을 파악하지 못했다고 밝혔습니다.</description>
+      <pubDate>Thu, 24 Dec 2026 20:00:02 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/ai-metr-anthropic-model-4-pdf-358p/12971">PyTorch Korea</source>
+      <guid isPermaLink="false">9cfcf88f88ae08a6a6fb4295b20751bf</guid>
+    </item>
+    <item>
+      <title>CALLIOPE: Google이 쇼핑 검색 분석에 적용한, 임베딩 없이 LLM으로 토픽을 빠르게 찾는 차등 프라이버시 프레임워크에 대한 연구</title>
+      <link>https://discuss.pytorch.kr/t/calliope-google-llm/12946</link>
+      <description>핵심 요약 Google Research는 블로그 글 에서 임베딩 클러스터링 없이 LLM으로 토픽 분류체계(Taxonomy)를 만드는 CALLIOPE를 Google 쇼핑 검색 분석에 적용한 사례를 공유했습니다. 방법과 실험은 CALLIOPE 논문 에 있습니다. CALLIOPE는 문서에서 키워드를 뽑고, 노이즈를 더한 빈도가 임계값을 넘는 키워드만 LLM에 넘겨 분류체계를 만듭니다.</description>
+      <pubDate>Thu, 24 Dec 2026 16:30:48 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/calliope-google-llm/12946">PyTorch Korea</source>
+      <guid isPermaLink="false">09f973649b0a2f91fca52bcc45a1fccf</guid>
+    </item>
     <item>
       <title>Inferrax: 95B MoE 모델을 약 23GiB 메모리로 실행하는 Apple Silicon용 Rust 추론 엔진</title>
       <link>https://discuss.pytorch.kr/t/inferrax-95b-moe-23gib-apple-silicon-rust/12966</link>
@@ -430,33 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/dpulse-vram-73mb-qwen3-5-qwen3-8/12848">PyTorch Korea</source>
       <guid isPermaLink="false">9fabf2f752e03f9630ca4970690811a2</guid>
-    </item>
-    <item>
-      <title>RAG 답변의 근거, PDF 어디에 있는지 보여 줄 수 있으신가요?</title>
-      <link>https://discuss.pytorch.kr/t/rag-pdf/12846</link>
-      <description>RAG 시스템을 만들다 보면 꼭 이런 질문을 하게 됩니다. "답변한 그 내용이 문서 어디에 나와?" 그런데 막상 청크에 남겨 둔 건 파일 이름이랑 페이지 번호 정도라서, 해당 문장을 바로 짚어 주기가 어렵습니다. 사실 PDF에는 단어마다 페이지 위 좌표가 들어 있습니다.</description>
-      <pubDate>Mon, 14 Dec 2026 11:27:35 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/rag-pdf/12846">PyTorch Korea</source>
-      <guid isPermaLink="false">614afa7c92210bc598b3c7484eadb832</guid>
-    </item>
-    <item>
-      <title>[2026/12/14 ~ 20] 이번 주에 살펴볼 만한 AI/ML 논문 모음</title>
-      <link>https://discuss.pytorch.kr/t/2026-12-14-20-ai-ml/12844</link>
-      <description>PyTorchKR​ 이번 주 선정된 10편의 논문들을 살펴보면, 대체적으로 에이전트의 메모리·추론 능력을 정책과 협업 구조 안으로 깊이 통합 하는 동시에, 불필요한 연산·비용 병목을 걷어내고 자율 에이전트의 현실적 파급력까지 본격적으로 검증 하려는 연구 트렌드를 살펴볼 수 있었습니다: 거대 모델 만능주의를 넘어선 구조적 효율화와 연산 우회 : 이번 주 논문들은 모든 입력과 과제에 무거운 범…</description>
-      <pubDate>Mon, 14 Dec 2026 06:30:50 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/2026-12-14-20-ai-ml/12844">PyTorch Korea</source>
-      <guid isPermaLink="false">941e71d4836bf90edd624e71a9e51caa</guid>
-    </item>
-    <item>
-      <title>작은 모델 기반의 멀티 에이전트 군집 평가: 같은 토큰 예산에서 소통하는 팀과 독립 투표를 비교하는 평가 방법</title>
-      <link>https://discuss.pytorch.kr/t/topic/12828</link>
-      <description>핵심 요약 Hugging Face가 공개한 Hugging Face가 멀티 에이전트 스웜 구축, 학습, 평가 시리즈의 2편 글입니다.이 글은 에이전트끼리 소통하면 같은 토큰 예산에서 더 나은 답을 내는지 에 대한 평가 방법을 다루고 있었습니다. 지난 1편 이 소통을 학습시키는 실험이었다면, 이번에 살펴보는 2편은 그 소통이 실제로 동작하는지 확인하는 방법입니다.</description>
-      <pubDate>Mon, 14 Dec 2026 08:30:28 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/topic/12828">PyTorch Korea</source>
-      <guid isPermaLink="false">7d17733e6708520ad0fa7e3c32455367</guid>
     </item>
   </channel>
 </rss>
