@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T12:02:40.092298+09:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T12:00:22.194236+09:00",
   "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
   "item_count": 7,
   "sections": [
@@ -10,59 +10,56 @@
       "title": "📄 Papers",
       "items": [
         {
-          "id": "dd9d09adc6c7cc4dec55c324cc74bc08",
+          "id": "537798f4de8cc1e2a9758241f0a2c806",
           "index": 1,
-          "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-          "title_ko": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-          "summary": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines.",
-          "summary_ko": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines.",
-          "url": "https://huggingface.co/papers/2612.33656",
+          "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+          "title_ko": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+          "summary": "WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding while preserving moderate task performan…",
+          "summary_ko": "WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding…",
+          "url": "https://huggingface.co/papers/2612.36899",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-22T09:00:00+09:00",
-          "popularity": 179,
-          "upvotes": 76,
-          "score": 29.58,
-          "importance_score": 15.58,
-          "matched_keywords": [
-            "ai",
-            "llm",
-            "embedding",
-            "benchmark",
-            "dataset"
-          ],
-          "engagement": {
-            "label": "Upvotes",
-            "value": 76
-          }
-        },
-        {
-          "id": "f577aecdc9728abedfc5187bf5d3ca1e",
-          "index": 2,
-          "title": "Intellect-4",
-          "title_ko": "Intellect-4",
-          "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure.",
-          "summary_ko": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastruct…",
-          "url": "https://huggingface.co/papers/2612.35428",
-          "source": "Hugging Face Papers",
-          "section": "📄 Papers",
-          "section_id": "papers",
-          "published_at": "2026-12-22T09:00:00+09:00",
-          "popularity": 73,
-          "upvotes": 29,
-          "score": 26.91,
-          "importance_score": 12.91,
+          "published_at": "2026-12-23T09:00:00+09:00",
+          "popularity": 293,
+          "upvotes": 97,
+          "score": 27.05,
+          "importance_score": 17.05,
           "matched_keywords": [
             "ai",
             "agent",
-            "reinforcement learning",
-            "training",
-            "open-weight"
+            "inference"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 29
+            "value": 97
+          }
+        },
+        {
+          "id": "124d9b0bf3c99cc778a819cdbc184c9a",
+          "index": 2,
+          "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+          "title_ko": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+          "summary": "A new benchmark evaluates LLM-generated analog circuit layouts beyond basic verification, showing that most passing layouts still degrade under physical stress tests, while concise guidelines reduce these losses more ef…",
+          "summary_ko": "A new benchmark evaluates LLM-generated analog circuit layouts beyond basic verification, showing that most passing layouts still degrade under physical stress tests, while concis…",
+          "url": "https://huggingface.co/papers/2612.35410",
+          "source": "Hugging Face Papers",
+          "section": "📄 Papers",
+          "section_id": "papers",
+          "published_at": "2026-12-23T09:00:00+09:00",
+          "popularity": 129,
+          "upvotes": 35,
+          "score": 26.6,
+          "importance_score": 14.6,
+          "matched_keywords": [
+            "ai",
+            "llm",
+            "agent",
+            "benchmark"
+          ],
+          "engagement": {
+            "label": "Upvotes",
+            "value": 35
           }
         }
       ]
@@ -72,46 +69,44 @@
       "title": "📰 News",
       "items": [
         {
-          "id": "0e48c8d0dca475682576b2ada481277a",
+          "id": "d048b7219c85a06227da37d4c742cea6",
           "index": 3,
-          "title": "앤트로픽 급등에…미래에셋 글로벌LLM ETF, 상장 한 달 수익률 32.74%",
+          "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조 쏜다…미국 HYAICO와 별개",
           "title_ko": null,
-          "summary": "미래에셋자산운용의 'TIGER 글로벌LLM액티브 ETF'가 글로벌 인공지능(AI) 기업 앤트로픽의 주가 상승에 힘입어 상장 한 달 만에 30%가 넘는 수익률을 기록했다. 23일 미래에셋자산운용에 따르면 지난달 24일 상장한 이 상장지수펀드(ETF)는 22일 종가 기준 상장 이후 21거래일간 32.74%의 수익률을 기록했다. 같은 기간 비교지수 수익률을 3.53%포인트(P) 웃돌았다.",
+          "summary": "SK하이닉스가 내년에 AI·반도체 펀드를 통해 최대 100억달러(약 13조4000억원)를 투자한다. 메모리 호황으로 쌓인 현금을 외부 펀드에 맡겨 AI 산업 성장의 과실을 투자 수익으로 거두겠다는 구상이다.SK하이닉스는 지난 23일 이사회를 열어 \\'AI·반도체 펀드 출자\\'를 결정했다고 24일 \\'투자판단 관련 주요경영사항\\'으로 공시했다.",
           "summary_ko": null,
-          "url": "https://www.etnews.com/20261223000141",
-          "source": "전자신문 IT",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218826",
+          "source": "AI Times",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-23T10:04:19+09:00",
-          "popularity": 92,
+          "published_at": "2026-12-24T11:23:05+09:00",
+          "popularity": 100,
           "upvotes": 0,
-          "score": 21.79,
-          "importance_score": 18.38,
+          "score": 19.87,
+          "importance_score": 19.74,
           "matched_keywords": [
-            "ai",
-            "llm"
+            "ai"
           ],
           "engagement": null
         },
         {
-          "id": "b90470056d6d05cadb9ccaa62d7e03a9",
+          "id": "424a484b3db860250449a213d7be92e7",
           "index": 4,
-          "title": "아임웹, 오픈AI ‘닷츠’ 협력사 참여…\"에이전틱 커머스 지원 확대\"",
+          "title": "티엑스알로보틱스, 내년 AI 피킹 로봇 출시…고부가 사업 확대",
           "title_ko": null,
-          "summary": "[지디넷코리아]아임웹이 오픈AI의 챗GPT AI 에이전트 '닷츠)' 협력사로 참여한다.",
+          "summary": "[지디넷코리아]티엑스알로보틱스가 내년 인공지능(AI) 기반 랜덤 피스피킹 로봇을 출시하는 것으로 확인됐다.",
           "summary_ko": null,
-          "url": "https://zdnet.co.kr/view/?no=20261223112353",
+          "url": "https://zdnet.co.kr/view/?no=20261224105940",
           "source": "ZDNet Korea",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-23T11:23:53+09:00",
+          "published_at": "2026-12-24T11:11:13+09:00",
           "popularity": 98,
           "upvotes": 0,
-          "score": 22.67,
-          "importance_score": 19.53,
+          "score": 19.63,
+          "importance_score": 19.46,
           "matched_keywords": [
-            "ai",
-            "gpt"
+            "ai"
           ],
           "engagement": null
         }
@@ -132,11 +127,11 @@
           "source": "GitHub Trending",
           "section": "🔥 Trending",
           "section_id": "trending",
-          "published_at": "2026-12-23T10:04:39+09:00",
-          "popularity": 1735,
-          "upvotes": 1735,
-          "score": 40.09,
-          "importance_score": 33.68,
+          "published_at": "2026-12-24T08:32:57+09:00",
+          "popularity": 1775,
+          "upvotes": 1775,
+          "score": 39.78,
+          "importance_score": 33.06,
           "matched_keywords": [
             "ai",
             "mcp",
@@ -144,7 +139,7 @@
           ],
           "engagement": {
             "label": "Stars",
-            "value": 1735
+            "value": 1775
           }
         },
         {
@@ -159,10 +154,10 @@
           "section": "🔥 Trending",
           "section_id": "trending",
           "published_at": "2026-12-19T07:24:23+09:00",
-          "popularity": 114,
-          "upvotes": 114,
-          "score": 33.61,
-          "importance_score": 16.61,
+          "popularity": 115,
+          "upvotes": 115,
+          "score": 33.64,
+          "importance_score": 16.64,
           "matched_keywords": [
             "ai",
             "agent",
@@ -172,7 +167,7 @@
           ],
           "engagement": {
             "label": "Stars",
-            "value": 114
+            "value": 115
           }
         }
       ]
@@ -182,26 +177,25 @@
       "title": "💬 Community",
       "items": [
         {
-          "id": "4295b257607abae9d051849607045eb3",
+          "id": "0902ddcb4384d1e83abc0bfdb1fd2899",
           "index": 7,
-          "title": "PaperDraw: 여러 AI 에이전트가 그린 논문 그림 시안 중 저자가 고른 것을 다듬어 LaTeX 원고에 넣는 도구",
+          "title": "Security Oversight Agent: 코딩 에이전트의 행동을 실행 전에 심사하는 Google DeepMind의 연구",
           "title_ko": null,
-          "summary": "핵심 요약 PaperDraw 는 Claude Code나 Codex 같은 코딩 에이전트가 LaTeX 논문의 Figure 1, 실험 그림, 실험 표, 부록의 그림과 표를 만들도록 짜 놓은 작업 틀입니다. Figure 1은 아티스트 역할의 모델 호출 4개가 서로의 작업을 보지 않고 각자 그립니다. 그중 어느 시안을 다듬을지는 논문 저자가 눈으로 보고 고릅니다.",
+          "summary": "핵심 요약 Google DeepMind가 코딩 에이전트용 보안 감독 에이전트 논문 과 이에 대한 블로그 글 을 공개했습니다. 에이전트의 도구 호출을 실행 전에 심사해 허용 / 확인 요청 / 차단 중 하나로 판정하는 런타임 모니터입니다. 최종 판정은 코드가 내리고, LLM은 규칙으로 정할 수 없는 좁은 범위의 판단만 맡습니다.",
           "summary_ko": null,
-          "url": "https://discuss.pytorch.kr/t/paperdraw-ai-latex/12902",
+          "url": "https://discuss.pytorch.kr/t/security-oversight-agent-google-deepmind/12948",
           "source": "PyTorch Korea",
           "section": "💬 Community",
           "section_id": "community",
-          "published_at": "2026-12-22T19:00:24+09:00",
-          "popularity": 98,
+          "published_at": "2026-12-24T08:30:35+09:00",
+          "popularity": 99,
           "upvotes": 0,
-          "score": 25.25,
-          "importance_score": 12.7,
+          "score": 25.17,
+          "importance_score": 18.44,
           "matched_keywords": [
-            "ai",
-            "claude",
-            "paper",
-            "모델"
+            "llm",
+            "agent",
+            "연구"
           ],
           "engagement": null
         }
@@ -210,102 +204,97 @@
   ],
   "items": [
     {
-      "id": "dd9d09adc6c7cc4dec55c324cc74bc08",
+      "id": "537798f4de8cc1e2a9758241f0a2c806",
       "index": 1,
-      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-      "title_ko": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-      "summary": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines.",
-      "summary_ko": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines.",
-      "url": "https://huggingface.co/papers/2612.33656",
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "title_ko": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "summary": "WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding while preserving moderate task performan…",
+      "summary_ko": "WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding…",
+      "url": "https://huggingface.co/papers/2612.36899",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-22T09:00:00+09:00",
-      "popularity": 179,
-      "upvotes": 76,
-      "score": 29.58,
-      "importance_score": 15.58,
-      "matched_keywords": [
-        "ai",
-        "llm",
-        "embedding",
-        "benchmark",
-        "dataset"
-      ],
-      "engagement": {
-        "label": "Upvotes",
-        "value": 76
-      }
-    },
-    {
-      "id": "f577aecdc9728abedfc5187bf5d3ca1e",
-      "index": 2,
-      "title": "Intellect-4",
-      "title_ko": "Intellect-4",
-      "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure.",
-      "summary_ko": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastruct…",
-      "url": "https://huggingface.co/papers/2612.35428",
-      "source": "Hugging Face Papers",
-      "section": "📄 Papers",
-      "section_id": "papers",
-      "published_at": "2026-12-22T09:00:00+09:00",
-      "popularity": 73,
-      "upvotes": 29,
-      "score": 26.91,
-      "importance_score": 12.91,
+      "published_at": "2026-12-23T09:00:00+09:00",
+      "popularity": 293,
+      "upvotes": 97,
+      "score": 27.05,
+      "importance_score": 17.05,
       "matched_keywords": [
         "ai",
         "agent",
-        "reinforcement learning",
-        "training",
-        "open-weight"
+        "inference"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 29
+        "value": 97
       }
     },
     {
-      "id": "0e48c8d0dca475682576b2ada481277a",
-      "index": 3,
-      "title": "앤트로픽 급등에…미래에셋 글로벌LLM ETF, 상장 한 달 수익률 32.74%",
-      "title_ko": null,
-      "summary": "미래에셋자산운용의 'TIGER 글로벌LLM액티브 ETF'가 글로벌 인공지능(AI) 기업 앤트로픽의 주가 상승에 힘입어 상장 한 달 만에 30%가 넘는 수익률을 기록했다. 23일 미래에셋자산운용에 따르면 지난달 24일 상장한 이 상장지수펀드(ETF)는 22일 종가 기준 상장 이후 21거래일간 32.74%의 수익률을 기록했다. 같은 기간 비교지수 수익률을 3.53%포인트(P) 웃돌았다.",
-      "summary_ko": null,
-      "url": "https://www.etnews.com/20261223000141",
-      "source": "전자신문 IT",
-      "section": "📰 News",
-      "section_id": "news",
-      "published_at": "2026-12-23T10:04:19+09:00",
-      "popularity": 92,
-      "upvotes": 0,
-      "score": 21.79,
-      "importance_score": 18.38,
+      "id": "124d9b0bf3c99cc778a819cdbc184c9a",
+      "index": 2,
+      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+      "title_ko": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+      "summary": "A new benchmark evaluates LLM-generated analog circuit layouts beyond basic verification, showing that most passing layouts still degrade under physical stress tests, while concise guidelines reduce these losses more ef…",
+      "summary_ko": "A new benchmark evaluates LLM-generated analog circuit layouts beyond basic verification, showing that most passing layouts still degrade under physical stress tests, while concis…",
+      "url": "https://huggingface.co/papers/2612.35410",
+      "source": "Hugging Face Papers",
+      "section": "📄 Papers",
+      "section_id": "papers",
+      "published_at": "2026-12-23T09:00:00+09:00",
+      "popularity": 129,
+      "upvotes": 35,
+      "score": 26.6,
+      "importance_score": 14.6,
       "matched_keywords": [
         "ai",
-        "llm"
+        "llm",
+        "agent",
+        "benchmark"
+      ],
+      "engagement": {
+        "label": "Upvotes",
+        "value": 35
+      }
+    },
+    {
+      "id": "d048b7219c85a06227da37d4c742cea6",
+      "index": 3,
+      "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조 쏜다…미국 HYAICO와 별개",
+      "title_ko": null,
+      "summary": "SK하이닉스가 내년에 AI·반도체 펀드를 통해 최대 100억달러(약 13조4000억원)를 투자한다. 메모리 호황으로 쌓인 현금을 외부 펀드에 맡겨 AI 산업 성장의 과실을 투자 수익으로 거두겠다는 구상이다.SK하이닉스는 지난 23일 이사회를 열어 \\'AI·반도체 펀드 출자\\'를 결정했다고 24일 \\'투자판단 관련 주요경영사항\\'으로 공시했다.",
+      "summary_ko": null,
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218826",
+      "source": "AI Times",
+      "section": "📰 News",
+      "section_id": "news",
+      "published_at": "2026-12-24T11:23:05+09:00",
+      "popularity": 100,
+      "upvotes": 0,
+      "score": 19.87,
+      "importance_score": 19.74,
+      "matched_keywords": [
+        "ai"
       ],
       "engagement": null
     },
     {
-      "id": "b90470056d6d05cadb9ccaa62d7e03a9",
+      "id": "424a484b3db860250449a213d7be92e7",
       "index": 4,
-      "title": "아임웹, 오픈AI ‘닷츠’ 협력사 참여…\"에이전틱 커머스 지원 확대\"",
+      "title": "티엑스알로보틱스, 내년 AI 피킹 로봇 출시…고부가 사업 확대",
       "title_ko": null,
-      "summary": "[지디넷코리아]아임웹이 오픈AI의 챗GPT AI 에이전트 '닷츠)' 협력사로 참여한다.",
+      "summary": "[지디넷코리아]티엑스알로보틱스가 내년 인공지능(AI) 기반 랜덤 피스피킹 로봇을 출시하는 것으로 확인됐다.",
       "summary_ko": null,
-      "url": "https://zdnet.co.kr/view/?no=20261223112353",
+      "url": "https://zdnet.co.kr/view/?no=20261224105940",
       "source": "ZDNet Korea",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-23T11:23:53+09:00",
+      "published_at": "2026-12-24T11:11:13+09:00",
       "popularity": 98,
       "upvotes": 0,
-      "score": 22.67,
-      "importance_score": 19.53,
+      "score": 19.63,
+      "importance_score": 19.46,
       "matched_keywords": [
-        "ai",
-        "gpt"
+        "ai"
       ],
       "engagement": null
     },
@@ -320,11 +309,11 @@
       "source": "GitHub Trending",
       "section": "🔥 Trending",
       "section_id": "trending",
-      "published_at": "2026-12-23T10:04:39+09:00",
-      "popularity": 1735,
-      "upvotes": 1735,
-      "score": 40.09,
-      "importance_score": 33.68,
+      "published_at": "2026-12-24T08:32:57+09:00",
+      "popularity": 1775,
+      "upvotes": 1775,
+      "score": 39.78,
+      "importance_score": 33.06,
       "matched_keywords": [
         "ai",
         "mcp",
@@ -332,7 +321,7 @@
       ],
       "engagement": {
         "label": "Stars",
-        "value": 1735
+        "value": 1775
       }
     },
     {
@@ -347,10 +336,10 @@
       "section": "🔥 Trending",
       "section_id": "trending",
       "published_at": "2026-12-19T07:24:23+09:00",
-      "popularity": 114,
-      "upvotes": 114,
-      "score": 33.61,
-      "importance_score": 16.61,
+      "popularity": 115,
+      "upvotes": 115,
+      "score": 33.64,
+      "importance_score": 16.64,
       "matched_keywords": [
         "ai",
         "agent",
@@ -360,30 +349,29 @@
       ],
       "engagement": {
         "label": "Stars",
-        "value": 114
+        "value": 115
       }
     },
     {
-      "id": "4295b257607abae9d051849607045eb3",
+      "id": "0902ddcb4384d1e83abc0bfdb1fd2899",
       "index": 7,
-      "title": "PaperDraw: 여러 AI 에이전트가 그린 논문 그림 시안 중 저자가 고른 것을 다듬어 LaTeX 원고에 넣는 도구",
+      "title": "Security Oversight Agent: 코딩 에이전트의 행동을 실행 전에 심사하는 Google DeepMind의 연구",
       "title_ko": null,
-      "summary": "핵심 요약 PaperDraw 는 Claude Code나 Codex 같은 코딩 에이전트가 LaTeX 논문의 Figure 1, 실험 그림, 실험 표, 부록의 그림과 표를 만들도록 짜 놓은 작업 틀입니다. Figure 1은 아티스트 역할의 모델 호출 4개가 서로의 작업을 보지 않고 각자 그립니다. 그중 어느 시안을 다듬을지는 논문 저자가 눈으로 보고 고릅니다.",
+      "summary": "핵심 요약 Google DeepMind가 코딩 에이전트용 보안 감독 에이전트 논문 과 이에 대한 블로그 글 을 공개했습니다. 에이전트의 도구 호출을 실행 전에 심사해 허용 / 확인 요청 / 차단 중 하나로 판정하는 런타임 모니터입니다. 최종 판정은 코드가 내리고, LLM은 규칙으로 정할 수 없는 좁은 범위의 판단만 맡습니다.",
       "summary_ko": null,
-      "url": "https://discuss.pytorch.kr/t/paperdraw-ai-latex/12902",
+      "url": "https://discuss.pytorch.kr/t/security-oversight-agent-google-deepmind/12948",
       "source": "PyTorch Korea",
       "section": "💬 Community",
       "section_id": "community",
-      "published_at": "2026-12-22T19:00:24+09:00",
-      "popularity": 98,
+      "published_at": "2026-12-24T08:30:35+09:00",
+      "popularity": 99,
       "upvotes": 0,
-      "score": 25.25,
-      "importance_score": 12.7,
+      "score": 25.17,
+      "importance_score": 18.44,
       "matched_keywords": [
-        "ai",
-        "claude",
-        "paper",
-        "모델"
+        "llm",
+        "agent",
+        "연구"
       ],
       "engagement": null
     }
