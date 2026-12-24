@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/papers.xml</link>
     <description>📄 Papers — AI research from Hugging Face Daily Papers</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 04:50:19 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:58:48 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness</title>
+      <link>https://huggingface.co/papers/2612.39594</link>
+      <description>Balancing the train-to-rollout node ratio in disaggregated asynchronous reinforcement learning improves throughput and stability, and maximum weight staleness should be tuned only…</description>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.39594">Hugging Face Papers</source>
+      <guid isPermaLink="false">12315b277cfbff661cd76d47c1026b5d</guid>
+    </item>
     <item>
       <title>Polyphase Looped Language Models</title>
       <link>https://huggingface.co/papers/2612.39608</link>
@@ -448,15 +457,6 @@
       <category>papers</category>
       <source url="https://huggingface.co/papers/2612.32866">Hugging Face Papers</source>
       <guid isPermaLink="false">242e7c295dc706f9fb0209cb33e9ac72</guid>
-    </item>
-    <item>
-      <title>A Gated MLP Is a Mixture of Rank-1 Experts</title>
-      <link>https://huggingface.co/papers/2612.23584</link>
-      <description>A gated MLP is functionally equivalent to a mixture-of-experts layer with rank-1 experts and matching gating, and an MoE with gated-MLP experts can be computed by a single wide ga…</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.23584">Hugging Face Papers</source>
-      <guid isPermaLink="false">58db995c1da6892402686ae96aa5b84c</guid>
     </item>
   </channel>
 </rss>
