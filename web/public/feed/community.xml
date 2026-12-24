@@ -5,9 +5,27 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:00:22 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:52:52 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Inferrax: 95B MoE 모델을 약 23GiB 메모리로 실행하는 Apple Silicon용 Rust 추론 엔진</title>
+      <link>https://discuss.pytorch.kr/t/inferrax-95b-moe-23gib-apple-silicon-rust/12966</link>
+      <description>핵심 요약 Inferrax 는 Rust와 Metal 4.1로 작성한 Apple Silicon 전용 LLM 추론 엔진 겸 OpenAI/Anthropic 호환 서버입니다. Python이나 MLX 런타임(Runtime), llama.cpp 없이 MLX SafeTensors 체크포인트를 바로 읽습니다. MoE 모델에서 선택된 전문가(expert)만 저장장치에서 읽어 크기가 정해진 GPU 캐시에 둡…</description>
+      <pubDate>Thu, 24 Dec 2026 14:00:26 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/inferrax-95b-moe-23gib-apple-silicon-rust/12966">PyTorch Korea</source>
+      <guid isPermaLink="false">ef12e8dd432fc1450763ed9756efc48a</guid>
+    </item>
+    <item>
+      <title>LFM3-DFlash2: Liquid AI가 공개한, 노트북과 스마트폰에서 LFM3를 최대 4.5배 가속하는 초안 모델(Drafter)</title>
+      <link>https://discuss.pytorch.kr/t/lfm3-dflash2-liquid-ai-lfm3-4-5-drafter/12947</link>
+      <description>핵심 요약 LFM3-DFlash2 는 Liquid AI가 2026년 12월 21일에 공개한 추측 디코딩(Speculative Decoding)용 초안 모델(Drafter)입니다. 텍스트 모델 LFM3-1.7B용과 비전-언어 모델 LFM3-VL-2B용 2종이 있고, 4비트로 양자화한 LFM3를 노트북과 스마트폰에서 빠르게 실행하는 데 맞춰져 있습니다.</description>
+      <pubDate>Thu, 24 Dec 2026 11:30:33 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/lfm3-dflash2-liquid-ai-lfm3-4-5-drafter/12947">PyTorch Korea</source>
+      <guid isPermaLink="false">b0fbe2c9dd531ba1d5c10d23a9293c8d</guid>
+    </item>
     <item>
       <title>Security Oversight Agent: 코딩 에이전트의 행동을 실행 전에 심사하는 Google DeepMind의 연구</title>
       <link>https://discuss.pytorch.kr/t/security-oversight-agent-google-deepmind/12948</link>
@@ -439,24 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/topic/12828">PyTorch Korea</source>
       <guid isPermaLink="false">7d17733e6708520ad0fa7e3c32455367</guid>
-    </item>
-    <item>
-      <title>HWP · HWPX를 마크다운으로: RAG 전처리에서 틀리는 네 군데와 29,915개 변환 측정</title>
-      <link>https://discuss.pytorch.kr/t/hwp-hwpx-rag-29-915/12839</link>
-      <description>직접 만든 서비스 이야기라 먼저 밝힙니다. 부산에서 한글 문서를 AI가 읽는 데이터로 변환하는 「리다」를 만들고 있습니다. 소개 국내 공공 · 기업 문서로 RAG를 만들면 HWP · HWPX를 피하기 어렵습니다.</description>
-      <pubDate>Sun, 13 Dec 2026 14:12:36 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/hwp-hwpx-rag-29-915/12839">PyTorch Korea</source>
-      <guid isPermaLink="false">de1708bba4a11c4490f8e5b8ff1bb8f3</guid>
-    </item>
-    <item>
-      <title>EBR(Energy-Based Reasoners): 에너지 경사 하강으로 추론하는 루프 모델에 대한 연구</title>
-      <link>https://discuss.pytorch.kr/t/ebr-energy-based-reasoners/12716</link>
-      <description>핵심 요약 Energy-Based Reasoners 논문 은 루프 추론 모델의 새 구조인 EBR(Energy-Based Reasoner) 을 제안합니다. EBR은 잠재 상태를 갱신하는 규칙을 직접 학습하지 않고, 잠재 상태에 점수를 매기는 스칼라 에너지 함수를 학습한 뒤 그 경사 하강을 반복 갱신으로 씁니다. 같은 에너지가 개선 방향, 멈출 시점, 여러 후보 중 선택을 함께 맡습니다.</description>
-      <pubDate>Sun, 13 Dec 2026 10:30:09 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/ebr-energy-based-reasoners/12716">PyTorch Korea</source>
-      <guid isPermaLink="false">3b17b8ec3674868b465db7821bbfa081</guid>
     </item>
   </channel>
 </rss>
