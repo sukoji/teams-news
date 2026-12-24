@@ -5,9 +5,45 @@
     <link>https://sukoji.github.io/teams-news/feed/papers.xml</link>
     <description>📄 Papers — AI research from Hugging Face Daily Papers</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 22:26:38 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:50:19 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Polyphase Looped Language Models</title>
+      <link>https://huggingface.co/papers/2612.39608</link>
+      <description>Polyphase looped language models estimate a distribution over latent states by computing multiple neighboring states in one forward pass, improving validation loss, benchmark accu…</description>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.39608">Hugging Face Papers</source>
+      <guid isPermaLink="false">ca3bcf8900f3877279639066b26604ec</guid>
+    </item>
+    <item>
+      <title>Neural Cellular Automata for Combinatorial Optimization</title>
+      <link>https://huggingface.co/papers/2612.37874</link>
+      <description>A neural cellular automaton with a shared local neural rule trained via multi-step rollouts matches or exceeds traditional and neural solvers on graph combinatorial optimization a…</description>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.37874">Hugging Face Papers</source>
+      <guid isPermaLink="false">a6ca7660b903d54b81cf8ce7e8fccc93</guid>
+    </item>
+    <item>
+      <title>OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild</title>
+      <link>https://huggingface.co/papers/2612.35372</link>
+      <description>OmniSpeak jointly localizes visible speakers and predicts speaking activity directly from full-frame video using audio-visual synchronization pretraining and a query-based decoder…</description>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.35372">Hugging Face Papers</source>
+      <guid isPermaLink="false">9cce159cfddfa993bc14c3caa629a86a</guid>
+    </item>
+    <item>
+      <title>What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026</title>
+      <link>https://huggingface.co/papers/2612.28568</link>
+      <description>Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer.</description>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.28568">Hugging Face Papers</source>
+      <guid isPermaLink="false">6d1bd3568a3be515830fd09a3a531b66</guid>
+    </item>
     <item>
       <title>WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</title>
       <link>https://huggingface.co/papers/2612.39766</link>
@@ -421,42 +457,6 @@
       <category>papers</category>
       <source url="https://huggingface.co/papers/2612.23584">Hugging Face Papers</source>
       <guid isPermaLink="false">58db995c1da6892402686ae96aa5b84c</guid>
-    </item>
-    <item>
-      <title>Atlas: Persistent Spatial Memory for Map-Grounded World Generation</title>
-      <link>https://huggingface.co/papers/2612.35528</link>
-      <description>Atlas learns an implicit map-grounded world memory by jointly generating first-person views and top-down maps, enabling consistent revisits and dynamic updates in video world mode…</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.35528">Hugging Face Papers</source>
-      <guid isPermaLink="false">5905cd585f0e397ace9e537561d26ec5</guid>
-    </item>
-    <item>
-      <title>WAMology: What Matters in World Action Modeling</title>
-      <link>https://huggingface.co/papers/2612.29375</link>
-      <description>A large-scale study of world action models shows that future-conditioned action prediction, observation history, frozen vision-language features, and semantic video targets are ke…</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.29375">Hugging Face Papers</source>
-      <guid isPermaLink="false">134062a9b6b381bb831a9c260860171c</guid>
-    </item>
-    <item>
-      <title>WorkX: A Privacy-first and Cost-efficient AI Assistant</title>
-      <link>https://huggingface.co/papers/2612.36899</link>
-      <description>WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding…</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.36899">Hugging Face Papers</source>
-      <guid isPermaLink="false">537798f4de8cc1e2a9758241f0a2c806</guid>
-    </item>
-    <item>
-      <title>AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning</title>
-      <link>https://huggingface.co/papers/2612.31345</link>
-      <description>A robot-use agent trained with a complementary toolset and reflection-guided self-training generalizes from simulation to unseen real-world objects and tasks while achieving high…</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.31345">Hugging Face Papers</source>
-      <guid isPermaLink="false">ca020723da7a7f22632a21f420bac1a5</guid>
     </item>
   </channel>
 </rss>
