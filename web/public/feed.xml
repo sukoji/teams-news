@@ -5,9 +5,54 @@
     <link>https://sukoji.github.io/teams-news/feed</link>
     <description>Latest 50 keyword-matched items from the growing archive.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 04:49:12 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:00:32 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Security Oversight Agent: 코딩 에이전트의 행동을 실행 전에 심사하는 Google DeepMind의 연구</title>
+      <link>https://discuss.pytorch.kr/t/security-oversight-agent-google-deepmind/12948</link>
+      <description>핵심 요약 Google DeepMind가 코딩 에이전트용 보안 감독 에이전트 논문 과 이에 대한 블로그 글 을 공개했습니다. 에이전트의 도구 호출을 실행 전에 심사해 허용 / 확인 요청 / 차단 중 하나로 판정하는 런타임 모니터입니다. 최종 판정은 코드가 내리고, LLM은 규칙으로 정할 수 없는 좁은 범위의 판단만 맡습니다.</description>
+      <pubDate>Thu, 24 Dec 2026 08:30:35 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/security-oversight-agent-google-deepmind/12948">PyTorch Korea</source>
+      <guid isPermaLink="false">0902ddcb4384d1e83abc0bfdb1fd2899</guid>
+    </item>
+    <item>
+      <title>kylefisher44/sglang — Serves high-throughput language model inference with RadixAttention prefix caching and structured ou</title>
+      <link>https://github.com/kylefisher44/sglang</link>
+      <description>Serves high-throughput language model inference with RadixAttention prefix caching and structured output in Sglang.</description>
+      <pubDate>Wed, 23 Dec 2026 09:08:17 +0900</pubDate>
+      <category>trending</category>
+      <source url="https://github.com/kylefisher44/sglang">GitHub Trending</source>
+      <guid isPermaLink="false">97bab9276feaa1c9a530203760aeab9b</guid>
+    </item>
+    <item>
+      <title>[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=218783</link>
+      <description>2026년 한 해 동안 AI의 성능은 놀라울 정도로 발전했습니다.</description>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
+      <category>news</category>
+      <source url="https://www.aitimes.com/news/articleView.html?idxno=218783">AI Times</source>
+      <guid isPermaLink="false">3304fc3f6e838b3f50e2dad22ce312d9</guid>
+    </item>
+    <item>
+      <title>MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters</title>
+      <link>https://huggingface.co/papers/2612.37124</link>
+      <description>Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models.</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.37124">Hugging Face Papers</source>
+      <guid isPermaLink="false">2f36cd2fd70a8ad708610a4458c46f17</guid>
+    </item>
+    <item>
+      <title>일반 Rust 코드로 최적화된 CUDA보다 18% 더 빠르게</title>
+      <link>https://news.hada.io/topic?id=39583&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <description>VectorWare가 CPU용 Rust 라이브러리 hyalite 를 수정해 NVIDIA GPU 5종에서 스미스 워터먼 알고리즘의 핵심 검색 구간을 측정한 결과, 최적화된 CUDA 라이브러리 CUDASW++ 4.0 보다 처리량이 4~18% 높았음 Rust 스레드 하나를 GPU의 워프 하나 에, SIMD 레인을 워프의 32개 레인에 각각 대응시켜 CPU용 병렬 코드를 GPU에서도 효율적으로 실…</description>
+      <pubDate>Thu, 24 Dec 2026 07:38:27 +0900</pubDate>
+      <category>news</category>
+      <source url="https://news.hada.io/topic?id=39583&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news">GeekNews</source>
+      <guid isPermaLink="false">848fd5f288065622db7d577aa349c5fc</guid>
+    </item>
     <item>
       <title>erfanzar/inferrax — Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE model</title>
       <link>https://github.com/erfanzar/inferrax</link>
@@ -412,51 +457,6 @@
       <category>news</category>
       <source url="https://www.etnews.com/20261223000391">전자신문 IT</source>
       <guid isPermaLink="false">0fb8c6c2bf7dbadc999752c00914d0ec</guid>
-    </item>
-    <item>
-      <title>EU 사이버보안 규제 대응 발등에 불…삼성전자 전담 TF 꾸렸다</title>
-      <link>https://www.etnews.com/20261223000307</link>
-      <description>삼성전자가 유럽연합(EU)의 사이버복원력법(CRA) 대응을 위한 전담 태스크포스(TF)를 구성했다. 새해 12월 CRA 전면 시행을 앞두고 제품 개발부터 판매 이후까지 소프트웨어(SW) 전반의 보안 관리 체계를 정비하기 위한 준비다. 인공지능(AI) 가전과 스마트홈 등 제품 간 연결성을 기반으로 사업 영역을 확대하는 국내 전자업계의 규제 대응 부담이 커질 전망이다.</description>
-      <pubDate>Wed, 23 Dec 2026 16:00:00 +0900</pubDate>
-      <category>news</category>
-      <source url="https://www.etnews.com/20261223000307">전자신문 IT</source>
-      <guid isPermaLink="false">835ceff81fb8a80145cb4f84c0afac22</guid>
-    </item>
-    <item>
-      <title>Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction</title>
-      <link>https://huggingface.co/papers/2612.37736</link>
-      <description>A decentralized multi-agent reinforcement learning approach with a shared latent action space and synthetic demonstrations enables two virtual humans to achieve contact-rich coord…</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.37736">Hugging Face Papers</source>
-      <guid isPermaLink="false">73931845da98346ff825221c5fe74a30</guid>
-    </item>
-    <item>
-      <title>Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels</title>
-      <link>https://huggingface.co/papers/2612.36354</link>
-      <description>Agreement among panels of LLM judges often exceeds their agreement with human ratings, yet a proposed divergence metric estimates that a substantial share of judges’ shared variat…</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.36354">Hugging Face Papers</source>
-      <guid isPermaLink="false">c4853b8af0fa8f88577a3cd5d37d9781</guid>
-    </item>
-    <item>
-      <title>로봇기업 5곳, 대구에 1조2000억 투자…경북대는 전문인력 양성</title>
-      <link>https://www.etnews.com/20261223000387</link>
-      <description>로봇기업 5곳이 대구에 총 1조2000억원을 투자해 생산설비를 늘리고 핵심 부품을 개발하기로 했다. 정부는 대구·경북을 인공지능(AI) 로봇산업 거점으로 키우기 위해 세제 지원과 로봇 실증·인증 시설 확충에 나선다. 산업통상부는 대구 엑스코에서 대구시, 로봇기업 5개사와 투자협력 업무협약(MOU)을 체결했다고 23일 밝혔다.</description>
-      <pubDate>Wed, 23 Dec 2026 15:42:38 +0900</pubDate>
-      <category>news</category>
-      <source url="https://www.etnews.com/20261223000387">전자신문 IT</source>
-      <guid isPermaLink="false">e75516eb94f717aa7223681581afe969</guid>
-    </item>
-    <item>
-      <title>Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support</title>
-      <link>https://huggingface.co/papers/2612.36623</link>
-      <description>In an experiment with frontier LLMs on operational decision scenarios, adding decision-specific situational context improved recommendation quality more than chain-of-thought prom…</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.36623">Hugging Face Papers</source>
-      <guid isPermaLink="false">00f987b95f2a4527da7afeb71c4d3b59</guid>
     </item>
   </channel>
 </rss>

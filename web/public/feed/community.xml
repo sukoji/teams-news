@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 04:49:12 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:00:32 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Security Oversight Agent: 코딩 에이전트의 행동을 실행 전에 심사하는 Google DeepMind의 연구</title>
+      <link>https://discuss.pytorch.kr/t/security-oversight-agent-google-deepmind/12948</link>
+      <description>핵심 요약 Google DeepMind가 코딩 에이전트용 보안 감독 에이전트 논문 과 이에 대한 블로그 글 을 공개했습니다. 에이전트의 도구 호출을 실행 전에 심사해 허용 / 확인 요청 / 차단 중 하나로 판정하는 런타임 모니터입니다. 최종 판정은 코드가 내리고, LLM은 규칙으로 정할 수 없는 좁은 범위의 판단만 맡습니다.</description>
+      <pubDate>Thu, 24 Dec 2026 08:30:35 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/security-oversight-agent-google-deepmind/12948">PyTorch Korea</source>
+      <guid isPermaLink="false">0902ddcb4384d1e83abc0bfdb1fd2899</guid>
+    </item>
     <item>
       <title>맥북에서도 돌아가는 4B 디퓨전 LLM, 학습부터 서빙까지 (trida-stack)</title>
       <link>https://discuss.pytorch.kr/t/4b-llm-trida-stack/12953</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/ebr-energy-based-reasoners/12716">PyTorch Korea</source>
       <guid isPermaLink="false">3b17b8ec3674868b465db7821bbfa081</guid>
-    </item>
-    <item>
-      <title>HWP · HWPX를 마크다운으로: RAG 전처리에서 틀리는 네 군데와 182문항 실험</title>
-      <link>https://discuss.pytorch.kr/t/hwp-hwpx-rag-182/12839</link>
-      <description>문서를 AI가 읽는 데이터로 바꾸는 「리다」를 만들고 있습니다. 소개 국내 공공 · 기업 문서로 RAG를 만들면 HWP · HWPX를 피하기 어렵습니다. 글자를 뽑는 것까지는 여러 방법이 있지만, 실제로 답이 틀리는 곳은 글자가 아니라 구조였습니다.</description>
-      <pubDate>Sun, 13 Dec 2026 14:12:36 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/hwp-hwpx-rag-182/12839">PyTorch Korea</source>
-      <guid isPermaLink="false">07c08859f222786427f08751b0a8687b</guid>
     </item>
   </channel>
 </rss>
