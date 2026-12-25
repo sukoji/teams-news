@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 22:15:43 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:37:33 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>[무료 교재] 수학 기초부터 LLM·RAG까지 — 5권 163절 머신러닝 로드맵과 실습 코드 공개</title>
+      <link>https://discuss.pytorch.kr/t/llm-rag-5-163/13001</link>
+      <description>안녕하세요. 수학을 놓았던 비전공자로 시작해 정리한 무료 교재 「Zero to 머신러닝 딥러닝 Master」를 공개합니다. 위키독스에 연재 중이고, 브라우저에서 보는 버전은 mldict.net에 있습니다.</description>
+      <pubDate>Sat, 26 Dec 2026 00:27:20 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/llm-rag-5-163/13001">PyTorch Korea</source>
+      <guid isPermaLink="false">196661d0965e33bde48ee4d3159e33b0</guid>
+    </item>
     <item>
       <title>SGLang-Omni: SGLang 프로젝트가 공개한, 음성과 옴니 모델의 단계별 배치와 전이중 대화를 다루는 서빙 런타임</title>
       <link>https://discuss.pytorch.kr/t/sglang-omni-sglang/12911</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/deepseek-computer-use-v4-1-flash-1214-api/12864">PyTorch Korea</source>
       <guid isPermaLink="false">48073d404acf0ebf3b6ad5848a680b50</guid>
-    </item>
-    <item>
-      <title>SoloSpec: NVIDIA가 공개한, LoRA로 LLM이 스스로 초안을 쓰고 검증하는 추측 디코딩에 대한 연구</title>
-      <link>https://discuss.pytorch.kr/t/solospec-nvidia-lora-llm/12849</link>
-      <description>핵심 요약 SoloSpec 은 NVIDIA가 공개한 추측 디코딩(Speculative Decoding) 기법으로, 가중치를 동결한 자기회귀(AR, Autoregressive) LLM에 LoRA만 학습합니다. 그러면 같은 모델이 초안 작성과 검증을 모두 맡습니다. 코드는 NVlabs/SoloSpec 저장소 에 MIT 라이선스로 공개되어 있습니다.</description>
-      <pubDate>Mon, 14 Dec 2026 20:00:17 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/solospec-nvidia-lora-llm/12849">PyTorch Korea</source>
-      <guid isPermaLink="false">46ec1944a9c385de14bc3a43aecb4067</guid>
     </item>
   </channel>
 </rss>
