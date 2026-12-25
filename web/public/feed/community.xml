@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:33:15 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:15:43 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>SGLang-Omni: SGLang 프로젝트가 공개한, 음성과 옴니 모델의 단계별 배치와 전이중 대화를 다루는 서빙 런타임</title>
+      <link>https://discuss.pytorch.kr/t/sglang-omni-sglang/12911</link>
+      <description>핵심 요약 SGLang-Omni 는 옴니 모델(오디오, 이미지, 영상을 함께 받는 모델)이나 음성 합성 모델처럼 한 요청이 여러 단계를 거치는 모델을 위한 오픈소스 서빙 런타임입니다. 음성 인식 모델도 서빙하며, Apache 2.0 라이선스로 공개되어 있습니다.</description>
+      <pubDate>Fri, 25 Dec 2026 19:30:37 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/sglang-omni-sglang/12911">PyTorch Korea</source>
+      <guid isPermaLink="false">4aa64d3c03a1bf94b38cd8142c23e9ec</guid>
+    </item>
     <item>
       <title>Claude Opus 5.6 및 Sonnet 5.6 프롬프팅 가이드: 기존 프롬프트를 유지하고 증상별로 지시를 추가하는 방법</title>
       <link>https://discuss.pytorch.kr/t/claude-opus-5-6-sonnet-5-6/12978</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/solospec-nvidia-lora-llm/12849">PyTorch Korea</source>
       <guid isPermaLink="false">46ec1944a9c385de14bc3a43aecb4067</guid>
-    </item>
-    <item>
-      <title>Universal Brain Model: Meta가 공개한, EEG와 fMRI 등 5종 뇌 기록을 함께 학습한 파운데이션 모델 (단, 가중치는 비상업용)</title>
-      <link>https://discuss.pytorch.kr/t/universal-brain-model-meta-eeg-fmri-5/12830</link>
-      <description>핵심 요약 Meta FAIR Brain &amp; AI 팀이 Universal Brain Model 소개 블로그 와 논문 PDF 를 공개했습니다. EEG, MEG, iEEG, fMRI, fNIRS 다섯 종류의 뇌 기록 장치를 하나의 트랜스포머 인코더로 학습한 파운데이션 모델입니다. 사전학습 데이터는 공개 연구 526건에서 모은 113.1k 시간 분량입니다.</description>
-      <pubDate>Mon, 14 Dec 2026 11:30:39 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/universal-brain-model-meta-eeg-fmri-5/12830">PyTorch Korea</source>
-      <guid isPermaLink="false">22ed7e05805a3a0606f3a986b2e1cea9</guid>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,207 @@
     <link>https://sukoji.github.io/teams-news/feed/papers.xml</link>
     <description>📄 Papers — AI research from Hugging Face Daily Papers</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:33:15 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:15:43 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</title>
+      <link>https://huggingface.co/papers/2612.41432</link>
+      <description>Writing a single algorithmic step into the weights of a looped transformer enables exact generalization to much larger mazes and strong performance across benchmarks, while gradie…</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.41432">Hugging Face Papers</source>
+      <guid isPermaLink="false">1b741b0479e278b931f7522f34c8d8c4</guid>
+    </item>
+    <item>
+      <title>Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work</title>
+      <link>https://huggingface.co/papers/2612.39025</link>
+      <description>A benchmark of 60 inference tasks across five real-world settings demonstrates that a general-purpose coding agent can recover hidden information from side channels, with GPT-6.3…</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.39025">Hugging Face Papers</source>
+      <guid isPermaLink="false">e0785abf5e4b6a24101427c684301df9</guid>
+    </item>
+    <item>
+      <title>CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows</title>
+      <link>https://huggingface.co/papers/2612.41332</link>
+      <description>A benchmark of 130 professional computer-aided design tasks shows that even the best multimodal large language model agents struggle to complete long-horizon workflows and meet pr…</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.41332">Hugging Face Papers</source>
+      <guid isPermaLink="false">f49dbe98994d6d7fe4842cfb3e6011ef</guid>
+    </item>
+    <item>
+      <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
+      <link>https://huggingface.co/papers/2612.41450</link>
+      <description>A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent a…</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.41450">Hugging Face Papers</source>
+      <guid isPermaLink="false">f5635ef9e2584af5248f38685c210f1e</guid>
+    </item>
+    <item>
+      <title>RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents</title>
+      <link>https://huggingface.co/papers/2612.41368</link>
+      <description>Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tool…</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.41368">Hugging Face Papers</source>
+      <guid isPermaLink="false">957e08517bcc7ecc75b2e6d1d4e0e0c9</guid>
+    </item>
+    <item>
+      <title>3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</title>
+      <link>https://huggingface.co/papers/2612.41291</link>
+      <description>Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones.</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.41291">Hugging Face Papers</source>
+      <guid isPermaLink="false">0e3bb8ec6a9a65e493f04290d50e6593</guid>
+    </item>
+    <item>
+      <title>The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache</title>
+      <link>https://huggingface.co/papers/2612.40502</link>
+      <description>Long-context LLM inference is bottlenecked by the KV cache.</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.40502">Hugging Face Papers</source>
+      <guid isPermaLink="false">9ac54d899233547c84003cf7e85d5a9e</guid>
+    </item>
+    <item>
+      <title>MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?</title>
+      <link>https://huggingface.co/papers/2612.35130</link>
+      <description>Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaED…</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.35130">Hugging Face Papers</source>
+      <guid isPermaLink="false">cbfb920c524526e8c49b2d95d865e7ad</guid>
+    </item>
+    <item>
+      <title>Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites</title>
+      <link>https://huggingface.co/papers/2612.41229</link>
+      <description>A matched benchmark of accepted papers shows that LLM reviewers tend to favor LLM-rewritten manuscripts over human-written versions, with acceptance-maximizing rewrites shifting s…</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.41229">Hugging Face Papers</source>
+      <guid isPermaLink="false">38426c370b9ca2c84bc0fe5177d021ed</guid>
+    </item>
+    <item>
+      <title>SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency</title>
+      <link>https://huggingface.co/papers/2612.30876</link>
+      <description>SpaceNeXt enforces language-geometry consistency by identifying referenced instances and mapping observations into a shared 3D space, improving spatial reasoning across benchmarks…</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.30876">Hugging Face Papers</source>
+      <guid isPermaLink="false">671fe2df887e312d6ee9fd41fd4d21d3</guid>
+    </item>
+    <item>
+      <title>BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation</title>
+      <link>https://huggingface.co/papers/2612.31909</link>
+      <description>Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals.</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.31909">Hugging Face Papers</source>
+      <guid isPermaLink="false">5bed8e1aa2bdc9358572f9dde191bf57</guid>
+    </item>
+    <item>
+      <title>What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast</title>
+      <link>https://huggingface.co/papers/2612.40749</link>
+      <description>On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as referenc…</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.40749">Hugging Face Papers</source>
+      <guid isPermaLink="false">4eb93ba8f841df4fbd2cca17fac0aec2</guid>
+    </item>
+    <item>
+      <title>Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems</title>
+      <link>https://huggingface.co/papers/2612.37946</link>
+      <description>A multi-agent information-flow-control defense prevents prompt infection by keeping untrusted content as opaque references and restricting untrusted agents to schema-enforced comm…</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.37946">Hugging Face Papers</source>
+      <guid isPermaLink="false">664199d0bc7dc15d78adc7ade6749cd9</guid>
+    </item>
+    <item>
+      <title>From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf</title>
+      <link>https://huggingface.co/papers/2612.40954</link>
+      <description>EmbodiedPerf provides a standardized, interference-aware benchmark and methodology for measuring task-level latency and energy of embodied AI policies, enabling a performance mode…</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.40954">Hugging Face Papers</source>
+      <guid isPermaLink="false">68afa15916a2ce90275ea7e2ea9109d7</guid>
+    </item>
+    <item>
+      <title>WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?</title>
+      <link>https://huggingface.co/papers/2612.40532</link>
+      <description>We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands.</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.40532">Hugging Face Papers</source>
+      <guid isPermaLink="false">c390d0ca2ac42b948cf41224ac64bf56</guid>
+    </item>
+    <item>
+      <title>Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices</title>
+      <link>https://huggingface.co/papers/2612.34295</link>
+      <description>Language models change behavior in response to contextual cues but cannot accurately self-report these shifts, and chain-of-thought reasoning can obscure rather than reveal them,…</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.34295">Hugging Face Papers</source>
+      <guid isPermaLink="false">356f3d5c284972d9af2f99f142f0c44a</guid>
+    </item>
+    <item>
+      <title>R^2: Geometric Regressors Are Effective Point Cloud Registration Learners</title>
+      <link>https://huggingface.co/papers/2612.37025</link>
+      <description>We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression.</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.37025">Hugging Face Papers</source>
+      <guid isPermaLink="false">64b497a63024f377c60e9f4e90af042e</guid>
+    </item>
+    <item>
+      <title>Adaptive Gradient Descent Breaks the Silver Rate</title>
+      <link>https://huggingface.co/papers/2612.38130</link>
+      <description>Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization.</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.38130">Hugging Face Papers</source>
+      <guid isPermaLink="false">144b18eb2fa2bc7327d2f710e657a5c2</guid>
+    </item>
+    <item>
+      <title>DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models</title>
+      <link>https://huggingface.co/papers/2612.39173</link>
+      <description>Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy lea…</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.39173">Hugging Face Papers</source>
+      <guid isPermaLink="false">bf9771929d2547eefd8c467958884246</guid>
+    </item>
+    <item>
+      <title>SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring</title>
+      <link>https://huggingface.co/papers/2612.37326</link>
+      <description>A shared activation-based reader can score multiple safety behaviours from a frozen language model’s activations, improving knowledge-denial detection while adding modest latency…</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.37326">Hugging Face Papers</source>
+      <guid isPermaLink="false">083564bd2d16ae0b528953b71b139829</guid>
+    </item>
+    <item>
+      <title>Language Models as Observers of Their Own Bias</title>
+      <link>https://huggingface.co/papers/2612.34280</link>
+      <description>Language models lack privileged introspective access to their stereotype bias, instead simulating a shared assistant persona, so bias self-reports should be validated against exte…</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.34280">Hugging Face Papers</source>
+      <guid isPermaLink="false">5454ac8b60d10da8e1156c1282e1a814</guid>
+    </item>
+    <item>
+      <title>World2Code: Rethinking the Role of Video Diffusion in Code World Models</title>
+      <link>https://huggingface.co/papers/2612.41084</link>
+      <description>World2Code integrates video diffusion generation with inverse code world modeling to produce controllable, causally consistent interactive 3D worlds from monocular or generated vi…</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.41084">Hugging Face Papers</source>
+      <guid isPermaLink="false">98c6403bd509f290f28a70f0ef955e05</guid>
+    </item>
     <item>
       <title>LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence</title>
       <link>https://huggingface.co/papers/2612.38897</link>
@@ -259,204 +457,6 @@
       <category>papers</category>
       <source url="https://huggingface.co/papers/2612.38632">Hugging Face Papers</source>
       <guid isPermaLink="false">33f42c5b4a5f2c7756c4d9608ddc1fdd</guid>
-    </item>
-    <item>
-      <title>Parallelizing Flows for One-Pass Action Generation</title>
-      <link>https://huggingface.co/papers/2612.37079</link>
-      <description>Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.37079">Hugging Face Papers</source>
-      <guid isPermaLink="false">250b6470ba7c91b8975c002dd4f901cc</guid>
-    </item>
-    <item>
-      <title>Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training</title>
-      <link>https://huggingface.co/papers/2612.38888</link>
-      <description>Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.38888">Hugging Face Papers</source>
-      <guid isPermaLink="false">476d0e1356d5c71528adfb09b9f7604a</guid>
-    </item>
-    <item>
-      <title>Session Master Kit: Running a Long-Lived Autonomous Loop</title>
-      <link>https://huggingface.co/papers/2612.39690</link>
-      <description>Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the…</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.39690">Hugging Face Papers</source>
-      <guid isPermaLink="false">8334b1a50922048a5871c4b663a84c2a</guid>
-    </item>
-    <item>
-      <title>Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs</title>
-      <link>https://huggingface.co/papers/2612.39604</link>
-      <description>A two-loop agent workflow edits videos by reconstructing them as executable 3D scene code, enabling instruction-guided changes with geometric and physical consistency and no video…</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.39604">Hugging Face Papers</source>
-      <guid isPermaLink="false">14c069db4cb16bb6bda4bcc5fff3b1a0</guid>
-    </item>
-    <item>
-      <title>Memory as Program: Should Agents Run Their Experience Instead of Rereading It?</title>
-      <link>https://huggingface.co/papers/2612.38570</link>
-      <description>MemAP represents an LLM agent's control policy as executable programs whose state is updated by interaction feedback, allowing memory to compute action values, enforce admissibili…</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.38570">Hugging Face Papers</source>
-      <guid isPermaLink="false">64c23dc528c6f9889fd3220babe7c037</guid>
-    </item>
-    <item>
-      <title>B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems</title>
-      <link>https://huggingface.co/papers/2612.36801</link>
-      <description>Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availab…</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.36801">Hugging Face Papers</source>
-      <guid isPermaLink="false">b4888329418de99b05bf3b0cd81137a3</guid>
-    </item>
-    <item>
-      <title>Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset</title>
-      <link>https://huggingface.co/papers/2612.39286</link>
-      <description>A motion-cued pseudo-video augmentation framework converts static polyp image-mask pairs into short mask-consistent episodes with controlled displacement and degradation, improvin…</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.39286">Hugging Face Papers</source>
-      <guid isPermaLink="false">c4251ecc84b61cfe3e023d5e18b60def</guid>
-    </item>
-    <item>
-      <title>Meta-Learning Adaptations for Pretrained Language Models</title>
-      <link>https://huggingface.co/papers/2612.23287</link>
-      <description>A 7.9-million-parameter Experience Updater uses ridge regression to turn 32 examples into a single layer update for a frozen language model, reaching 74.9% accuracy across 53 task…</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.23287">Hugging Face Papers</source>
-      <guid isPermaLink="false">45365acdaaa603d528659df7c4551ffd</guid>
-    </item>
-    <item>
-      <title>What Attention Attends to in Hyperbolic PDE Operator Learning with PITT</title>
-      <link>https://huggingface.co/papers/2612.39322</link>
-      <description>Intervening on attention in a lightweight grid-token Physics-Informed Token Transformer reveals characteristic-line backtracking on Burgers and variable-coefficient advection, but…</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.39322">Hugging Face Papers</source>
-      <guid isPermaLink="false">a3810260bf9b167f5b86d3e2ea24ac3d</guid>
-    </item>
-    <item>
-      <title>The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian</title>
-      <link>https://huggingface.co/papers/2612.33904</link>
-      <description>3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applications requiring object…</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.33904">Hugging Face Papers</source>
-      <guid isPermaLink="false">39aaa458398571165b88902fb5f2781b</guid>
-    </item>
-    <item>
-      <title>The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions</title>
-      <link>https://huggingface.co/papers/2612.39004</link>
-      <description>Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.39004">Hugging Face Papers</source>
-      <guid isPermaLink="false">b37cb7708671ade81835d8d3565d6c8d</guid>
-    </item>
-    <item>
-      <title>The Geometry of Action-Induced Change in World Models</title>
-      <link>https://huggingface.co/papers/2612.39633</link>
-      <description>Locally Linear WM preserves full latent state while factoring transitions into low-rank action-conditioned updates, improving visual planning success and reducing latency.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.39633">Hugging Face Papers</source>
-      <guid isPermaLink="false">665fdaddb9189303584d204b03095931</guid>
-    </item>
-    <item>
-      <title>Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer</title>
-      <link>https://huggingface.co/papers/2612.37769</link>
-      <description>Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, whoever they are.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.37769">Hugging Face Papers</source>
-      <guid isPermaLink="false">80b0712c159062afebfc97844003abc1</guid>
-    </item>
-    <item>
-      <title>Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents</title>
-      <link>https://huggingface.co/papers/2612.37536</link>
-      <description>MemoraX W1 memory-writing models use two-stage supervised and reinforcement learning with quality and length rewards to produce structured memories, while an Efficient Writer redu…</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.37536">Hugging Face Papers</source>
-      <guid isPermaLink="false">82e972f552483fa60ff369000aea743f</guid>
-    </item>
-    <item>
-      <title>Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence</title>
-      <link>https://huggingface.co/papers/2612.39625</link>
-      <description>As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.39625">Hugging Face Papers</source>
-      <guid isPermaLink="false">6731163a7828d80b5924057177a86c3f</guid>
-    </item>
-    <item>
-      <title>LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation</title>
-      <link>https://huggingface.co/papers/2612.34691</link>
-      <description>Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.34691">Hugging Face Papers</source>
-      <guid isPermaLink="false">fb2f074a8789b24ce570f22d1859d7a3</guid>
-    </item>
-    <item>
-      <title>Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization</title>
-      <link>https://huggingface.co/papers/2612.36232</link>
-      <description>A two-stage pipeline trains a text-to-text simultaneous translation model by constructing segment-aligned streaming supervision and using Pareto-aware trajectory optimization to b…</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.36232">Hugging Face Papers</source>
-      <guid isPermaLink="false">1267ef5bb288ef47e0aba2c3b886eae1</guid>
-    </item>
-    <item>
-      <title>Understanding Active Perception in MLLM-Based Robot Policies</title>
-      <link>https://huggingface.co/papers/2612.20083</link>
-      <description>Multimodal large language models can improve robotic manipulation by actively choosing when and where to gather additional visual observations, increasing success without extra po…</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.20083">Hugging Face Papers</source>
-      <guid isPermaLink="false">62b36243bd7c94f640f7870024f41956</guid>
-    </item>
-    <item>
-      <title>OmniSyntax: Code as a Unified Multimodal Representation for Agents</title>
-      <link>https://huggingface.co/papers/2612.15424</link>
-      <description>A training-free framework represents multiple modalities as executable programs written by a coding agent and read by a reasoning agent, enabling perception and cross-modal fusion…</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.15424">Hugging Face Papers</source>
-      <guid isPermaLink="false">ab8e15f13043ec08d57662a8189a7489</guid>
-    </item>
-    <item>
-      <title>DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction</title>
-      <link>https://huggingface.co/papers/2612.35478</link>
-      <description>Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.35478">Hugging Face Papers</source>
-      <guid isPermaLink="false">eaa8b329f3d9f7fa124a703b0230704d</guid>
-    </item>
-    <item>
-      <title>One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates</title>
-      <link>https://huggingface.co/papers/2612.30987</link>
-      <description>Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures.</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.30987">Hugging Face Papers</source>
-      <guid isPermaLink="false">27907593ce08f4266f06556574c388e0</guid>
-    </item>
-    <item>
-      <title>Imagining: Text-Only Training for Streaming Omni-Modal Interaction</title>
-      <link>https://huggingface.co/papers/2612.38500</link>
-      <description>A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.38500">Hugging Face Papers</source>
-      <guid isPermaLink="false">4fbbe1477e73f8b52e5b5a6ede3f45f2</guid>
     </item>
   </channel>
 </rss>
