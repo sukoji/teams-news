@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:52:46 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:33:15 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Claude Opus 5.6 및 Sonnet 5.6 프롬프팅 가이드: 기존 프롬프트를 유지하고 증상별로 지시를 추가하는 방법</title>
+      <link>https://discuss.pytorch.kr/t/claude-opus-5-6-sonnet-5-6/12978</link>
+      <description>핵심 요약 Anthropic은 Claude Opus 5.6 프롬프팅 가이드 에서 Opus 5.5용 프롬프트를 그대로 두고, 가이드에 나온 증상이 실제로 보일 때만 해당 지시를 추가하라고 권합니다. Opus 5.6에는 조사 범위, 잦은 확인 요청, 느린 명령을 조정하는 지시가 있습니다. 명령이 느릴 때 보내는 알림은 Anthropic 테스트에서 평균 작업 시간을 약 15% 줄였습니다.</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:52 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/claude-opus-5-6-sonnet-5-6/12978">PyTorch Korea</source>
+      <guid isPermaLink="false">d604fd33b0871163f825c4225d74bc64</guid>
+    </item>
     <item>
       <title>Freefall: 큰 모델은 계획만, 빠른 결정 모델은 판단을 맡기는 오픈소스 Skydive 대안 데스크톱 에이전트</title>
       <link>https://discuss.pytorch.kr/t/freefall-skydive/12915</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/universal-brain-model-meta-eeg-fmri-5/12830">PyTorch Korea</source>
       <guid isPermaLink="false">22ed7e05805a3a0606f3a986b2e1cea9</guid>
-    </item>
-    <item>
-      <title>DPulse: 타깃 모델의 층을 재사용해 VRAM 73MB만 더 쓰는 Qwen3.5, Qwen3.8용 추측 디코딩 어댑터 공개 (단, 비상업 라이선스)</title>
-      <link>https://discuss.pytorch.kr/t/dpulse-vram-73mb-qwen3-5-qwen3-8/12848</link>
-      <description>핵심 요약 DPulse GitHub 저장소 는 Qwen3.5-9B와 Qwen3.8-27B용 추측 디코딩(Speculative Decoding) 초안 어댑터와 학습 코드를 공개했습니다. 별도 초안 모델 없이 타깃 모델의 임베딩, 마지막 전체 어텐션 층, lm_head 를 빌려 쓰며, 추가 가중치는 Q4_0 기준 73.2MB(9B)와 110.5MB(27B)입니다.</description>
-      <pubDate>Mon, 14 Dec 2026 16:00:25 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/dpulse-vram-73mb-qwen3-5-qwen3-8/12848">PyTorch Korea</source>
-      <guid isPermaLink="false">9fabf2f752e03f9630ca4970690811a2</guid>
     </item>
   </channel>
 </rss>
