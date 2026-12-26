@@ -5,9 +5,27 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:43:25 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:57:56 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>trip-deals: Trip.com이 공개한, 코드 없이 스킬과 MCP 서버로 구성한 여행 검색 플러그인 (단, 현재 검색 중단)</title>
+      <link>https://discuss.pytorch.kr/t/trip-deals-trip-com-mcp/12976</link>
+      <description>핵심 요약 Trip.com이 공개한 trip-deals 는 2026년 12월 23일에 검색 기능을 일시 중단 한다고 공지했습니다. 아직 구체적인 재개 시점은 발표되지 않았습니다. 그럼에도, 여행 기업이 공식 MCP 서버와 SKILL을 한 저장소에 묶어 공개했다는 점에서는 주목할 만합니다.</description>
+      <pubDate>Sat, 26 Dec 2026 13:30:11 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/trip-deals-trip-com-mcp/12976">PyTorch Korea</source>
+      <guid isPermaLink="false">0abc320461dd8494b29d1319d017be64</guid>
+    </item>
+    <item>
+      <title>역전파 없이 LLM을 처음부터 사전학습한다: CPU 한 대로 겨루는 Backpropagation-Free Challenge</title>
+      <link>https://discuss.pytorch.kr/t/llm-cpu-backpropagation-free-challenge/13004</link>
+      <description>요약 항목 내용 무엇을 겨루나 학습 데이터.</description>
+      <pubDate>Sat, 26 Dec 2026 12:58:24 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/llm-cpu-backpropagation-free-challenge/13004">PyTorch Korea</source>
+      <guid isPermaLink="false">ecdbbdeceff89e85080f033ea730dc16</guid>
+    </item>
     <item>
       <title>[무료 교재] 수학 기초부터 LLM·RAG까지 — 5권 163절 머신러닝 로드맵과 실습 코드 공개</title>
       <link>https://discuss.pytorch.kr/t/llm-rag-5-163/13001</link>
@@ -439,24 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/p-accept-10/12854">PyTorch Korea</source>
       <guid isPermaLink="false">bdaac43ba9ec76fd04ab7962415d62f2</guid>
-    </item>
-    <item>
-      <title>Google, 한국 포함 4개국에 Gemini 에이전트 무료 출시: 하나의 대화에서 백그라운드 작업과 선제 알림 (단, 한국은 전화와 결제 제외)</title>
-      <link>https://discuss.pytorch.kr/t/google-4-gemini/12865</link>
-      <description>핵심 요약 Google은 12월 14일 Gemini 에이전트 발표 글 에서 새 Gemini 에이전트를 공개했습니다. 질문, 진행 중인 계획, 백그라운드 작업을 하나의 연속된 대화로 묶었고, 미국, 캐나다, 호주, 한국에서 무료로 순차 제공합니다.</description>
-      <pubDate>Tue, 15 Dec 2026 09:30:08 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/google-4-gemini/12865">PyTorch Korea</source>
-      <guid isPermaLink="false">86ba40bfeaa0d48081ddeb9e2975081d</guid>
-    </item>
-    <item>
-      <title>DeepSeek, 병렬 도구 호출로 작업 시간을 줄이고 Computer Use를 지원하는 V4.1-Flash-1214 공개 (구조와 API 가격은 그대로)</title>
-      <link>https://discuss.pytorch.kr/t/deepseek-computer-use-v4-1-flash-1214-api/12864</link>
-      <description>핵심 요약 DeepSeek이 V4.1-Flash의 세 번째 체크포인트 DeepSeek-V4.1-Flash-1214 를 MIT 라이선스로 공개하고, 웹, 앱, API의 deepseek-flash 를 이 모델로 바꿨습니다. 모델 구조( config.json )는 10월의 1017과 같고, API 호출 방법과 가격도 그대로입니다. 변경 이력 이 꼽은 변화는 세 가지입니다.</description>
-      <pubDate>Tue, 15 Dec 2026 09:00:05 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/deepseek-computer-use-v4-1-flash-1214-api/12864">PyTorch Korea</source>
-      <guid isPermaLink="false">48073d404acf0ebf3b6ad5848a680b50</guid>
     </item>
   </channel>
 </rss>
