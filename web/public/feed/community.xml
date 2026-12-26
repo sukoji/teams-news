@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 13:57:56 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:32:30 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>ilogs: Voyage AI가 공개한, 소형 LLM으로 에이전트 로그를 12.7배 압축하는 무손실 압축 도구 (단, GPU 권장)</title>
+      <link>https://discuss.pytorch.kr/t/ilogs-voyage-ai-llm-12-7-gpu/12921</link>
+      <description>핵심 요약 Voyage AI 팀이 블로그 글 과 함께 소형 언어 모델로 텍스트를 무손실 압축하는 Python 패키지 ilogs 를 Apache-2.0 라이선스로 공개했습니다. 2026년 12월 23일에 나온 0.2.0에는 피싱, 개인정보 등 9개 범주의 줄을 CPU로 골라내는 분류 기능도 추가됐습니다.</description>
+      <pubDate>Sat, 26 Dec 2026 20:00:11 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/ilogs-voyage-ai-llm-12-7-gpu/12921">PyTorch Korea</source>
+      <guid isPermaLink="false">e74acb764941876969d3ed570b13d15d</guid>
+    </item>
     <item>
       <title>trip-deals: Trip.com이 공개한, 코드 없이 스킬과 MCP 서버로 구성한 여행 검색 플러그인 (단, 현재 검색 중단)</title>
       <link>https://discuss.pytorch.kr/t/trip-deals-trip-com-mcp/12976</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/openai-mac-chatgpt-skydive-pro-business/12862">PyTorch Korea</source>
       <guid isPermaLink="false">f577cced250898e1f0b99d4551c5b0d2</guid>
-    </item>
-    <item>
-      <title>P-Accept: 내가 작성한 논문 초안을 전년도 채택 논문 10편과 블라인드로 비교하여 학회 채택 확률을 추정하는 도구</title>
-      <link>https://discuss.pytorch.kr/t/p-accept-10/12854</link>
-      <description>핵심 요약 P-Accept 는 논문 초안을 목표 학회의 전년도 채택 논문 10편과 이름을 가린 채 섞어 LLM이 순위를 매기게 하는 명령줄 도구이자 에이전트 스킬입니다. 이 순위를 ICLR 2023 OpenReview 데이터로 보정해 채택 확률로 바꿉니다.</description>
-      <pubDate>Tue, 15 Dec 2026 15:30:44 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/p-accept-10/12854">PyTorch Korea</source>
-      <guid isPermaLink="false">bdaac43ba9ec76fd04ab7962415d62f2</guid>
     </item>
   </channel>
 </rss>
