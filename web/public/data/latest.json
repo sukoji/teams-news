@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T11:52:46.020265+09:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T11:43:24.384506+09:00",
   "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
   "item_count": 7,
   "sections": [
@@ -10,49 +10,49 @@
       "title": "📄 Papers",
       "items": [
         {
-          "id": "8c614fed9f1e02a819963eba8b0bfb7b",
+          "id": "1b741b0479e278b931f7522f34c8d8c4",
           "index": 1,
-          "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-          "title_ko": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-          "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generaliza…",
-          "summary_ko": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuni…",
-          "url": "https://huggingface.co/papers/2612.34004",
+          "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+          "title_ko": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+          "summary": "Writing a single algorithmic step into the weights of a looped transformer enables exact generalization to much larger mazes and strong performance across benchmarks, while gradient descent on the same architecture fail…",
+          "summary_ko": "Writing a single algorithmic step into the weights of a looped transformer enables exact generalization to much larger mazes and strong performance across benchmarks, while gradie…",
+          "url": "https://huggingface.co/papers/2612.41432",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-24T09:00:00+09:00",
-          "popularity": 112,
-          "upvotes": 37,
-          "score": 28.18,
-          "importance_score": 14.18,
+          "published_at": "2026-12-25T09:00:00+09:00",
+          "popularity": 190,
+          "upvotes": 8,
+          "score": 29.76,
+          "importance_score": 15.76,
           "matched_keywords": [
             "ai",
-            "fine-tuning",
-            "benchmark",
-            "foundation model",
-            "training"
+            "llm",
+            "transformer",
+            "reasoning",
+            "benchmark"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 37
+            "value": 8
           }
         },
         {
-          "id": "e8e0b5d54c723b580ea76d45bf184c5c",
+          "id": "f5635ef9e2584af5248f38685c210f1e",
           "index": 2,
-          "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-          "title_ko": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-          "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts.",
-          "summary_ko": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts.",
-          "url": "https://huggingface.co/papers/2612.39766",
+          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+          "title_ko": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+          "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
+          "summary_ko": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent a…",
+          "url": "https://huggingface.co/papers/2612.41450",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-24T09:00:00+09:00",
-          "popularity": 1650,
-          "upvotes": 199,
-          "score": 28.0,
-          "importance_score": 18.0,
+          "published_at": "2026-12-25T09:00:00+09:00",
+          "popularity": 231,
+          "upvotes": 101,
+          "score": 26.34,
+          "importance_score": 16.34,
           "matched_keywords": [
             "ai",
             "agent",
@@ -60,7 +60,7 @@
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 199
+            "value": 101
           }
         }
       ]
@@ -70,21 +70,21 @@
       "title": "📰 News",
       "items": [
         {
-          "id": "a68938037bb28128b827f7edc9d7390d",
+          "id": "a8403b590086805721d792a3bc56f5e3",
           "index": 3,
-          "title": "EU AI 과학자문단 \"AI의 재귀적 자기개선 막을 국제 협약 필요\"",
+          "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
           "title_ko": null,
-          "summary": "유럽연합(EU)의 독립 AI 과학자문단이 AI 연구개발 자동화를 제한하고 재귀적 자기개선(RSI)을 막기 위한 국제 협약 체결을 촉구했다.",
+          "summary": "AI 코딩 에이전트 한 개를 96시간 가동하는 것보다 16개를 6시간씩 동시에 가동하는 것이 더 높은 성능을 낸다는 연구 결과가 나왔다.",
           "summary_ko": null,
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218867",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218878",
           "source": "AI Times",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-25T11:23:40+09:00",
-          "popularity": 100,
+          "published_at": "2026-12-26T10:49:14+09:00",
+          "popularity": 99,
           "upvotes": 0,
-          "score": 22.9,
-          "importance_score": 19.8,
+          "score": 22.71,
+          "importance_score": 19.52,
           "matched_keywords": [
             "ai",
             "연구"
@@ -92,24 +92,24 @@
           "engagement": null
         },
         {
-          "id": "834e7655494e0ea8ff799be6fab46b1f",
+          "id": "35bfb7e071677a828ba593cee23885fb",
           "index": 4,
-          "title": "[AI 선정 2026 국내 10대 뉴스]'수출 1조달러'·'AI發 해킹' 등",
+          "title": "교육용 AI 챗봇, 오히려 공부 방해…\"10대 인지 능력 떨어뜨려\"",
           "title_ko": null,
-          "summary": "〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 국내 10대 뉴스 가운데 공통적으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해 AI가 기술적 가능성을 넘어 국가 경제와 산업 경쟁력을 좌우하는 핵심 변수로 자리 잡았고, 다가오는 2027년은 AI를 실제 산업 생산성과 새로운 시장으로 연결하는 해가 될 가능성이 크다고 분석했다.",
+          "summary": "[지디넷코리아]학습을 더 쉽게 만들어주는 것으로 여겨지는 인공지능(AI) 챗봇이 오히려 학생들의 인지 능력에 부정적인 영향을 미칠 수 있다는 연구 결과가 나왔다.IT매체 디지털트렌드는 미국 캘리포니아대학교 샌프란시스코 캠퍼스(UCSF) 제이슨 나가타 교수가 이끄는 연구진이 교육용 AI 챗봇을 사용한 10대 청소년들이 그렇지 않은 청소년들보다 인지 능력 검사에서 현저히 낮은 점수를 받았다는…",
           "summary_ko": null,
-          "url": "https://www.etnews.com/20261224000254",
-          "source": "전자신문 IT",
+          "url": "https://zdnet.co.kr/view/?no=20261225163819",
+          "source": "ZDNet Korea",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-25T08:00:00+09:00",
-          "popularity": 89,
+          "published_at": "2026-12-26T10:16:34+09:00",
+          "popularity": 100,
           "upvotes": 0,
-          "score": 21.09,
-          "importance_score": 17.28,
+          "score": 22.7,
+          "importance_score": 19.4,
           "matched_keywords": [
             "ai",
-            "gpt"
+            "연구"
           ],
           "engagement": null
         }
@@ -120,34 +120,8 @@
       "title": "🔥 Trending",
       "items": [
         {
-          "id": "ef4f113605364ee9fb6974e1c7434a40",
-          "index": 5,
-          "title": "Sudhendra/pretrain-index — Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fle",
-          "title_ko": "Sudhendra/pretrain-index — Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fle",
-          "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-          "summary_ko": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-          "url": "https://github.com/Sudhendra/pretrain-index",
-          "source": "GitHub Trending",
-          "section": "🔥 Trending",
-          "section_id": "trending",
-          "published_at": "2026-12-25T07:58:28+09:00",
-          "popularity": 1798,
-          "upvotes": 1798,
-          "score": 39.69,
-          "importance_score": 32.87,
-          "matched_keywords": [
-            "ai",
-            "mcp",
-            "training"
-          ],
-          "engagement": {
-            "label": "Stars",
-            "value": 1798
-          }
-        },
-        {
           "id": "6a40907ac4f07b44075eb323bcd5bcc3",
-          "index": 6,
+          "index": 5,
           "title": "Catherineparker9921/huggingface-autotrain — Huggingface Autotrain; no-code model training CLI for the Windows desktop; dataset upload, hyperpara",
           "title_ko": "Catherineparker9921/huggingface-autotrain — Huggingface Autotrain; no-code model training CLI for the Windows desktop; dataset upload, hyperpara",
           "summary": "Huggingface Autotrain; no-code model training CLI for the Windows desktop; dataset upload, hyperparameter presets and Hub push, LoRA fine-tuning and task auto-selection. ML practitioners and developers.",
@@ -157,10 +131,10 @@
           "section": "🔥 Trending",
           "section_id": "trending",
           "published_at": "2026-12-24T23:16:01+09:00",
-          "popularity": 227,
-          "upvotes": 227,
-          "score": 38.38,
-          "importance_score": 23.75,
+          "popularity": 277,
+          "upvotes": 277,
+          "score": 36.7,
+          "importance_score": 19.7,
           "matched_keywords": [
             "ai",
             "huggingface",
@@ -170,7 +144,32 @@
           ],
           "engagement": {
             "label": "Stars",
-            "value": 227
+            "value": 277
+          }
+        },
+        {
+          "id": "c45e0648b2b76cfc3c8c20686e2990ca",
+          "index": 6,
+          "title": "erfanzar/inferrax — Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE model",
+          "title_ko": "erfanzar/inferrax — Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE model",
+          "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+          "summary_ko": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+          "url": "https://github.com/erfanzar/inferrax",
+          "source": "GitHub Trending",
+          "section": "🔥 Trending",
+          "section_id": "trending",
+          "published_at": "2026-12-26T09:01:52+09:00",
+          "popularity": 800,
+          "upvotes": 800,
+          "score": 35.84,
+          "importance_score": 32.28,
+          "matched_keywords": [
+            "llm",
+            "inference"
+          ],
+          "engagement": {
+            "label": "Stars",
+            "value": 800
           }
         }
       ]
@@ -180,26 +179,24 @@
       "title": "💬 Community",
       "items": [
         {
-          "id": "ef12e8dd432fc1450763ed9756efc48a",
+          "id": "196661d0965e33bde48ee4d3159e33b0",
           "index": 7,
-          "title": "Inferrax: 95B MoE 모델을 약 23GiB 메모리로 실행하는 Apple Silicon용 Rust 추론 엔진",
+          "title": "[무료 교재] 수학 기초부터 LLM·RAG까지 — 5권 163절 머신러닝 로드맵과 실습 코드 공개",
           "title_ko": null,
-          "summary": "핵심 요약 Inferrax 는 Rust와 Metal 4.1로 작성한 Apple Silicon 전용 LLM 추론 엔진 겸 OpenAI/Anthropic 호환 서버입니다. Python이나 MLX 런타임(Runtime), llama.cpp 없이 MLX SafeTensors 체크포인트를 바로 읽습니다. MoE 모델에서 선택된 전문가(expert)만 저장장치에서 읽어 크기가 정해진 GPU 캐시에 둡…",
+          "summary": "안녕하세요. 수학을 놓았던 비전공자로 시작해 정리한 무료 교재 「Zero to 머신러닝 딥러닝 Master」를 공개합니다. 위키독스에 연재 중이고, 브라우저에서 보는 버전은 mldict.net에 있습니다.",
           "summary_ko": null,
-          "url": "https://discuss.pytorch.kr/t/inferrax-95b-moe-23gib-apple-silicon-rust/12966",
+          "url": "https://discuss.pytorch.kr/t/llm-rag-5-163/13001",
           "source": "PyTorch Korea",
           "section": "💬 Community",
           "section_id": "community",
-          "published_at": "2026-12-24T14:00:26+09:00",
-          "popularity": 94,
+          "published_at": "2026-12-26T00:27:20+09:00",
+          "popularity": 100,
           "upvotes": 0,
-          "score": 23.84,
-          "importance_score": 10.29,
+          "score": 20.65,
+          "importance_score": 15.31,
           "matched_keywords": [
-            "ai",
             "llm",
-            "추론",
-            "모델"
+            "rag"
           ],
           "engagement": null
         }
@@ -208,49 +205,49 @@
   ],
   "items": [
     {
-      "id": "8c614fed9f1e02a819963eba8b0bfb7b",
+      "id": "1b741b0479e278b931f7522f34c8d8c4",
       "index": 1,
-      "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-      "title_ko": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-      "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generaliza…",
-      "summary_ko": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuni…",
-      "url": "https://huggingface.co/papers/2612.34004",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "title_ko": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "summary": "Writing a single algorithmic step into the weights of a looped transformer enables exact generalization to much larger mazes and strong performance across benchmarks, while gradient descent on the same architecture fail…",
+      "summary_ko": "Writing a single algorithmic step into the weights of a looped transformer enables exact generalization to much larger mazes and strong performance across benchmarks, while gradie…",
+      "url": "https://huggingface.co/papers/2612.41432",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-24T09:00:00+09:00",
-      "popularity": 112,
-      "upvotes": 37,
-      "score": 28.18,
-      "importance_score": 14.18,
+      "published_at": "2026-12-25T09:00:00+09:00",
+      "popularity": 190,
+      "upvotes": 8,
+      "score": 29.76,
+      "importance_score": 15.76,
       "matched_keywords": [
         "ai",
-        "fine-tuning",
-        "benchmark",
-        "foundation model",
-        "training"
+        "llm",
+        "transformer",
+        "reasoning",
+        "benchmark"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 37
+        "value": 8
       }
     },
     {
-      "id": "e8e0b5d54c723b580ea76d45bf184c5c",
+      "id": "f5635ef9e2584af5248f38685c210f1e",
       "index": 2,
-      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "title_ko": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts.",
-      "summary_ko": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts.",
-      "url": "https://huggingface.co/papers/2612.39766",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "title_ko": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
+      "summary_ko": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent a…",
+      "url": "https://huggingface.co/papers/2612.41450",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-24T09:00:00+09:00",
-      "popularity": 1650,
-      "upvotes": 199,
-      "score": 28.0,
-      "importance_score": 18.0,
+      "published_at": "2026-12-25T09:00:00+09:00",
+      "popularity": 231,
+      "upvotes": 101,
+      "score": 26.34,
+      "importance_score": 16.34,
       "matched_keywords": [
         "ai",
         "agent",
@@ -258,25 +255,25 @@
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 199
+        "value": 101
       }
     },
     {
-      "id": "a68938037bb28128b827f7edc9d7390d",
+      "id": "a8403b590086805721d792a3bc56f5e3",
       "index": 3,
-      "title": "EU AI 과학자문단 \"AI의 재귀적 자기개선 막을 국제 협약 필요\"",
+      "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
       "title_ko": null,
-      "summary": "유럽연합(EU)의 독립 AI 과학자문단이 AI 연구개발 자동화를 제한하고 재귀적 자기개선(RSI)을 막기 위한 국제 협약 체결을 촉구했다.",
+      "summary": "AI 코딩 에이전트 한 개를 96시간 가동하는 것보다 16개를 6시간씩 동시에 가동하는 것이 더 높은 성능을 낸다는 연구 결과가 나왔다.",
       "summary_ko": null,
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218867",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218878",
       "source": "AI Times",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-25T11:23:40+09:00",
-      "popularity": 100,
+      "published_at": "2026-12-26T10:49:14+09:00",
+      "popularity": 99,
       "upvotes": 0,
-      "score": 22.9,
-      "importance_score": 19.8,
+      "score": 22.71,
+      "importance_score": 19.52,
       "matched_keywords": [
         "ai",
         "연구"
@@ -284,56 +281,30 @@
       "engagement": null
     },
     {
-      "id": "834e7655494e0ea8ff799be6fab46b1f",
+      "id": "35bfb7e071677a828ba593cee23885fb",
       "index": 4,
-      "title": "[AI 선정 2026 국내 10대 뉴스]'수출 1조달러'·'AI發 해킹' 등",
+      "title": "교육용 AI 챗봇, 오히려 공부 방해…\"10대 인지 능력 떨어뜨려\"",
       "title_ko": null,
-      "summary": "〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 국내 10대 뉴스 가운데 공통적으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해 AI가 기술적 가능성을 넘어 국가 경제와 산업 경쟁력을 좌우하는 핵심 변수로 자리 잡았고, 다가오는 2027년은 AI를 실제 산업 생산성과 새로운 시장으로 연결하는 해가 될 가능성이 크다고 분석했다.",
+      "summary": "[지디넷코리아]학습을 더 쉽게 만들어주는 것으로 여겨지는 인공지능(AI) 챗봇이 오히려 학생들의 인지 능력에 부정적인 영향을 미칠 수 있다는 연구 결과가 나왔다.IT매체 디지털트렌드는 미국 캘리포니아대학교 샌프란시스코 캠퍼스(UCSF) 제이슨 나가타 교수가 이끄는 연구진이 교육용 AI 챗봇을 사용한 10대 청소년들이 그렇지 않은 청소년들보다 인지 능력 검사에서 현저히 낮은 점수를 받았다는…",
       "summary_ko": null,
-      "url": "https://www.etnews.com/20261224000254",
-      "source": "전자신문 IT",
+      "url": "https://zdnet.co.kr/view/?no=20261225163819",
+      "source": "ZDNet Korea",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-25T08:00:00+09:00",
-      "popularity": 89,
+      "published_at": "2026-12-26T10:16:34+09:00",
+      "popularity": 100,
       "upvotes": 0,
-      "score": 21.09,
-      "importance_score": 17.28,
+      "score": 22.7,
+      "importance_score": 19.4,
       "matched_keywords": [
         "ai",
-        "gpt"
+        "연구"
       ],
       "engagement": null
     },
     {
-      "id": "ef4f113605364ee9fb6974e1c7434a40",
-      "index": 5,
-      "title": "Sudhendra/pretrain-index — Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fle",
-      "title_ko": "Sudhendra/pretrain-index — Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fle",
-      "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-      "summary_ko": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-      "url": "https://github.com/Sudhendra/pretrain-index",
-      "source": "GitHub Trending",
-      "section": "🔥 Trending",
-      "section_id": "trending",
-      "published_at": "2026-12-25T07:58:28+09:00",
-      "popularity": 1798,
-      "upvotes": 1798,
-      "score": 39.69,
-      "importance_score": 32.87,
-      "matched_keywords": [
-        "ai",
-        "mcp",
-        "training"
-      ],
-      "engagement": {
-        "label": "Stars",
-        "value": 1798
-      }
-    },
-    {
       "id": "6a40907ac4f07b44075eb323bcd5bcc3",
-      "index": 6,
+      "index": 5,
       "title": "Catherineparker9921/huggingface-autotrain — Huggingface Autotrain; no-code model training CLI for the Windows desktop; dataset upload, hyperpara",
       "title_ko": "Catherineparker9921/huggingface-autotrain — Huggingface Autotrain; no-code model training CLI for the Windows desktop; dataset upload, hyperpara",
       "summary": "Huggingface Autotrain; no-code model training CLI for the Windows desktop; dataset upload, hyperparameter presets and Hub push, LoRA fine-tuning and task auto-selection. ML practitioners and developers.",
@@ -343,10 +314,10 @@
       "section": "🔥 Trending",
       "section_id": "trending",
       "published_at": "2026-12-24T23:16:01+09:00",
-      "popularity": 227,
-      "upvotes": 227,
-      "score": 38.38,
-      "importance_score": 23.75,
+      "popularity": 277,
+      "upvotes": 277,
+      "score": 36.7,
+      "importance_score": 19.7,
       "matched_keywords": [
         "ai",
         "huggingface",
@@ -356,30 +327,53 @@
       ],
       "engagement": {
         "label": "Stars",
-        "value": 227
+        "value": 277
       }
     },
     {
-      "id": "ef12e8dd432fc1450763ed9756efc48a",
+      "id": "c45e0648b2b76cfc3c8c20686e2990ca",
+      "index": 6,
+      "title": "erfanzar/inferrax — Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE model",
+      "title_ko": "erfanzar/inferrax — Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE model",
+      "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "summary_ko": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "url": "https://github.com/erfanzar/inferrax",
+      "source": "GitHub Trending",
+      "section": "🔥 Trending",
+      "section_id": "trending",
+      "published_at": "2026-12-26T09:01:52+09:00",
+      "popularity": 800,
+      "upvotes": 800,
+      "score": 35.84,
+      "importance_score": 32.28,
+      "matched_keywords": [
+        "llm",
+        "inference"
+      ],
+      "engagement": {
+        "label": "Stars",
+        "value": 800
+      }
+    },
+    {
+      "id": "196661d0965e33bde48ee4d3159e33b0",
       "index": 7,
-      "title": "Inferrax: 95B MoE 모델을 약 23GiB 메모리로 실행하는 Apple Silicon용 Rust 추론 엔진",
+      "title": "[무료 교재] 수학 기초부터 LLM·RAG까지 — 5권 163절 머신러닝 로드맵과 실습 코드 공개",
       "title_ko": null,
-      "summary": "핵심 요약 Inferrax 는 Rust와 Metal 4.1로 작성한 Apple Silicon 전용 LLM 추론 엔진 겸 OpenAI/Anthropic 호환 서버입니다. Python이나 MLX 런타임(Runtime), llama.cpp 없이 MLX SafeTensors 체크포인트를 바로 읽습니다. MoE 모델에서 선택된 전문가(expert)만 저장장치에서 읽어 크기가 정해진 GPU 캐시에 둡…",
+      "summary": "안녕하세요. 수학을 놓았던 비전공자로 시작해 정리한 무료 교재 「Zero to 머신러닝 딥러닝 Master」를 공개합니다. 위키독스에 연재 중이고, 브라우저에서 보는 버전은 mldict.net에 있습니다.",
       "summary_ko": null,
-      "url": "https://discuss.pytorch.kr/t/inferrax-95b-moe-23gib-apple-silicon-rust/12966",
+      "url": "https://discuss.pytorch.kr/t/llm-rag-5-163/13001",
       "source": "PyTorch Korea",
       "section": "💬 Community",
       "section_id": "community",
-      "published_at": "2026-12-24T14:00:26+09:00",
-      "popularity": 94,
+      "published_at": "2026-12-26T00:27:20+09:00",
+      "popularity": 100,
       "upvotes": 0,
-      "score": 23.84,
-      "importance_score": 10.29,
+      "score": 20.65,
+      "importance_score": 15.31,
       "matched_keywords": [
-        "ai",
         "llm",
-        "추론",
-        "모델"
+        "rag"
       ],
       "engagement": null
     }
