@@ -5,9 +5,27 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:22:03 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:55:26 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>질문: 모델 직접 배포 대신 여러 모델을 한 번에 부르는 쪽이 낫나요?</title>
+      <link>https://discuss.pytorch.kr/t/topic/13032</link>
+      <description>2026년 12월 27일. PyTorch 한국 커뮤니티에 올리는 정리 글. 1.</description>
+      <pubDate>Sun, 27 Dec 2026 22:36:10 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/topic/13032">PyTorch Korea</source>
+      <guid isPermaLink="false">0be9f86d6a85ad8b4c9e27bc7a4e1344</guid>
+    </item>
+    <item>
+      <title>Chronos-3: Amazon이 공개한, 휴일이나 배포 계획 같은 자연어 메모를 예측에 반영하는 시계열 파운데이션 모델</title>
+      <link>https://discuss.pytorch.kr/t/chronos-3-amazon/12920</link>
+      <description>핵심 요약 Amazon이 Chronos-3 소개 글 에서 시계열 파운데이션 모델 Chronos-3를 Apache 2.0 라이선스의 공개 가중치로 내놓았습니다. 크기는 25M부터 1.5B까지 5종입니다. 휴일, 매장 개점, 트래픽 이전처럼 숫자로 정리하기 어려운 정보를 자연어로 적어 넣으면 예측에 반영합니다.</description>
+      <pubDate>Sun, 27 Dec 2026 20:00:50 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/chronos-3-amazon/12920">PyTorch Korea</source>
+      <guid isPermaLink="false">6936f2e9b6efee68ca4ce3193813e72c</guid>
+    </item>
     <item>
       <title>Dexter-1: Steelman Labs가 공개한, LLM의 지시를 받아 마우스를 움직이는 0.8B 컴퓨터 사용 모델</title>
       <link>https://discuss.pytorch.kr/t/dexter-1-steelman-labs-llm-0-8b/12969</link>
@@ -439,24 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/thinking-machines-lab-tinker-rl-kl0/12867">PyTorch Korea</source>
       <guid isPermaLink="false">7071bd05f8316fe37ca06d3c8b3c5622</guid>
-    </item>
-    <item>
-      <title>RL-Kernel: 강화학습 사후 학습에서 롤아웃과 학습 엔진의 로그 확률을 비트 단위로 맞추는 연산자 라이브러리</title>
-      <link>https://discuss.pytorch.kr/t/rl-kernel/12847</link>
-      <description>핵심 요약 RL-Kernel 은 강화학습(RL) 사후 학습(post-training)용 연산자 라이브러리입니다. 롤아웃 엔진과 학습 엔진이 같은 결정론적 연산자를 쓰게 해서, 같은 토큰의 로그 확률(log probability)을 두 엔진이 비트 단위까지 똑같이 계산하게 합니다.</description>
-      <pubDate>Wed, 16 Dec 2026 08:30:55 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/rl-kernel/12847">PyTorch Korea</source>
-      <guid isPermaLink="false">bf837a2ed0a0c26bc49d888fb37f27c2</guid>
-    </item>
-    <item>
-      <title>[업데이트] AI 에이전트에서 셸 호출을 없앴는데, 테스트는 실패했습니다 — AITHOR Foundry</title>
-      <link>https://discuss.pytorch.kr/t/ai-aithor-foundry/12877</link>
-      <description>AI 에이전트가 사용자의 말을 그대로 컴퓨터 명령어로 실행한다면 어떨까요? 사용자가 입력할 수 있는 글자 수를 200자로 제한하더라도 위험한 명령어는 그보다 훨씬 짧을 수 있습니다. 지난 글 에 올린 LangGraph 예제가 딱 그랬습니다.</description>
-      <pubDate>Wed, 16 Dec 2026 13:22:10 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/ai-aithor-foundry/12877">PyTorch Korea</source>
-      <guid isPermaLink="false">7186a73dd3dc396cffdfb18ad3a24281</guid>
     </item>
   </channel>
 </rss>
