@@ -5,9 +5,27 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:26:37 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:41:51 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Neutrino-2, 16GB M5 맥북에서 사용이 가능하도록 Inkling 2 Mini를 4.8GB로 압축한 공개 모델 (단, 상업 이용은 조건부 무료)</title>
+      <link>https://discuss.pytorch.kr/t/neutrino-2-16gb-m5-inkling-2-mini-4-8gb/13016</link>
+      <description>핵심 요약 Fermion Research가 Neutrino-2 를 공개했습니다. Thinking Machines Lab의 26.4B 추론(reasoning) 모델 Inkling 2 Mini를 4.8GB로 압축했습니다. 16비트 가중치(52.1GB)의 약 11분의 1, 이미 4비트 위주로 양자화된 공식 배포판(19.5GB)의 약 4분의 1 크기입니다.</description>
+      <pubDate>Mon, 28 Dec 2026 08:30:32 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/neutrino-2-16gb-m5-inkling-2-mini-4-8gb/13016">PyTorch Korea</source>
+      <guid isPermaLink="false">65d86a60c4334e312351d30ffbbddbb4</guid>
+    </item>
+    <item>
+      <title>[2026/12/21 ~ 27] 이번 주에 살펴볼 만한 AI/ML 논문 모음</title>
+      <link>https://discuss.pytorch.kr/t/2026-12-21-27-ai-ml/13026</link>
+      <description>PyTorchKR​ 이번 주 선정된 10편의 논문들을 살펴보면, 대체적으로 AI가 스스로 코드를 작성하고 가중치와 검증기까지 개선하는 자율성의 범위를 넓히는 동시에, 이를 신뢰할 수 있게 뒷받침하는 검증·효율화·인간 중심 경계 설계를 정교화하는 트렌드를 살펴볼 수 있었습니다: 자율적 실행·자기 개선과 엄격한 검증·제어 체계의 결합 : 이번 주 논문들은 모델이 단순히 단일 응답을 생성하는 수…</description>
+      <pubDate>Mon, 28 Dec 2026 06:30:00 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/2026-12-21-27-ai-ml/13026">PyTorch Korea</source>
+      <guid isPermaLink="false">5bffca8f4cea0ad8bf51dbf1e7026732</guid>
+    </item>
     <item>
       <title>질문: 모델 직접 배포 대신 여러 모델을 한 번에 부르는 쪽이 낫나요?</title>
       <link>https://discuss.pytorch.kr/t/topic/13032</link>
@@ -439,24 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/gingerbread-house-llm-feat-artex-cve-bench/12884">PyTorch Korea</source>
       <guid isPermaLink="false">25217e79f821d9841e1b3a8050e776db</guid>
-    </item>
-    <item>
-      <title>Go 팀이 공개한 LLM 시대의 기여 정책: 직접 검토한 기여만 받고 AI 공동 저자 표기는 금지 (및 Lobsters 토론 정리)</title>
-      <link>https://discuss.pytorch.kr/t/go-llm-ai-lobsters/12880</link>
-      <description>핵심 요약 Go 팀은 2026년 12월 14일 블로그 글 Go Contributions in the LLM Era 에서 새 기여 정책을 밝혔습니다. 기여자는 직접 검토하고 바뀐 코드를 한 줄씩 설명할 수 있어야 리뷰를 요청할 수 있습니다. Go 팀에 따르면 최근 3개월 동안 들어온 CL은 1년 전 같은 기간의 두 배를 넘었습니다.</description>
-      <pubDate>Wed, 16 Dec 2026 18:00:26 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/go-llm-ai-lobsters/12880">PyTorch Korea</source>
-      <guid isPermaLink="false">5f18116e7b3a30748cac745380392ddc</guid>
-    </item>
-    <item>
-      <title>Thinking Machines Lab, Tinker의 RL 학습기와 샘플러 출력을 비트 단위로 맞춘 KL0 적용 (단, 일부 모델 제외)</title>
-      <link>https://discuss.pytorch.kr/t/thinking-machines-lab-tinker-rl-kl0/12867</link>
-      <description>핵심 요약 Thinking Machines Lab이 Zero Train-Inference Mismatch on Tinker 글에서 Tinker의 KL0 기능을 발표했습니다. KL0는 강화학습(RL)에서 학습기와 샘플러가 같은 토큰에 비트 단위로 같은 로그 확률을 내게 하며, 대부분의 모델에 기본으로 켜졌습니다.</description>
-      <pubDate>Wed, 16 Dec 2026 11:30:49 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/thinking-machines-lab-tinker-rl-kl0/12867">PyTorch Korea</source>
-      <guid isPermaLink="false">7071bd05f8316fe37ca06d3c8b3c5622</guid>
     </item>
   </channel>
 </rss>
