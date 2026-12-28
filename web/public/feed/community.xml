@@ -5,9 +5,27 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 16:49:47 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:41:57 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Epoch AI, 노트북용 40B 미만 오픈 모델과 프런티어 모델의 성능 격차를 평균 11.2개월로 추정한 연구 결과 발표</title>
+      <link>https://discuss.pytorch.kr/t/epoch-ai-40b-11-2/13014</link>
+      <description>핵심 요약 Epoch AI는 2026년 12월 22일 공개한 데이터 분석 에서, 노트북용 오픈 웨이트 모델이 종합 성능 지수(ECI)에서 프런티어 모델 수준에 평균 11.2개월 뒤 도달한다고 추정했습니다. 노트북용은 48GB 맥북 프로에 올릴 수 있는 40B 미만 모델을 가리킵니다. 11.2개월은 2024년 1월부터의 평균입니다.</description>
+      <pubDate>Mon, 28 Dec 2026 20:00:22 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/epoch-ai-40b-11-2/13014">PyTorch Korea</source>
+      <guid isPermaLink="false">e9a1a3004b174939c960c71cc85eb284</guid>
+    </item>
+    <item>
+      <title>Aspas Labs, H100 한 장으로 사전 학습한 브라질 포르투갈어 중심 1.1B 모델 Pascal Mini Base 공개 (단, 라이선스 미정)</title>
+      <link>https://discuss.pytorch.kr/t/aspas-labs-h100-1-1b-pascal-mini-base/13040</link>
+      <description>핵심 요약 브라질의 독립 연구소 Aspas Labs가 Pascal Mini Base 를 공개했습니다. 브라질 포르투갈어와 영어, 코드를 150억 토큰만큼 처음부터 학습한 1.1B 기본 모델(Base Model)입니다. H100을 한 번에 한 장씩만 썼고, 사전 학습에 든 GPU 대여 비용은 정가 기준으로 약 539달러입니다.</description>
+      <pubDate>Mon, 28 Dec 2026 19:00:02 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/aspas-labs-h100-1-1b-pascal-mini-base/13040">PyTorch Korea</source>
+      <guid isPermaLink="false">237bcb4b5403dfe17f301bdc0d486432</guid>
+    </item>
     <item>
       <title>AI 직업 노출도 점수의 한계와 2027년에 지켜볼 4가지 추세: Cohere Labs가 공개한 연구 및 블로그 글 정리</title>
       <link>https://discuss.pytorch.kr/t/ai-2027-4-cohere-labs/13018</link>
@@ -439,24 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/anthropic-ai-ai-0-3-1-p-pdf-17p/12882">PyTorch Korea</source>
       <guid isPermaLink="false">036767f215ef33a200a4705ade97a09d</guid>
-    </item>
-    <item>
-      <title>Google, 결정 모델 Gemini Decision 2 출시: AA Decision Index 66 → 79 (입력 1M 토큰당 $0.10 유지)</title>
-      <link>https://discuss.pytorch.kr/t/google-gemini-decision-2-aa-decision-index-66-79-1m-0-10/12879</link>
-      <description>핵심 요약 Google이 2026년 12월 15일 Gemini Decision 2 발표 글 에서 문장 대신 선택지별 확률을 돌려주는 두 번째 결정 모델을 출시했습니다. Google 표에서 Artificial Analysis Decision Index는 Gemini Decision 1의 66점에서 79점으로 올랐고, API 응답 지연 시간(end-to-end)은 120~170ms입니다.</description>
-      <pubDate>Thu, 17 Dec 2026 14:30:41 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/google-gemini-decision-2-aa-decision-index-66-79-1m-0-10/12879">PyTorch Korea</source>
-      <guid isPermaLink="false">86014ba025bee7fbfe4031224f677cfd</guid>
-    </item>
-    <item>
-      <title>프롬프트 엔지니어링과 에이전트를 활용한 소프트웨어 개발: LLM 동작 원리부터 에이전트 코드 검증까지 다룬 무료 온라인 교재</title>
-      <link>https://discuss.pytorch.kr/t/llm/12878</link>
-      <description>핵심 요약 프롬프트 엔지니어링과 에이전트를 활용한 소프트웨어 개발 은 Oleg Gurov 가 공개한 무료 교재입니다. 언어 모델이 다음 토큰을 고르는 원리부터 코딩 에이전트에게 맡긴 작업을 명세, 인수 테스트, 독립 리뷰로 검증하는 절차까지 4부 72개 장에 담았습니다.</description>
-      <pubDate>Thu, 17 Dec 2026 11:30:03 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/llm/12878">PyTorch Korea</source>
-      <guid isPermaLink="false">5bd8870248cb1d7a2baedae2a15a0a43</guid>
     </item>
   </channel>
 </rss>
