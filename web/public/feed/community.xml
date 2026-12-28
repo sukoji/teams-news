@@ -5,9 +5,36 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:37:34 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:49:47 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>AI 직업 노출도 점수의 한계와 2027년에 지켜볼 4가지 추세: Cohere Labs가 공개한 연구 및 블로그 글 정리</title>
+      <link>https://discuss.pytorch.kr/t/ai-2027-4-cohere-labs/13018</link>
+      <description>핵심 요약 Cohere Labs는 AI 노출도 점수를 검토한 논문 에서, 2023년 논문 'GPTs are GPTs'의 점수가 원래 측정 범위를 넘어 정책 근거로 쓰인다고 지적합니다. 노출도(exposure)는 한 직업의 업무 중 LLM의 도움으로 더 빨리 끝낼 수 있는 업무의 비율입니다. 가장 널리 인용되는 "미국 노동자의 80%"는 업무의 10% 이상이 노출된 직업에 속한 사람의 비율입…</description>
+      <pubDate>Mon, 28 Dec 2026 15:30:38 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/ai-2027-4-cohere-labs/13018">PyTorch Korea</source>
+      <guid isPermaLink="false">7554c5fe6e6318829ca9d9d7ef92b9b8</guid>
+    </item>
+    <item>
+      <title>Attention Lab: 여러 LLM 어텐션 기법들(83개)의 연산 과정을 시각화 및 비교하는 사이트 (by PyTorchKR🇰🇷)</title>
+      <link>https://discuss.pytorch.kr/t/attention-lab-llm-83-by-pytorchkr/13010</link>
+      <description>핵심 요약 Attention Lab 은 초기 어텐션부터 최신 LLM의 희소 어텐션과 선형 어텐션까지, 어텐션 기법 83개를 단계별로 계산하고 비교하는 웹 사이트입니다. ( Disclaimer: GPT-6.2 Astra 모델 성능 확인을 겸하여 제가 만들었으며, 설치 없이 한국어와 영어로 사용해보실 수 있습니다.</description>
+      <pubDate>Mon, 28 Dec 2026 14:00:05 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/attention-lab-llm-83-by-pytorchkr/13010">PyTorch Korea</source>
+      <guid isPermaLink="false">f1cc7a25b6635782b8a11627195edbdf</guid>
+    </item>
+    <item>
+      <title>Anthropic, AI가 AI 연구를 바꾸는 방식에 대한 사내 측정 결과 공개: AI R&amp;D 51%에서 AI가 대부분 수행 (단, 사람이 감독)</title>
+      <link>https://discuss.pytorch.kr/t/anthropic-ai-ai-ai-r-d-51-ai/13019</link>
+      <description>핵심 요약 Anthropic이 How AI is changing AI research 글에서 사내 AI 연구의 자동화 수준을 측정한 결과를 공개했습니다. AI 연구개발(R&amp;D) 업무 중 사람이 큰 방향을 지시하고 감독하며 AI가 작업 대부분을 수행하는 비율(0~5단계 중 4단계, AL4)은 2월 1% 미만에서 11월 말 51%로 늘었습니다.</description>
+      <pubDate>Mon, 28 Dec 2026 11:30:25 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/anthropic-ai-ai-ai-r-d-51-ai/13019">PyTorch Korea</source>
+      <guid isPermaLink="false">9d1663facb7622edfbff439cd2beccd6</guid>
+    </item>
     <item>
       <title>Neutrino-2, 16GB M5 맥북에서 사용이 가능하도록 Inkling 2 Mini를 4.8GB로 압축한 공개 모델 (단, 상업 이용은 조건부 무료)</title>
       <link>https://discuss.pytorch.kr/t/neutrino-2-16gb-m5-inkling-2-mini-4-8gb/13016</link>
@@ -430,33 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/llm/12878">PyTorch Korea</source>
       <guid isPermaLink="false">5bd8870248cb1d7a2baedae2a15a0a43</guid>
-    </item>
-    <item>
-      <title>AI &amp; Economy ATLAS 2.0: Google Gemini 사용 기록 6천만 건을 경제 통계 분류 체계에 맞춰 분석한 보고서 [영문/PDF/69p]</title>
-      <link>https://discuss.pytorch.kr/t/ai-economy-atlas-2-0-google-gemini-6-pdf-69p/12883</link>
-      <description>핵심 요약 Google은 ATLAS 2.0 보고서 에서 Gemini 앱, 검색의 AI Mode, Gemini API의 비식별 대화 60,311,896건을 직업, 일상 활동, 국가와 지역별로 분류해 분석했습니다. 4월 데이터로 만든 ATLAS 1.0보다 표본이 약 4.1배 큽니다.</description>
-      <pubDate>Thu, 17 Dec 2026 08:01:00 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/ai-economy-atlas-2-0-google-gemini-6-pdf-69p/12883">PyTorch Korea</source>
-      <guid isPermaLink="false">0bde2ae778cefab7ef5ca85cdd5e3f2c</guid>
-    </item>
-    <item>
-      <title>LLM 추론 엔진 밑바닥부터 만들기 (Building an LLM Inference Engine from Scratch)</title>
-      <link>https://discuss.pytorch.kr/t/llm-building-an-llm-inference-engine-from-scratch/12790</link>
-      <description>Eason Huang 님의 허락을 받아 ' Building an LLM Inference Engine from Scratch ' 글을 번역하여 공유합니다. 원문은 2026년 11월 20일에 게시되었고, 이 번역은 2026년 12월 5일 수정본을 기준으로 합니다.</description>
-      <pubDate>Wed, 16 Dec 2026 19:30:33 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/llm-building-an-llm-inference-engine-from-scratch/12790">PyTorch Korea</source>
-      <guid isPermaLink="false">754f3412eb91d453aed7a40f89c614ad</guid>
-    </item>
-    <item>
-      <title>Gingerbread House: LLM 공격 에이전트를 실제 서버가 아닌 격리된 섀도 복제본으로 유인하는 소스 기반 허니팟 (feat. ARTEX, CVE-Bench)</title>
-      <link>https://discuss.pytorch.kr/t/gingerbread-house-llm-feat-artex-cve-bench/12884</link>
-      <description>핵심 요약 숭실대학교 연구팀이 11월에 arXiv에 올린 논문입니다. AI 해킹 에이전트를 막는 대신, 공격자로 판정되는 순간부터 진짜 서버와 똑같이 생긴 격리된 복제본(섀도, shadow)으로 몰래 보내는 방어 방식을 다룹니다. 제목의 과자집(Gingerbread House)은 헨젤과 그레텔 이야기에서 따온 것으로, 미끼로 끌어들인 뒤 진짜 집과 분리된 곳에 가둔다는 뜻입니다.</description>
-      <pubDate>Wed, 16 Dec 2026 17:30:38 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/gingerbread-house-llm-feat-artex-cve-bench/12884">PyTorch Korea</source>
-      <guid isPermaLink="false">25217e79f821d9841e1b3a8050e776db</guid>
     </item>
   </channel>
 </rss>
