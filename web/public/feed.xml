@@ -5,9 +5,54 @@
     <link>https://sukoji.github.io/teams-news/feed</link>
     <description>Latest 50 keyword-matched items from the growing archive.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:35:52 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:13:07 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>2DSD: UC Berkeley 연구진이 공개한, 루프 언어 모델을 토큰과 루프 두 축에서 가속하는 추측 디코딩</title>
+      <link>https://discuss.pytorch.kr/t/2dsd-uc-berkeley/13052</link>
+      <description>핵심 요약 2DSD 는 같은 층을 여러 번 반복해 계산하는 루프 언어 모델(Looped Language Model)의 생성 속도를 높이는 구현입니다. 다음 토큰을 미리 추측하고 나중에 검증하는 추측 디코딩(Speculative Decoding)을 사용합니다. UC Berkeley와 FuriosaAI 등의 연구진이 논문, vLLM 포크, 모델 가중치를 함께 공개했습니다.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:42 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/2dsd-uc-berkeley/13052">PyTorch Korea</source>
+      <guid isPermaLink="false">a60a57663850bd50ac28bab22c95853c</guid>
+    </item>
+    <item>
+      <title>구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=218989</link>
+      <description>구글이 해커의 공격으로 최고급 AI 모델인 \'제미나이 4 카본\'과 고속 처리 모델인 \'하이드로젠\'의 코드를 탈취당했다.</description>
+      <pubDate>Wed, 30 Dec 2026 06:52:10 +0900</pubDate>
+      <category>news</category>
+      <source url="https://www.aitimes.com/news/articleView.html?idxno=218989">AI Times</source>
+      <guid isPermaLink="false">cbe12595b6b4a66d13c449567df35157</guid>
+    </item>
+    <item>
+      <title>일 디지털청, 2027년도 예산안 9366억엔 각의 결정 '역대 최대 규모'</title>
+      <link>https://zdnet.co.kr/view/?no=20261230014656</link>
+      <description>[지디넷코리아]일본 정부가 2027년도 디지털청 예산안을 역대 최대인 9366억엔 규모로 각의 결정하고 인공지능(AI) 기반 행정 전환에 속도를 낸다.</description>
+      <pubDate>Wed, 30 Dec 2026 01:46:56 +0900</pubDate>
+      <category>news</category>
+      <source url="https://zdnet.co.kr/view/?no=20261230014656">ZDNet Korea</source>
+      <guid isPermaLink="false">6b046dbec01eb1ee18c6b2f8d37867e4</guid>
+    </item>
+    <item>
+      <title>Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models</title>
+      <link>https://huggingface.co/papers/2612.45073</link>
+      <description>US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and…</description>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.45073">Hugging Face Papers</source>
+      <guid isPermaLink="false">d48de3e8a37e5d61c2fff836fee731b3</guid>
+    </item>
+    <item>
+      <title>TailRemote - 별도 앱 설치 없이 브라우저로 접속하는 0.5MB 원격 데스크톱</title>
+      <link>https://news.hada.io/topic?id=39968&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <description>원격으로 제어할 컴퓨터에만 설치하면 휴대폰, 태블릿, 다른 PC에서 별도 앱 없이 브라우저로 접속 해 화면을 보고 조작할 수 있는 오픈소스 원격 데스크톱 Tailscale이나 기존 VPN, LAN에서 링크를 열거나 QR 코드를 스캔하면 연결되며, 별도 서비스 가입이나 전용 중계 서버 없이 WebRTC로 화면과 소리를 직접 전송 Google의 libwebrtc 대신 C로 자체 구현한 WebR…</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:03 +0900</pubDate>
+      <category>news</category>
+      <source url="https://news.hada.io/topic?id=39968&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news">GeekNews</source>
+      <guid isPermaLink="false">68a7d83578f352133f1b0c24ee0c52a9</guid>
+    </item>
     <item>
       <title>AYproject/XIAO-Robot-Lab — Lightweight embodied AI for a spare Android phone. Meet Spark, a desk pet that can see and talk. Add</title>
       <link>https://github.com/AYproject/XIAO-Robot-Lab</link>
@@ -412,51 +457,6 @@
       <category>news</category>
       <source url="https://www.etnews.com/20261229000346">전자신문 IT</source>
       <guid isPermaLink="false">6905f208cc0fbffc9512bb35355d4cdb</guid>
-    </item>
-    <item>
-      <title>TerraWeld: Persistent 3D Worlds from Imperfect Generated Views</title>
-      <link>https://huggingface.co/papers/2612.42213</link>
-      <description>World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints.</description>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.42213">Hugging Face Papers</source>
-      <guid isPermaLink="false">f2c3fb8b8e4208fba0dd2934c230f604</guid>
-    </item>
-    <item>
-      <title>FileMem: Remembering Personal Files at the Right Level of Detail</title>
-      <link>https://huggingface.co/papers/2612.42665</link>
-      <description>FileMem stores observations at multiple fidelities and selectively inspects source regions to answer claims, improving file retrieval and answer accuracy while reducing unsupporte…</description>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.42665">Hugging Face Papers</source>
-      <guid isPermaLink="false">be12a98ab967ffbba5ef59ae3f269808</guid>
-    </item>
-    <item>
-      <title>Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation</title>
-      <link>https://huggingface.co/papers/2612.45387</link>
-      <description>A multi-robot manipulation framework separates coordination from control using a shared predictive Brain that aligns with future multi-view 3D features and guides independently ad…</description>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.45387">Hugging Face Papers</source>
-      <guid isPermaLink="false">30f64447d2cda688fa00a19519a41725</guid>
-    </item>
-    <item>
-      <title>래블업이 공개한, microVM 격리와 캐시 분리 관점에서 바라본 에이전틱 AI 보안 아키텍처 리포트 [국문/PDF/35p]</title>
-      <link>https://discuss.pytorch.kr/t/microvm-ai-pdf-35p/13050</link>
-      <description>핵심 요약 래블업의 기술 리포트 는 여러 조직이 하나의 서버에서 AI 에이전트를 함께 운영 할 때 생기는 4가지 위협들과, 이를 막는 데 드는 메모리와 지연 비용 등 을 정리한 35쪽짜리 문서입니다. 설계 원칙은 래블업 제품에 적용한 사례로 설명합니다.</description>
-      <pubDate>Tue, 29 Dec 2026 15:30:02 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/microvm-ai-pdf-35p/13050">PyTorch Korea</source>
-      <guid isPermaLink="false">75b7e3d6e1416de26b3e82f2074775da</guid>
-    </item>
-    <item>
-      <title>[신년사] 김기문 중기중앙회장 “대기업 중심의 성장만으로는 한계”…K자 양극화 극복에 총력</title>
-      <link>https://www.etnews.com/20261229000404</link>
-      <description>김기문 중소기업중앙회장이 경제 성장의 성과가 일부 대기업과 특정 산업에 집중되는 'K자 양극화'가 성장동력을 약화시킬 수 있다고 경고했다. 중기중앙회는 내년을 '균형 있는 성장'의 해로 정하고 협동조합 공동협상 제도 마련과 제조 현장의 인공지능(AI) 실증 지원 등 6대 과제를 추진한다.</description>
-      <pubDate>Tue, 29 Dec 2026 16:07:39 +0900</pubDate>
-      <category>news</category>
-      <source url="https://www.etnews.com/20261229000404">전자신문 IT</source>
-      <guid isPermaLink="false">7f53c882d940578273ec659808ee2bda</guid>
     </item>
   </channel>
 </rss>

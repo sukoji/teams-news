@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:35:52 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:13:07 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>2DSD: UC Berkeley 연구진이 공개한, 루프 언어 모델을 토큰과 루프 두 축에서 가속하는 추측 디코딩</title>
+      <link>https://discuss.pytorch.kr/t/2dsd-uc-berkeley/13052</link>
+      <description>핵심 요약 2DSD 는 같은 층을 여러 번 반복해 계산하는 루프 언어 모델(Looped Language Model)의 생성 속도를 높이는 구현입니다. 다음 토큰을 미리 추측하고 나중에 검증하는 추측 디코딩(Speculative Decoding)을 사용합니다. UC Berkeley와 FuriosaAI 등의 연구진이 논문, vLLM 포크, 모델 가중치를 함께 공개했습니다.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:42 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/2dsd-uc-berkeley/13052">PyTorch Korea</source>
+      <guid isPermaLink="false">a60a57663850bd50ac28bab22c95853c</guid>
+    </item>
     <item>
       <title>MOBIUS-1 Flash: vLLM Semantic Router 팀이 공개한, 일부 층을 두 번 실행하는 9B 결정 모델</title>
       <link>https://discuss.pytorch.kr/t/mobius-1-flash-vllm-semantic-router-9b/13066</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/open-skydive-opensky/12901">PyTorch Korea</source>
       <guid isPermaLink="false">2f3826564301086a0a56a44fc1a51ae2</guid>
-    </item>
-    <item>
-      <title>code-proof: Meta가 공개한, 코딩 에이전트가 Lean 4로 버그를 찾고 C 코드의 정확성까지 증명하는 스킬</title>
-      <link>https://discuss.pytorch.kr/t/code-proof-meta-lean-4-c/12866</link>
-      <description>핵심 요약 Meta Superintelligence Labs가 Code Proof For Everybody 글과 함께, AI 에이전트가 Lean 4로 코드의 성질을 증명하도록 돕는 저장소 3개를 공개했습니다. 에이전트 스킬 code-proof , 그 이론 기반인 Leanified Hoare Logic(LHL) , C 코드 검증기 ProofCert 입니다.</description>
-      <pubDate>Sat, 19 Dec 2026 10:00:58 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/code-proof-meta-lean-4-c/12866">PyTorch Korea</source>
-      <guid isPermaLink="false">06745eec741770b63915fb960ac39eea</guid>
     </item>
   </channel>
 </rss>
