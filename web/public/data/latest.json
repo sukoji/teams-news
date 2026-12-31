@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T12:13:23.508892+09:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T12:22:19.957097+09:00",
   "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
   "item_count": 7,
   "sections": [
@@ -21,10 +21,10 @@
           "section": "📄 Papers",
           "section_id": "papers",
           "published_at": "2026-12-30T09:00:00+09:00",
-          "popularity": 15,
-          "upvotes": 5,
-          "score": 26.65,
-          "importance_score": 16.98,
+          "popularity": 50,
+          "upvotes": 18,
+          "score": 25.8,
+          "importance_score": 11.8,
           "matched_keywords": [
             "ai",
             "llm",
@@ -34,34 +34,32 @@
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 5
+            "value": 18
           }
         },
         {
-          "id": "cb04dd6c7e47a212f2dec2e22f0129dc",
+          "id": "be8cee4d1c9ba11e9e331dd60c8f63c5",
           "index": 2,
-          "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
-          "title_ko": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
-          "summary": "Code2Pref uses executable visual code constraints to construct multimodal preference data, improving reward model evaluation and reinforcement learning for text-to-image diffusion models.",
-          "summary_ko": "Code2Pref uses executable visual code constraints to construct multimodal preference data, improving reward model evaluation and reinforcement learning for text-to-image diffusion…",
-          "url": "https://huggingface.co/papers/2612.45136",
+          "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+          "title_ko": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+          "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation.",
+          "summary_ko": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation.",
+          "url": "https://huggingface.co/papers/2612.47191",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-29T09:00:00+09:00",
-          "popularity": 41,
-          "upvotes": 18,
-          "score": 23.21,
-          "importance_score": 11.21,
+          "published_at": "2026-12-31T09:00:00+09:00",
+          "popularity": 70,
+          "upvotes": 21,
+          "score": 25.09,
+          "importance_score": 21.38,
           "matched_keywords": [
             "ai",
-            "multimodal",
-            "diffusion",
-            "reinforcement learning"
+            "multimodal"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 18
+            "value": 21
           }
         }
       ]
@@ -71,46 +69,47 @@
       "title": "📰 News",
       "items": [
         {
-          "id": "4396f9cee88721ea833e03fe54f51439",
+          "id": "442bcd414a463e1ecf3eeecc2cca3dd1",
           "index": 3,
-          "title": "구글도 뚫렸다…해킹에 '제미나이 4' 2종 코드 털려",
+          "title": "술레이먼 \"2027년 AI 통제 불능 사고 발생...개발 일시 중단 합의할 것\"",
           "title_ko": null,
-          "summary": "구글의 인공지능(AI) 모델 '제미나이'의 코드 일부가 성탄절 연휴 기간 해킹으로 유출돼 미 연방수사국(FBI)이 수사에 나섰다. 이는 미국의 주요 거대 기술기업의 최첨단 AI 모델 코드가 탈취당한 사실이 공개된 첫 사례다. 구글 모회사 알파벳은 제미나이 AI 모델을 구동하는 독립형 클라우드 환경에 무단 침입이 발생했다고 29일(현지시간) 미국 증권거래위원회(SEC)에 공시했다.",
+          "summary": "무스타파 술레이먼 마이크로소프트(MS) AI CEO가 2027년 AI가 인간의 통제에서 벗어나는 중대한 사고가 발생하고, 대형 재난을 계기로 주요국이 AI 개발을 일시 중단하는 데 합의할 것으로 전망했다.",
           "summary_ko": null,
-          "url": "https://www.etnews.com/20261230000041",
-          "source": "전자신문 IT",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219042",
+          "source": "AI Times",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-30T06:31:27+09:00",
-          "popularity": 88,
+          "published_at": "2026-12-31T12:06:13+09:00",
+          "popularity": 100,
           "upvotes": 0,
-          "score": 20.61,
-          "importance_score": 16.43,
+          "score": 19.94,
+          "importance_score": 19.89,
           "matched_keywords": [
-            "ai",
-            "모델"
+            "ai"
           ],
           "engagement": null
         },
         {
-          "id": "9736d1ced868c1fff375d03765687c39",
+          "id": "e2bdb6572cffe7e25e81b0de3b99c746",
           "index": 4,
-          "title": "챗GPT가 추천한 등산로인데… 美 남성, AI 지도 보고 가다 9m 낭떠러지 추락",
+          "title": "정부, 내년 GPU 3.3만장 배분…프론티어AI 개발에 8000장 투입",
           "title_ko": null,
-          "summary": "미국의 한 등산객이 생성형 인공지능(AI) 챗봇 챗GPT를 통해 등산 코스를 짰다가 약 9m 높이에서 추락해 중상을 입는 사고를 당했다. 챗GPT가 실제 지형과 다른 정보를 바탕으로 존재하지 않는 지름길을 안내한 것으로 알려졌다. 28일(현지시간) 미국 폭스뉴스에 따르면 사고는 지난 7월 11일 캘리포니아주 모노 카운티의 시에라 네바다 산맥에 위치한 카슨 피크에서 발생했다.",
+          "summary": "AI 경쟁이 모델 개발을 넘어 추론·에이전트 등으로 확장되면서, 연구·산업 현장의 AI 컴퓨팅 수요는 빠르게 증가하고 있다. 이에 정부는 확보한 대규모 컴퓨팅 자원을 국가 AI 전략과 현장 수요에 맞게 배분하고, 현장의 편의와 활용성을 보다 높인다는 전략이다.",
           "summary_ko": null,
-          "url": "https://www.etnews.com/20261229000358",
+          "url": "https://www.etnews.com/20261230000369",
           "source": "전자신문 IT",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2026-12-30T06:00:00+09:00",
-          "popularity": 86,
+          "published_at": "2026-12-30T16:00:00+09:00",
+          "popularity": 73,
           "upvotes": 0,
-          "score": 20.3,
-          "importance_score": 16.01,
+          "score": 22.06,
+          "importance_score": 8.81,
           "matched_keywords": [
             "ai",
-            "gpt"
+            "추론",
+            "연구",
+            "모델"
           ],
           "engagement": null
         }
@@ -131,18 +130,18 @@
           "source": "GitHub Trending",
           "section": "🔥 Trending",
           "section_id": "trending",
-          "published_at": "2026-12-30T10:38:38+09:00",
-          "popularity": 398,
-          "upvotes": 398,
-          "score": 33.63,
-          "importance_score": 30.3,
+          "published_at": "2026-12-31T11:04:49+09:00",
+          "popularity": 457,
+          "upvotes": 457,
+          "score": 34.18,
+          "importance_score": 30.91,
           "matched_keywords": [
             "llm",
             "inference"
           ],
           "engagement": {
             "label": "Stars",
-            "value": 398
+            "value": 457
           }
         },
         {
@@ -157,10 +156,10 @@
           "section": "🔥 Trending",
           "section_id": "trending",
           "published_at": "2026-12-28T17:08:33+09:00",
-          "popularity": 164,
-          "upvotes": 164,
-          "score": 31.87,
-          "importance_score": 17.87,
+          "popularity": 187,
+          "upvotes": 187,
+          "score": 32.33,
+          "importance_score": 18.33,
           "matched_keywords": [
             "ai",
             "llm",
@@ -169,7 +168,7 @@
           ],
           "engagement": {
             "label": "Stars",
-            "value": 164
+            "value": 187
           }
         }
       ]
@@ -179,25 +178,26 @@
       "title": "💬 Community",
       "items": [
         {
-          "id": "a60a57663850bd50ac28bab22c95853c",
+          "id": "f239b10101401e2257f59983bd56b406",
           "index": 7,
-          "title": "2DSD: UC Berkeley 연구진이 공개한, 루프 언어 모델을 토큰과 루프 두 축에서 가속하는 추측 디코딩",
+          "title": "일본 NII, 분야별 강화학습 모델 3개를 하나로 합친 8B 추론 모델 LLM-jp-4.2 공개",
           "title_ko": null,
-          "summary": "핵심 요약 2DSD 는 같은 층을 여러 번 반복해 계산하는 루프 언어 모델(Looped Language Model)의 생성 속도를 높이는 구현입니다. 다음 토큰을 미리 추측하고 나중에 검증하는 추측 디코딩(Speculative Decoding)을 사용합니다. UC Berkeley와 FuriosaAI 등의 연구진이 논문, vLLM 포크, 모델 가중치를 함께 공개했습니다.",
+          "summary": "핵심 요약 LLM-jp-4.2 8B 는 일본 국립정보학연구소(NII)가 이끄는 LLM-jp 프로젝트에서 2026년 12월 25일에 공개한 추론(reasoning) 모델입니다. 약 86억 개의 파라미터에 65,536 토큰의 컨텍스트를 지원하며, 가중치의 라이선스는 Apache 2.0입니다.",
           "summary_ko": null,
-          "url": "https://discuss.pytorch.kr/t/2dsd-uc-berkeley/13052",
+          "url": "https://discuss.pytorch.kr/t/nii-3-8b-llm-jp-4-2/13017",
           "source": "PyTorch Korea",
           "section": "💬 Community",
           "section_id": "community",
-          "published_at": "2026-12-30T08:30:42+09:00",
-          "popularity": 99,
+          "published_at": "2026-12-30T18:30:19+09:00",
+          "popularity": 97,
           "upvotes": 0,
-          "score": 28.13,
-          "importance_score": 18.35,
+          "score": 27.98,
+          "importance_score": 12.26,
           "matched_keywords": [
-            "ai",
             "llm",
+            "추론",
             "연구",
+            "reasoning",
             "모델"
           ],
           "engagement": null
@@ -218,10 +218,10 @@
       "section": "📄 Papers",
       "section_id": "papers",
       "published_at": "2026-12-30T09:00:00+09:00",
-      "popularity": 15,
-      "upvotes": 5,
-      "score": 26.65,
-      "importance_score": 16.98,
+      "popularity": 50,
+      "upvotes": 18,
+      "score": 25.8,
+      "importance_score": 11.8,
       "matched_keywords": [
         "ai",
         "llm",
@@ -231,77 +231,76 @@
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 5
-      }
-    },
-    {
-      "id": "cb04dd6c7e47a212f2dec2e22f0129dc",
-      "index": 2,
-      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
-      "title_ko": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
-      "summary": "Code2Pref uses executable visual code constraints to construct multimodal preference data, improving reward model evaluation and reinforcement learning for text-to-image diffusion models.",
-      "summary_ko": "Code2Pref uses executable visual code constraints to construct multimodal preference data, improving reward model evaluation and reinforcement learning for text-to-image diffusion…",
-      "url": "https://huggingface.co/papers/2612.45136",
-      "source": "Hugging Face Papers",
-      "section": "📄 Papers",
-      "section_id": "papers",
-      "published_at": "2026-12-29T09:00:00+09:00",
-      "popularity": 41,
-      "upvotes": 18,
-      "score": 23.21,
-      "importance_score": 11.21,
-      "matched_keywords": [
-        "ai",
-        "multimodal",
-        "diffusion",
-        "reinforcement learning"
-      ],
-      "engagement": {
-        "label": "Upvotes",
         "value": 18
       }
     },
     {
-      "id": "4396f9cee88721ea833e03fe54f51439",
-      "index": 3,
-      "title": "구글도 뚫렸다…해킹에 '제미나이 4' 2종 코드 털려",
-      "title_ko": null,
-      "summary": "구글의 인공지능(AI) 모델 '제미나이'의 코드 일부가 성탄절 연휴 기간 해킹으로 유출돼 미 연방수사국(FBI)이 수사에 나섰다. 이는 미국의 주요 거대 기술기업의 최첨단 AI 모델 코드가 탈취당한 사실이 공개된 첫 사례다. 구글 모회사 알파벳은 제미나이 AI 모델을 구동하는 독립형 클라우드 환경에 무단 침입이 발생했다고 29일(현지시간) 미국 증권거래위원회(SEC)에 공시했다.",
-      "summary_ko": null,
-      "url": "https://www.etnews.com/20261230000041",
-      "source": "전자신문 IT",
-      "section": "📰 News",
-      "section_id": "news",
-      "published_at": "2026-12-30T06:31:27+09:00",
-      "popularity": 88,
-      "upvotes": 0,
-      "score": 20.61,
-      "importance_score": 16.43,
+      "id": "be8cee4d1c9ba11e9e331dd60c8f63c5",
+      "index": 2,
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "title_ko": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation.",
+      "summary_ko": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation.",
+      "url": "https://huggingface.co/papers/2612.47191",
+      "source": "Hugging Face Papers",
+      "section": "📄 Papers",
+      "section_id": "papers",
+      "published_at": "2026-12-31T09:00:00+09:00",
+      "popularity": 70,
+      "upvotes": 21,
+      "score": 25.09,
+      "importance_score": 21.38,
       "matched_keywords": [
         "ai",
-        "모델"
+        "multimodal"
+      ],
+      "engagement": {
+        "label": "Upvotes",
+        "value": 21
+      }
+    },
+    {
+      "id": "442bcd414a463e1ecf3eeecc2cca3dd1",
+      "index": 3,
+      "title": "술레이먼 \"2027년 AI 통제 불능 사고 발생...개발 일시 중단 합의할 것\"",
+      "title_ko": null,
+      "summary": "무스타파 술레이먼 마이크로소프트(MS) AI CEO가 2027년 AI가 인간의 통제에서 벗어나는 중대한 사고가 발생하고, 대형 재난을 계기로 주요국이 AI 개발을 일시 중단하는 데 합의할 것으로 전망했다.",
+      "summary_ko": null,
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219042",
+      "source": "AI Times",
+      "section": "📰 News",
+      "section_id": "news",
+      "published_at": "2026-12-31T12:06:13+09:00",
+      "popularity": 100,
+      "upvotes": 0,
+      "score": 19.94,
+      "importance_score": 19.89,
+      "matched_keywords": [
+        "ai"
       ],
       "engagement": null
     },
     {
-      "id": "9736d1ced868c1fff375d03765687c39",
+      "id": "e2bdb6572cffe7e25e81b0de3b99c746",
       "index": 4,
-      "title": "챗GPT가 추천한 등산로인데… 美 남성, AI 지도 보고 가다 9m 낭떠러지 추락",
+      "title": "정부, 내년 GPU 3.3만장 배분…프론티어AI 개발에 8000장 투입",
       "title_ko": null,
-      "summary": "미국의 한 등산객이 생성형 인공지능(AI) 챗봇 챗GPT를 통해 등산 코스를 짰다가 약 9m 높이에서 추락해 중상을 입는 사고를 당했다. 챗GPT가 실제 지형과 다른 정보를 바탕으로 존재하지 않는 지름길을 안내한 것으로 알려졌다. 28일(현지시간) 미국 폭스뉴스에 따르면 사고는 지난 7월 11일 캘리포니아주 모노 카운티의 시에라 네바다 산맥에 위치한 카슨 피크에서 발생했다.",
+      "summary": "AI 경쟁이 모델 개발을 넘어 추론·에이전트 등으로 확장되면서, 연구·산업 현장의 AI 컴퓨팅 수요는 빠르게 증가하고 있다. 이에 정부는 확보한 대규모 컴퓨팅 자원을 국가 AI 전략과 현장 수요에 맞게 배분하고, 현장의 편의와 활용성을 보다 높인다는 전략이다.",
       "summary_ko": null,
-      "url": "https://www.etnews.com/20261229000358",
+      "url": "https://www.etnews.com/20261230000369",
       "source": "전자신문 IT",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2026-12-30T06:00:00+09:00",
-      "popularity": 86,
+      "published_at": "2026-12-30T16:00:00+09:00",
+      "popularity": 73,
       "upvotes": 0,
-      "score": 20.3,
-      "importance_score": 16.01,
+      "score": 22.06,
+      "importance_score": 8.81,
       "matched_keywords": [
         "ai",
-        "gpt"
+        "추론",
+        "연구",
+        "모델"
       ],
       "engagement": null
     },
@@ -316,18 +315,18 @@
       "source": "GitHub Trending",
       "section": "🔥 Trending",
       "section_id": "trending",
-      "published_at": "2026-12-30T10:38:38+09:00",
-      "popularity": 398,
-      "upvotes": 398,
-      "score": 33.63,
-      "importance_score": 30.3,
+      "published_at": "2026-12-31T11:04:49+09:00",
+      "popularity": 457,
+      "upvotes": 457,
+      "score": 34.18,
+      "importance_score": 30.91,
       "matched_keywords": [
         "llm",
         "inference"
       ],
       "engagement": {
         "label": "Stars",
-        "value": 398
+        "value": 457
       }
     },
     {
@@ -342,10 +341,10 @@
       "section": "🔥 Trending",
       "section_id": "trending",
       "published_at": "2026-12-28T17:08:33+09:00",
-      "popularity": 164,
-      "upvotes": 164,
-      "score": 31.87,
-      "importance_score": 17.87,
+      "popularity": 187,
+      "upvotes": 187,
+      "score": 32.33,
+      "importance_score": 18.33,
       "matched_keywords": [
         "ai",
         "llm",
@@ -354,29 +353,30 @@
       ],
       "engagement": {
         "label": "Stars",
-        "value": 164
+        "value": 187
       }
     },
     {
-      "id": "a60a57663850bd50ac28bab22c95853c",
+      "id": "f239b10101401e2257f59983bd56b406",
       "index": 7,
-      "title": "2DSD: UC Berkeley 연구진이 공개한, 루프 언어 모델을 토큰과 루프 두 축에서 가속하는 추측 디코딩",
+      "title": "일본 NII, 분야별 강화학습 모델 3개를 하나로 합친 8B 추론 모델 LLM-jp-4.2 공개",
       "title_ko": null,
-      "summary": "핵심 요약 2DSD 는 같은 층을 여러 번 반복해 계산하는 루프 언어 모델(Looped Language Model)의 생성 속도를 높이는 구현입니다. 다음 토큰을 미리 추측하고 나중에 검증하는 추측 디코딩(Speculative Decoding)을 사용합니다. UC Berkeley와 FuriosaAI 등의 연구진이 논문, vLLM 포크, 모델 가중치를 함께 공개했습니다.",
+      "summary": "핵심 요약 LLM-jp-4.2 8B 는 일본 국립정보학연구소(NII)가 이끄는 LLM-jp 프로젝트에서 2026년 12월 25일에 공개한 추론(reasoning) 모델입니다. 약 86억 개의 파라미터에 65,536 토큰의 컨텍스트를 지원하며, 가중치의 라이선스는 Apache 2.0입니다.",
       "summary_ko": null,
-      "url": "https://discuss.pytorch.kr/t/2dsd-uc-berkeley/13052",
+      "url": "https://discuss.pytorch.kr/t/nii-3-8b-llm-jp-4-2/13017",
       "source": "PyTorch Korea",
       "section": "💬 Community",
       "section_id": "community",
-      "published_at": "2026-12-30T08:30:42+09:00",
-      "popularity": 99,
+      "published_at": "2026-12-30T18:30:19+09:00",
+      "popularity": 97,
       "upvotes": 0,
-      "score": 28.13,
-      "importance_score": 18.35,
+      "score": 27.98,
+      "importance_score": 12.26,
       "matched_keywords": [
-        "ai",
         "llm",
+        "추론",
         "연구",
+        "reasoning",
         "모델"
       ],
       "engagement": null
