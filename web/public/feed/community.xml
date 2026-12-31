@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:19:43 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:29:28 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Fermion Neutrino-2 (26.4B, 4.80GB 2비트 미만) RTX 5090 테스트: 250 t/s, 11.1만 토큰, 장문 반복 한계</title>
+      <link>https://discuss.pytorch.kr/t/fermion-neutrino-2-26-4b-4-80gb-2-rtx-5090-250-t-s-11-1/13083</link>
+      <description>Fermion Research가 Thinking Machines Lab의 26.4B 루프 추론 모델(Inkling-2-Mini)을 2비트 미만 전용 형식( .weights )으로 압축해 4.80GB 크기로 공개한 Neutrino-2 를 RTX 5090 32GB(RAM 64GB, Windows 11) 환경에서 직접 테스트했습니다.</description>
+      <pubDate>Fri, 01 Jan 2027 00:38:09 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/fermion-neutrino-2-26-4b-4-80gb-2-rtx-5090-250-t-s-11-1/13083">PyTorch Korea</source>
+      <guid isPermaLink="false">feedd234d69c9af4dc9e178ec3f5c4e8</guid>
+    </item>
     <item>
       <title>래블업, 처음부터 학습한 11.9B 확산 언어 모델 미르(MIR-11B) 연구용 프리뷰 2종 공개</title>
       <link>https://discuss.pytorch.kr/t/11-9b-mir-11b-2/13074</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/meta-32gb-1m-30b-muse-glimmer-1-5/12912">PyTorch Korea</source>
       <guid isPermaLink="false">467184b0077cf53587d389b77c2f32de</guid>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra 전환 가이드: 프롬프트는 덜어내고, 평가는 OpenAI Evals 대신 Promptfoo 권장</title>
-      <link>https://discuss.pytorch.kr/t/gpt-6-3-astra-openai-evals-promptfoo/12923</link>
-      <description>핵심 요약 OpenAI의 GPT-6.3 사용 가이드 에 따르면 GPT-6.2 Astra에서 옮길 때는 모델 이름을 바꾸고 나머지 API 설정, 도구, 추론 강도는 대부분 그대로 둘 수 있습니다. 예외는 GPT-6.3 Astra가 지원하지 않는 Pro 모드와 Ultrafast 모드로, 이를 썼다면 reasoning.mode 를 지우고 service_tier 를 바꿔야 합니다.</description>
-      <pubDate>Mon, 21 Dec 2026 14:00:31 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/gpt-6-3-astra-openai-evals-promptfoo/12923">PyTorch Korea</source>
-      <guid isPermaLink="false">7bfd4b52df705b180f8f90688772822c</guid>
     </item>
   </channel>
 </rss>

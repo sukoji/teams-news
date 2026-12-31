@@ -5,9 +5,72 @@
     <link>https://sukoji.github.io/teams-news/feed/papers.xml</link>
     <description>📄 Papers — AI research from Hugging Face Daily Papers</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:19:43 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:29:28 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions</title>
+      <link>https://huggingface.co/papers/2612.41457</link>
+      <description>Scene graphs were introduced to describe the objects in an image and the relations between them.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.41457">Hugging Face Papers</source>
+      <guid isPermaLink="false">481c0df6888a17ba775a21f842864f48</guid>
+    </item>
+    <item>
+      <title>RoboVIF: Do Robots Follow What They Are Shown?</title>
+      <link>https://huggingface.co/papers/2612.35352</link>
+      <description>RoboVIF is a benchmark for visual instruction following in robotic manipulation that evaluates whether policies follow visual demonstrations across diverse and unseen environments…</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.35352">Hugging Face Papers</source>
+      <guid isPermaLink="false">a71ca63e38e7765a6b69c42daabdafa8</guid>
+    </item>
+    <item>
+      <title>Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions</title>
+      <link>https://huggingface.co/papers/2612.49042</link>
+      <description>Large language model agents that ask multiple-choice clarifying questions often get their first option, but simulated users rarely leave the menu, so evaluations should report fir…</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.49042">Hugging Face Papers</source>
+      <guid isPermaLink="false">98be10c50a4b1cf6b09c5d0be157b83c</guid>
+    </item>
+    <item>
+      <title>VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds</title>
+      <link>https://huggingface.co/papers/2612.46643</link>
+      <description>Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.46643">Hugging Face Papers</source>
+      <guid isPermaLink="false">f719fefdd1015dc3ce721edb03472fde</guid>
+    </item>
+    <item>
+      <title>Image Generation Is Not Pixel Reconstruction</title>
+      <link>https://huggingface.co/papers/2612.49053</link>
+      <description>Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.49053">Hugging Face Papers</source>
+      <guid isPermaLink="false">171be0ac02786f20aca9818783942d7f</guid>
+    </item>
+    <item>
+      <title>DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models</title>
+      <link>https://huggingface.co/papers/2612.29415</link>
+      <description>Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session…</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.29415">Hugging Face Papers</source>
+      <guid isPermaLink="false">045e9f934aadbc69cce324f3d175d478</guid>
+    </item>
+    <item>
+      <title>Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP</title>
+      <link>https://huggingface.co/papers/2612.44631</link>
+      <description>This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.44631">Hugging Face Papers</source>
+      <guid isPermaLink="false">5a1019909bd4b0f70646a9078fa9fdff</guid>
+    </item>
     <item>
       <title>Omni Agents' Last Exam</title>
       <link>https://huggingface.co/papers/2612.48994</link>
@@ -394,69 +457,6 @@
       <category>papers</category>
       <source url="https://huggingface.co/papers/2612.43775">Hugging Face Papers</source>
       <guid isPermaLink="false">2f49fe6dcdbbeaa9366faa9139f47fa3</guid>
-    </item>
-    <item>
-      <title>MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory</title>
-      <link>https://huggingface.co/papers/2612.46914</link>
-      <description>A controlled benchmark demonstrates that multi-tenant agent memory can compose individually authorized retrieved fragments into boundary-invalid event recalls, with neither cautio…</description>
-      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.46914">Hugging Face Papers</source>
-      <guid isPermaLink="false">e51affd116be924b301428863c20be3e</guid>
-    </item>
-    <item>
-      <title>MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing</title>
-      <link>https://huggingface.co/papers/2612.41708</link>
-      <description>Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish letters, handwriting and degraded scans.</description>
-      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.41708">Hugging Face Papers</source>
-      <guid isPermaLink="false">2777d9173bed261d54164644fa8f2d56</guid>
-    </item>
-    <item>
-      <title>Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models</title>
-      <link>https://huggingface.co/papers/2606.31093</link>
-      <description>Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs.</description>
-      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2606.31093">Hugging Face Papers</source>
-      <guid isPermaLink="false">a60a277c7a8d085b876688d50a7fc3e8</guid>
-    </item>
-    <item>
-      <title>MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps</title>
-      <link>https://huggingface.co/papers/2612.45578</link>
-      <description>MapNavBench measures how well vision-language agents with tool access navigate from human-oriented maps to real-world buildings, revealing failures with simplified or outdated map…</description>
-      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.45578">Hugging Face Papers</source>
-      <guid isPermaLink="false">6944592b0660e55121981f959f2d9740</guid>
-    </item>
-    <item>
-      <title>Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging</title>
-      <link>https://huggingface.co/papers/2612.45362</link>
-      <description>Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths.</description>
-      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.45362">Hugging Face Papers</source>
-      <guid isPermaLink="false">a4c1b574bbe8949c43921f4bbc2f8100</guid>
-    </item>
-    <item>
-      <title>HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services</title>
-      <link>https://huggingface.co/papers/2612.43893</link>
-      <description>HyperCLOVA X OMNI is a cost-efficient multimodal agent that processes text, images, video, and audio, returns text and tool calls, and performs strongly on Korean web-agent and to…</description>
-      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.43893">Hugging Face Papers</source>
-      <guid isPermaLink="false">3c586d6c1afd904dd4bea3ec5320432e</guid>
-    </item>
-    <item>
-      <title>FlashLVSM: A Constant-Time View-Synthesis Transformer</title>
-      <link>https://huggingface.co/papers/2612.46632</link>
-      <description>FlashLVSM is a constant-time view-synthesis transformer that combines a 3D-expressive latent representation, grouped source-view encoding, target-aware token pruning, and mixed-pr…</description>
-      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.46632">Hugging Face Papers</source>
-      <guid isPermaLink="false">a8215748cc8d276c5d273dd4cc1669d9</guid>
     </item>
   </channel>
 </rss>
