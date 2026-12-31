@@ -5,9 +5,45 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:22:20 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:19:43 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>래블업, 처음부터 학습한 11.9B 확산 언어 모델 미르(MIR-11B) 연구용 프리뷰 2종 공개</title>
+      <link>https://discuss.pytorch.kr/t/11-9b-mir-11b-2/13074</link>
+      <description>핵심 요약 래블업이 빈칸 여러 개를 동시에 채우며 글을 쓰는 확산 언어 모델(dLLM) 미르(mir) 의 연구용 프리뷰 2종을 공개했습니다. 사전 학습만 마친 MIR-11B-base-preview 와 지시를 따르도록 추가로 학습한 MIR-11B-preview 입니다. 약 119억 개의 파라미터를 기존 모델의 가중치 없이 처음부터 학습했습니다.</description>
+      <pubDate>Thu, 31 Dec 2026 15:30:06 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/11-9b-mir-11b-2/13074">PyTorch Korea</source>
+      <guid isPermaLink="false">2e70e03d94fe5a664ad280e911469577</guid>
+    </item>
+    <item>
+      <title>Marlin: 루프 언어 모델이 중간 답을 KV 캐시에 기록해 두 단계 질문에 답하도록 만드는 순환 KV 메모리에 대한 연구</title>
+      <link>https://discuss.pytorch.kr/t/marlin-kv-kv/13079</link>
+      <description>핵심 요약 Marlin 논문 은 같은 층을 여러 번 반복해 계산하는 루프 언어 모델(Looped Language Model)을 다룬 연구입니다. 이런 모델이 'Alice의 배우자는 어디에 사는가'처럼 두 사실을 이어야 하는 질문에 답하지 못하는 문제를 풀고자 했습니다. Simeron Technologies의 연구자 두 명이 썼으며, PyTorch 코드 도 함께 공개했습니다.</description>
+      <pubDate>Thu, 31 Dec 2026 18:00:12 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/marlin-kv-kv/13079">PyTorch Korea</source>
+      <guid isPermaLink="false">49fe07d6e92dd8d1c060176deb18aeda</guid>
+    </item>
+    <item>
+      <title>FLiTo: Apple이 공개한, 사진 한 장을 맥북에서 약 3초 만에 3D로 만드는 이미지-3D 생성 모델</title>
+      <link>https://discuss.pytorch.kr/t/flito-apple-3-3d-3d/13065</link>
+      <description>핵심 요약 Apple 연구진이 사진 한 장으로 3D 물체를 만드는 모델 FLiTo 의 논문, 코드, 가중치를 공개했습니다. 결과를 25번 다듬어 3D를 생성하던 LiTo를, 한 번(1스텝)이나 네 번(4스텝) 만에 생성하도록 증류(Distillation, 교사 모델의 결과를 학생 모델이 따라 하게 하는 학습)한 연구입니다. ICLR 2027에 채택됐습니다.</description>
+      <pubDate>Thu, 31 Dec 2026 11:30:30 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/flito-apple-3-3d-3d/13065">PyTorch Korea</source>
+      <guid isPermaLink="false">233ab274be44939a70f02a9867c075bf</guid>
+    </item>
+    <item>
+      <title>Muse Glimmer 1.5 30B RTX 5090 테스트 및 3종 비교 (basalt 0.11.0, 코딩 8/8, 1M 컨텍스트)</title>
+      <link>https://discuss.pytorch.kr/t/muse-glimmer-1-5-30b-rtx-5090-3-basalt-0-11-0-8-8-1m/13077</link>
+      <description>Meta가 2026년 12월 18일에 Apache 2.0 라이선스로 공개한 30B 밀집(Dense) 멀티모달 모델 Muse Glimmer 1.5 30B 를 RTX 5090 32GB(RAM 64GB, Windows) 환경에서 직접 테스트했습니다.</description>
+      <pubDate>Thu, 31 Dec 2026 11:28:34 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/muse-glimmer-1-5-30b-rtx-5090-3-basalt-0-11-0-8-8-1m/13077">PyTorch Korea</source>
+      <guid isPermaLink="false">db36aeccf0da2ae23cfee58eed59bc41</guid>
+    </item>
     <item>
       <title>Tencent, 문서 작업과 컴퓨터 사용 성능을 높인 220B-A12B 멀티모달 모델 Hy4.1 flash 공개</title>
       <link>https://discuss.pytorch.kr/t/tencent-220b-a12b-hy4-1-flash/13015</link>
@@ -421,42 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/gpt-6-3-astra-openai-evals-promptfoo/12923">PyTorch Korea</source>
       <guid isPermaLink="false">7bfd4b52df705b180f8f90688772822c</guid>
-    </item>
-    <item>
-      <title>DSpine: Tencent가 공개한, 병렬 초안에 앞 토큰 예측을 층마다 주입해 수락 길이를 늘린 추측 디코딩 초안 모델(Drafter)</title>
-      <link>https://discuss.pytorch.kr/t/dspine-tencent-drafter/12908</link>
-      <description>핵심 요약 DSpine 은 추측 디코딩(Speculative Decoding)에서 여러 토큰을 한 번에 제안하는 병렬 초안 모델(Drafter)입니다. 초안 모델의 층마다 각 위치가 바로 앞 위치의 예측 특징을 넘겨받아, 병렬로 쓴 토큰들이 서로 어긋나는 문제를 줄입니다. 공개된 초안 가중치는 Qwen3-8B, Qwen3.8-27B, Qwen4-35B-A3B용 3종입니다.</description>
-      <pubDate>Mon, 21 Dec 2026 20:00:33 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/dspine-tencent-drafter/12908">PyTorch Korea</source>
-      <guid isPermaLink="false">7e03ebda7d8ca3a52f1bcd641945cb51</guid>
-    </item>
-    <item>
-      <title>Anthropic, Claude Code 모범 사례 가이드 공개: 프롬프트 대신 거부 규칙, 샌드박스, Stop 훅으로 강제</title>
-      <link>https://discuss.pytorch.kr/t/anthropic-claude-code-stop/12913</link>
-      <description>핵심 요약 Rethinking Claude Code best practices 는 Anthropic의 Lydia Hallie가 2026년 12월 16일에 공개한 가이드입니다. 저자는 Claude Code 모범 사례의 중심이 프롬프트 작성에서 설정(setup)으로 옮겨 갔다고 설명합니다.</description>
-      <pubDate>Mon, 21 Dec 2026 16:30:31 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/anthropic-claude-code-stop/12913">PyTorch Korea</source>
-      <guid isPermaLink="false">647fc63558514fa88f06b4236d1272aa</guid>
-    </item>
-    <item>
-      <title>Anthropic, 다음 Opus 모델부터 LLM 사전 학습 연구 차단: 데이터, 토크나이저, 아키텍처 등 5개 영역에서, 차단 시 이전 모델로 대체</title>
-      <link>https://discuss.pytorch.kr/t/anthropic-opus-llm-5/12916</link>
-      <description>핵심 요약 Anthropic은 Expanding our safeguards on AI research 글에서 다음 Opus 모델부터 LLM 사전 학습 연구를 차단한다고 밝혔습니다. 대상은 사전 학습 데이터, 토크나이저, 모델 아키텍처, 옵티마이저, 스케일링이며 모델 크기와 상관없이 적용됩니다. 차단된 요청은 사용자에게 표시되고, Claude 앱에서는 이전 Claude 모델로 자동으로 넘어갑…</description>
-      <pubDate>Mon, 21 Dec 2026 11:30:59 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/anthropic-opus-llm-5/12916">PyTorch Korea</source>
-      <guid isPermaLink="false">c28128e66084f1c05950c74e2ae374e9</guid>
-    </item>
-    <item>
-      <title>[2026/12/14 ~ 20] 이번 주에 살펴볼 만한 AI/ML 논문 모음</title>
-      <link>https://discuss.pytorch.kr/t/2026-12-14-20-ai-ml/12917</link>
-      <description>PyTorchKR​ 이번 주 선정된 10편의 논문들을 살펴보면, 대체적으로 모델 자체의 파라미터를 키우는 경쟁을 넘어, 에이전트 하네스와 메모리의 자율적 진화, 고난도 개방형 과업의 엄밀한 검증, 그리고 학습·적응·운영 전반의 원리적 최적화 로 무게중심이 이동하는 트렌드를 살펴볼 수 있었습니다: 에이전트 하네스와 메모리·상태 구조의 자율적 진화와 재귀적 개선 검증 : 모델 가중치를 고정한…</description>
-      <pubDate>Mon, 21 Dec 2026 06:30:39 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/2026-12-14-20-ai-ml/12917">PyTorch Korea</source>
-      <guid isPermaLink="false">7461d78462a84c63d40c0e89ce4ca1b3</guid>
     </item>
   </channel>
 </rss>
