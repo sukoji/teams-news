@@ -5,9 +5,36 @@
     <link>https://sukoji.github.io/teams-news/feed/papers.xml</link>
     <description>📄 Papers — AI research from Hugging Face Daily Papers</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:52:41 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:15:21 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>DesignX: Coding and Generation for Recommendation-Based Visual Design</title>
+      <link>https://huggingface.co/papers/2612.43775</link>
+      <description>DesignX is a recommendation-based visual design agent that enables professional design creation and decomposes raster images into editable raster, vector, and text elements using…</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.43775">Hugging Face Papers</source>
+      <guid isPermaLink="false">2f49fe6dcdbbeaa9366faa9139f47fa3</guid>
+    </item>
+    <item>
+      <title>MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory</title>
+      <link>https://huggingface.co/papers/2612.46914</link>
+      <description>A controlled benchmark demonstrates that multi-tenant agent memory can compose individually authorized retrieved fragments into boundary-invalid event recalls, with neither cautio…</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.46914">Hugging Face Papers</source>
+      <guid isPermaLink="false">e51affd116be924b301428863c20be3e</guid>
+    </item>
+    <item>
+      <title>MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing</title>
+      <link>https://huggingface.co/papers/2612.41708</link>
+      <description>Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish letters, handwriting and degraded scans.</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.41708">Hugging Face Papers</source>
+      <guid isPermaLink="false">2777d9173bed261d54164644fa8f2d56</guid>
+    </item>
     <item>
       <title>Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models</title>
       <link>https://huggingface.co/papers/2606.31093</link>
@@ -430,33 +457,6 @@
       <category>papers</category>
       <source url="https://huggingface.co/papers/2612.45079">Hugging Face Papers</source>
       <guid isPermaLink="false">df91aa1da6c824ec6f108e9672257b7c</guid>
-    </item>
-    <item>
-      <title>CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback</title>
-      <link>https://huggingface.co/papers/2612.44518</link>
-      <description>A method called CodeWM-RL trains small language models to generate executable world-model programs from random-play logs by using tailored learning signals for replay, reward pred…</description>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.44518">Hugging Face Papers</source>
-      <guid isPermaLink="false">360d2f770cb9684f6170fcf1b76f86dd</guid>
-    </item>
-    <item>
-      <title>LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation</title>
-      <link>https://huggingface.co/papers/2612.42984</link>
-      <description>Asynchronous on-policy distillation is stabilized by using live baselines in the advantage rather than rebuilding KV caches, allowing faster training that matches synchronous dist…</description>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.42984">Hugging Face Papers</source>
-      <guid isPermaLink="false">6d40d688c31b4b788493a1b28a32db7e</guid>
-    </item>
-    <item>
-      <title>Trust, but Countersign: Building the Laboratory Around Pathology Agents</title>
-      <link>https://huggingface.co/papers/2612.37636</link>
-      <description>A pathology AI's negative findings can be independently verified by recording its search and having a separate harness re-examine flagged regions, improving accuracy and bounding…</description>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.37636">Hugging Face Papers</source>
-      <guid isPermaLink="false">3928db077b74d9684f35d14b74d97db7</guid>
     </item>
   </channel>
 </rss>

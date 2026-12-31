@@ -5,9 +5,18 @@
     <link>https://sukoji.github.io/teams-news/feed/community.xml</link>
     <description>💬 Community — PyTorch Korea discussions</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:52:41 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:15:21 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Tencent, 문서 작업과 컴퓨터 사용 성능을 높인 220B-A12B 멀티모달 모델 Hy4.1 flash 공개</title>
+      <link>https://discuss.pytorch.kr/t/tencent-220b-a12b-hy4-1-flash/13015</link>
+      <description>핵심 요약 Hy4.1 flash 는 Tencent가 2026년 12월 24일에 가중치를 공개한 텍스트, 이미지 입력 모델입니다. 전체 파라미터는 220B이고 토큰 하나를 처리할 때 그중 약 12B만 계산에 사용하며, 최대 1M 토큰의 컨텍스트를 지원합니다.</description>
+      <pubDate>Thu, 31 Dec 2026 08:30:38 +0900</pubDate>
+      <category>community</category>
+      <source url="https://discuss.pytorch.kr/t/tencent-220b-a12b-hy4-1-flash/13015">PyTorch Korea</source>
+      <guid isPermaLink="false">8cf0d07f763e3f74e19e235324ca911d</guid>
+    </item>
     <item>
       <title>일본 NII, 분야별 강화학습 모델 3개를 하나로 합친 8B 추론 모델 LLM-jp-4.2 공개</title>
       <link>https://discuss.pytorch.kr/t/nii-3-8b-llm-jp-4-2/13017</link>
@@ -448,15 +457,6 @@
       <category>community</category>
       <source url="https://discuss.pytorch.kr/t/2026-12-14-20-ai-ml/12917">PyTorch Korea</source>
       <guid isPermaLink="false">7461d78462a84c63d40c0e89ce4ca1b3</guid>
-    </item>
-    <item>
-      <title>Anyone3D: 인물 사진 한 장을 기반으로 머리 전체를 표정 조절이 되는 Blender 3D 모델로 만드는 에이전트 스킬</title>
-      <link>https://discuss.pytorch.kr/t/anyone3d-blender-3d/12906</link>
-      <description>핵심 요약 Anyone3D 는 인물 사진 한 장으로 Blender에서 표정을 조절할 수 있는 3D 머리 모델( Head.blend )을 만드는 에이전트 스킬입니다. 결과물에는 입 안의 치아, 잇몸, 혀와 smile , jawOpen 두 개의 Shape Key가 들어 있으며, README 데모의 표정 5개(Smile, Open, Blink, Frown, Sad)는 별도로 다듬은 예시 장면입니…</description>
-      <pubDate>Sun, 20 Dec 2026 10:30:23 +0900</pubDate>
-      <category>community</category>
-      <source url="https://discuss.pytorch.kr/t/anyone3d-blender-3d/12906">PyTorch Korea</source>
-      <guid isPermaLink="false">9e13f434f149d9ac495a3bf8ae3c3e4a</guid>
     </item>
   </channel>
 </rss>
