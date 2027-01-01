@@ -5,9 +5,63 @@
     <link>https://sukoji.github.io/teams-news/feed/papers.xml</link>
     <description>📄 Papers — AI research from Hugging Face Daily Papers</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 02 Jan 2027 01:27:46 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:35:47 +0900</lastBuildDate>
     <generator>teams-news/1.0</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction</title>
+      <link>https://huggingface.co/papers/2612.48539</link>
+      <description>A framework improves open-weight vision-language models' indoor scene reconstruction by using a dedicated 3D object model for posed meshes and a coding agent for the remaining sce…</description>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.48539">Hugging Face Papers</source>
+      <guid isPermaLink="false">30d12586463ba711da8efa439382e3ec</guid>
+    </item>
+    <item>
+      <title>MetaEnv: Learning to Build an Agent-Native World</title>
+      <link>https://huggingface.co/papers/2612.39189</link>
+      <description>While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents.</description>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.39189">Hugging Face Papers</source>
+      <guid isPermaLink="false">921f0cac715503ff01599f3e9c72c04f</guid>
+    </item>
+    <item>
+      <title>ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design</title>
+      <link>https://huggingface.co/papers/2612.49973</link>
+      <description>Ablation studies test which components of a method are responsible for its results.</description>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.49973">Hugging Face Papers</source>
+      <guid isPermaLink="false">4c6591e5b3ffc7a62b13e39e41dbf9b5</guid>
+    </item>
+    <item>
+      <title>ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks</title>
+      <link>https://huggingface.co/papers/2612.51060</link>
+      <description>The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data po…</description>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.51060">Hugging Face Papers</source>
+      <guid isPermaLink="false">5903fe9facae2a4b1384841f7b402ad0</guid>
+    </item>
+    <item>
+      <title>Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs</title>
+      <link>https://huggingface.co/papers/2612.48018</link>
+      <description>When a fact changes within a text, a language model should give the latest value, but it often gives an old one.</description>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.48018">Hugging Face Papers</source>
+      <guid isPermaLink="false">e452ceb87c5ca3ecae40c5785705675f</guid>
+    </item>
+    <item>
+      <title>ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting</title>
+      <link>https://huggingface.co/papers/2612.41929</link>
+      <description>Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited…</description>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>papers</category>
+      <source url="https://huggingface.co/papers/2612.41929">Hugging Face Papers</source>
+      <guid isPermaLink="false">7d746fd655b80f4011414316a86f98cf</guid>
+    </item>
     <item>
       <title>It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers</title>
       <link>https://huggingface.co/papers/2612.51119</link>
@@ -403,60 +457,6 @@
       <category>papers</category>
       <source url="https://huggingface.co/papers/2612.47800">Hugging Face Papers</source>
       <guid isPermaLink="false">a622fa6bf1ec40d3f05436be5bdd6b12</guid>
-    </item>
-    <item>
-      <title>CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards</title>
-      <link>https://huggingface.co/papers/2612.36549</link>
-      <description>A prefix-level credit assignment method for reinforcement learning with verifiable rewards improves reasoning training by comparing correct and incorrect answer likelihoods, outpe…</description>
-      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.36549">Hugging Face Papers</source>
-      <guid isPermaLink="false">4292e6456c4e197975e4d3434ef73275</guid>
-    </item>
-    <item>
-      <title>The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training</title>
-      <link>https://huggingface.co/papers/2612.47699</link>
-      <description>A survey compares speech, audio-visual, and embodied data for pretraining and mid-training by examining what each sample retains, what the model predicts, and how targets can be v…</description>
-      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.47699">Hugging Face Papers</source>
-      <guid isPermaLink="false">9108cb3b482fe95c262d8551af7cfe76</guid>
-    </item>
-    <item>
-      <title>Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents</title>
-      <link>https://huggingface.co/papers/2612.48151</link>
-      <description>Multi-turn reasoning agents must coordinate information gathering and action execution to complete a task.</description>
-      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.48151">Hugging Face Papers</source>
-      <guid isPermaLink="false">d96444113ccf5b0585528fed351ef79b</guid>
-    </item>
-    <item>
-      <title>PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State</title>
-      <link>https://huggingface.co/papers/2612.47118</link>
-      <description>PanoExchange reformulates multi-agent video generation as joint prediction of a shared panoramic scene state and per-agent perspective observations, using depth-guided alignment a…</description>
-      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.47118">Hugging Face Papers</source>
-      <guid isPermaLink="false">cc19987e18d89950d732ce2fc5ec561f</guid>
-    </item>
-    <item>
-      <title>Instant-RUA: Less Reasoning through Skill and Program Reuse</title>
-      <link>https://huggingface.co/papers/2612.46283</link>
-      <description>Instant-RUA reduces reasoning by reusing successful programs with independent contact alignment and invoking a language model only when transfer or local repair fails, achieving l…</description>
-      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.46283">Hugging Face Papers</source>
-      <guid isPermaLink="false">1d4118c6b8e0fd40fc4a28a5fc7b84c6</guid>
-    </item>
-    <item>
-      <title>DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation</title>
-      <link>https://huggingface.co/papers/2612.47762</link>
-      <description>Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive.</description>
-      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
-      <category>papers</category>
-      <source url="https://huggingface.co/papers/2612.47762">Hugging Face Papers</source>
-      <guid isPermaLink="false">dedca6466bc20b4f2b2363efc19459b1</guid>
     </item>
   </channel>
 </rss>
