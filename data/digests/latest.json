@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T12:29:16.625230+09:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T12:03:36.745909+09:00",
   "title": "📄📰 오늘의 AI 논문 & 테크 뉴스",
   "item_count": 7,
   "sections": [
@@ -10,57 +10,55 @@
       "title": "📄 Papers",
       "items": [
         {
-          "id": "627d164350075f2d18fab419b5972a0f",
+          "id": "30d12586463ba711da8efa439382e3ec",
           "index": 1,
-          "title": "Omni Agents' Last Exam",
-          "title_ko": "Omni Agents' Last Exam",
-          "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remain…",
-          "summary_ko": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world pr…",
-          "url": "https://huggingface.co/papers/2612.48994",
+          "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+          "title_ko": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+          "summary": "A framework improves open-weight vision-language models' indoor scene reconstruction by using a dedicated 3D object model for posed meshes and a coding agent for the remaining scene elements, yielding better rendering a…",
+          "summary_ko": "A framework improves open-weight vision-language models' indoor scene reconstruction by using a dedicated 3D object model for posed meshes and a coding agent for the remaining sce…",
+          "url": "https://huggingface.co/papers/2612.48539",
           "source": "Hugging Face Papers",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-31T09:00:00+09:00",
-          "popularity": 214,
-          "upvotes": 94,
-          "score": 28.11,
-          "importance_score": 16.11,
+          "published_at": "2027-01-01T09:00:00+09:00",
+          "popularity": 23,
+          "upvotes": 4,
+          "score": 21.53,
+          "importance_score": 9.53,
           "matched_keywords": [
             "ai",
             "agent",
-            "multimodal",
-            "foundation model"
+            "vlm",
+            "open-weight"
           ],
           "engagement": {
             "label": "Upvotes",
-            "value": 94
+            "value": 4
           }
         },
         {
-          "id": "7e1a607c5528370b4b61b34e063d2d75",
+          "id": "3896679967b72d8bced65cc0b687538c",
           "index": 2,
-          "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-          "title_ko": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-          "summary": "A compact 9B vision-language model trained in simulation achieves high robot-control success by remembering, reasoning, and acting via Adaptive Keypose while using far less training compute than PEAR.",
-          "summary_ko": "A compact 9B vision-language model trained in simulation achieves high robot-control success by remembering, reasoning, and acting via Adaptive Keypose while using far less traini…",
-          "url": "https://huggingface.co/papers/2612.47164",
-          "source": "Hugging Face Papers",
+          "title": "🤖 AI Agents Weekly: Claude Opus 5.6, OpenAI Voyager, GPT-6.2 Cyber, INTELLECT-5-mini, METR Tests Anthropic's Agent Controls, Kimi K3.2 Flash, and More",
+          "title_ko": "🤖 AI Agents Weekly: Claude Opus 5.6, OpenAI Voyager, GPT-6.2 Cyber, INTELLECT-5-mini, METR Tests Anthropic's Agent Controls, Kimi K3.2 Flash, and More",
+          "summary": "Claude Opus 5.6, OpenAI Voyager, GPT-6.2 Cyber, INTELLECT-5-mini, METR Tests Anthropic's Agent Controls, Kimi K3.2 Flash, and More",
+          "summary_ko": "Claude Opus 5.6, OpenAI Voyager, GPT-6.2 Cyber, INTELLECT-5-mini, METR Tests Anthropic's Agent Controls, Kimi K3.2 Flash, and More",
+          "url": "https://nlp.elvissaravia.com/p/ai-agents-weekly-claude-opus-56-openai",
+          "source": "Elvis AI Newsletter",
           "section": "📄 Papers",
           "section_id": "papers",
-          "published_at": "2026-12-31T09:00:00+09:00",
-          "popularity": 240,
-          "upvotes": 108,
-          "score": 26.45,
-          "importance_score": 16.45,
+          "published_at": "2026-12-27T00:44:08+09:00",
+          "popularity": 99,
+          "upvotes": 0,
+          "score": 21.9,
+          "importance_score": 9.9,
           "matched_keywords": [
             "ai",
-            "reasoning",
-            "training"
+            "agent",
+            "gpt",
+            "claude"
           ],
-          "engagement": {
-            "label": "Upvotes",
-            "value": 108
-          }
+          "engagement": null
         }
       ]
     },
@@ -69,45 +67,44 @@
       "title": "📰 News",
       "items": [
         {
-          "id": "54e21179781d20375514b7db9b55704b",
+          "id": "9875c4e72c8f192e942222baae5d5c4d",
           "index": 3,
-          "title": "[AI 선정 2027 핫이슈] 'AI 반도체 2차 패권전쟁'·'피지컬 AI 현장 진입' 등",
+          "title": "중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한",
           "title_ko": null,
-          "summary": "〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 핫이슈 가운데 공통으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해는 AI 기술 경쟁이 단순한 기술 개발을 넘어 산업 현장의 생산성, 국가 경쟁력, 경제적 성과를 좌우하는 시기가 될 것이라고 내다봤다.",
+          "summary": "중국이 AI 개발과 활용을 포괄적으로 규율하는 첫 종합 법률 초안을 공개했다.",
           "summary_ko": null,
-          "url": "https://www.etnews.com/20270101000045",
-          "source": "전자신문 IT",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219106",
+          "source": "AI Times",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2027-01-01T09:54:18+09:00",
-          "popularity": 94,
+          "published_at": "2027-01-02T11:03:52+09:00",
+          "popularity": 100,
           "upvotes": 0,
-          "score": 21.86,
-          "importance_score": 18.32,
+          "score": 19.79,
+          "importance_score": 19.59,
           "matched_keywords": [
-            "ai",
-            "gpt"
+            "ai"
           ],
           "engagement": null
         },
         {
-          "id": "33ef43960b3a9242469bfb90139c9616",
+          "id": "547fd4ddec212614b6b834877227655b",
           "index": 4,
-          "title": "김성수 SK브로드밴드 사장 \"AI로 일하는 방식·사업 구조 혁신\"",
+          "title": "갤럭시S27 울트라·프로 모형 유출…확 달라진 후면 카메라 눈길",
           "title_ko": null,
-          "summary": "[지디넷코리아]김성수 SK브로드밴드 사장이 새해 인공지능(AI)으로 일하는 방식과 사업 구조를 바꾸고 미래 성장동력 발굴에 나서겠다고 밝혔다.김성수 사장은 1일 신년사를 통해 \"창립 30주년의 저력 위에 과감한 혁신을 더해, 새로운 30년을 여는 'New 브로드밴드'를 만들자\"고 말했다.김 사장은 지난해 어려운 경영 환경에서도 역대 최고 재무 성과를 거두고 중대재해·대형 장애·보안사고가 한…",
+          "summary": "[지디넷코리아]삼성전자가 다음 달 공개할 것으로 예상되는 플래그십 스마트폰 갤럭시S27 울트라와 갤럭시S27 프로의 모형 사진이 공개됐다.필리핀 IT 전문매체 잼온라인(Jam Online)은 갤럭시S27 울트라 화이트 색상과 갤럭시S27 프로 블랙 색상의 모형을 입수해 최근 보도했다.공개된 사진을 보면 두 모델 모두 전작인 갤럭시S26 울트라보다 한층 각진 디자인을 채택했다.",
           "summary_ko": null,
-          "url": "https://zdnet.co.kr/view/?no=20270101110329",
+          "url": "https://zdnet.co.kr/view/?no=20270102080049",
           "source": "ZDNet Korea",
           "section": "📰 News",
           "section_id": "news",
-          "published_at": "2027-01-01T11:55:28+09:00",
+          "published_at": "2027-01-02T10:12:08+09:00",
           "popularity": 100,
           "upvotes": 0,
-          "score": 19.88,
-          "importance_score": 19.77,
+          "score": 19.61,
+          "importance_score": 19.23,
           "matched_keywords": [
-            "ai"
+            "모델"
           ],
           "engagement": null
         }
@@ -120,19 +117,19 @@
         {
           "id": "72458c0c11b27bcb135a493e4367b50d",
           "index": 5,
-          "title": "unicodef1wn/aiskilltree — AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine l",
-          "title_ko": "unicodef1wn/aiskilltree — AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine l",
-          "summary": "AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
-          "summary_ko": "AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
+          "title": "unicodef1wn/aiskilltree — AI learning roadmap with 76,767 resources across 76 skills. Explore AI agents, local LLMs, machine l",
+          "title_ko": "unicodef1wn/aiskilltree — AI learning roadmap with 76,767 resources across 76 skills. Explore AI agents, local LLMs, machine l",
+          "summary": "AI learning roadmap with 76,767 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
+          "summary_ko": "AI learning roadmap with 76,767 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
           "url": "https://github.com/unicodef1wn/aiskilltree",
           "source": "GitHub Trending",
           "section": "🔥 Trending",
           "section_id": "trending",
-          "published_at": "2027-01-01T08:43:57+09:00",
-          "popularity": 94,
-          "upvotes": 94,
-          "score": 34.16,
-          "importance_score": 24.37,
+          "published_at": "2027-01-02T04:11:05+09:00",
+          "popularity": 180,
+          "upvotes": 180,
+          "score": 35.55,
+          "importance_score": 24.91,
           "matched_keywords": [
             "ai",
             "llm",
@@ -141,34 +138,33 @@
           ],
           "engagement": {
             "label": "Stars",
-            "value": 94
+            "value": 180
           }
         },
         {
-          "id": "f8d73503732003ba3b023cb5cbb85507",
+          "id": "05540260b9082f14ee03cafb1445d840",
           "index": 6,
-          "title": "PRoX2011/PRoX-AI — Training and inference codebase for small LLMs trained from scratch",
-          "title_ko": "PRoX2011/PRoX-AI — Training and inference codebase for small LLMs trained from scratch",
-          "summary": "Training and inference codebase for small LLMs trained from scratch",
-          "summary_ko": "Training and inference codebase for small LLMs trained from scratch",
-          "url": "https://github.com/PRoX2011/PRoX-AI",
+          "title": "Aero-by-AI/demiurge — Give your AI agent the tools to open up another AI. Through MCP, it asks why a running Qwen4 35B pre",
+          "title_ko": "Aero-by-AI/demiurge — Give your AI agent the tools to open up another AI. Through MCP, it asks why a running Qwen4 35B pre",
+          "summary": "Give your AI agent the tools to open up another AI.",
+          "summary_ko": "Give your AI agent the tools to open up another AI.",
+          "url": "https://github.com/Aero-by-AI/demiurge",
           "source": "GitHub Trending",
           "section": "🔥 Trending",
           "section_id": "trending",
-          "published_at": "2026-12-28T17:08:33+09:00",
-          "popularity": 197,
-          "upvotes": 197,
+          "published_at": "2027-01-02T10:12:00+09:00",
+          "popularity": 124,
+          "upvotes": 124,
           "score": 32.51,
-          "importance_score": 18.51,
+          "importance_score": 26.12,
           "matched_keywords": [
             "ai",
-            "llm",
-            "inference",
-            "training"
+            "agent",
+            "mcp"
           ],
           "engagement": {
             "label": "Stars",
-            "value": 197
+            "value": 124
           }
         }
       ]
@@ -178,21 +174,21 @@
       "title": "💬 Community",
       "items": [
         {
-          "id": "33942d34d4501d9313c81f59dcfa6afc",
+          "id": "3c730cf637521b5c1595e3cc07322a8d",
           "index": 7,
-          "title": "kagent: AI 에이전트를 Kubernetes 리소스로 정의하고 샌드박스에서 실행하는 프레임워크",
+          "title": "Agent Substrate: 대기 중인 AI 에이전트를 스냅샷으로 저장하는 Kubernetes용 샌드박스 런타임",
           "title_ko": null,
-          "summary": "핵심 요약 kagent 는 AI 에이전트를 Kubernetes 리소스로 정의하고 실행하는 오픈소스 프레임워크입니다. Solo.io 가 처음 만들었고, 2025년 5월 Cloud Native Computing Foundation(CNCF)의 초기 단계인 Sandbox 프로젝트 로 채택되었습니다.",
+          "summary": "핵심 요약 Agent Substrate 는 Kubernetes에서 AI 에이전트를 격리해 실행하는 오픈소스 런타임입니다. 2026년 9월 Cloud Native Computing Foundation(CNCF)의 초기 단계인 Sandbox 프로젝트 로 채택되었고, 관리자 목록 에는 Google과 Solo.io 소속 개발자들이 올라 있습니다.",
           "summary_ko": null,
-          "url": "https://discuss.pytorch.kr/t/kagent-ai-kubernetes/13081",
+          "url": "https://discuss.pytorch.kr/t/agent-substrate-ai-kubernetes/13080",
           "source": "PyTorch Korea",
           "section": "💬 Community",
           "section_id": "community",
-          "published_at": "2027-01-01T09:30:16+09:00",
+          "published_at": "2027-01-02T10:00:30+09:00",
           "popularity": 100,
           "upvotes": 0,
-          "score": 22.38,
-          "importance_score": 18.76,
+          "score": 22.57,
+          "importance_score": 19.15,
           "matched_keywords": [
             "ai",
             "agent"
@@ -204,117 +200,114 @@
   ],
   "items": [
     {
-      "id": "627d164350075f2d18fab419b5972a0f",
+      "id": "30d12586463ba711da8efa439382e3ec",
       "index": 1,
-      "title": "Omni Agents' Last Exam",
-      "title_ko": "Omni Agents' Last Exam",
-      "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remain…",
-      "summary_ko": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world pr…",
-      "url": "https://huggingface.co/papers/2612.48994",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "title_ko": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "summary": "A framework improves open-weight vision-language models' indoor scene reconstruction by using a dedicated 3D object model for posed meshes and a coding agent for the remaining scene elements, yielding better rendering a…",
+      "summary_ko": "A framework improves open-weight vision-language models' indoor scene reconstruction by using a dedicated 3D object model for posed meshes and a coding agent for the remaining sce…",
+      "url": "https://huggingface.co/papers/2612.48539",
       "source": "Hugging Face Papers",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-31T09:00:00+09:00",
-      "popularity": 214,
-      "upvotes": 94,
-      "score": 28.11,
-      "importance_score": 16.11,
+      "published_at": "2027-01-01T09:00:00+09:00",
+      "popularity": 23,
+      "upvotes": 4,
+      "score": 21.53,
+      "importance_score": 9.53,
       "matched_keywords": [
         "ai",
         "agent",
-        "multimodal",
-        "foundation model"
+        "vlm",
+        "open-weight"
       ],
       "engagement": {
         "label": "Upvotes",
-        "value": 94
+        "value": 4
       }
     },
     {
-      "id": "7e1a607c5528370b4b61b34e063d2d75",
+      "id": "3896679967b72d8bced65cc0b687538c",
       "index": 2,
-      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "title_ko": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "summary": "A compact 9B vision-language model trained in simulation achieves high robot-control success by remembering, reasoning, and acting via Adaptive Keypose while using far less training compute than PEAR.",
-      "summary_ko": "A compact 9B vision-language model trained in simulation achieves high robot-control success by remembering, reasoning, and acting via Adaptive Keypose while using far less traini…",
-      "url": "https://huggingface.co/papers/2612.47164",
-      "source": "Hugging Face Papers",
+      "title": "🤖 AI Agents Weekly: Claude Opus 5.6, OpenAI Voyager, GPT-6.2 Cyber, INTELLECT-5-mini, METR Tests Anthropic's Agent Controls, Kimi K3.2 Flash, and More",
+      "title_ko": "🤖 AI Agents Weekly: Claude Opus 5.6, OpenAI Voyager, GPT-6.2 Cyber, INTELLECT-5-mini, METR Tests Anthropic's Agent Controls, Kimi K3.2 Flash, and More",
+      "summary": "Claude Opus 5.6, OpenAI Voyager, GPT-6.2 Cyber, INTELLECT-5-mini, METR Tests Anthropic's Agent Controls, Kimi K3.2 Flash, and More",
+      "summary_ko": "Claude Opus 5.6, OpenAI Voyager, GPT-6.2 Cyber, INTELLECT-5-mini, METR Tests Anthropic's Agent Controls, Kimi K3.2 Flash, and More",
+      "url": "https://nlp.elvissaravia.com/p/ai-agents-weekly-claude-opus-56-openai",
+      "source": "Elvis AI Newsletter",
       "section": "📄 Papers",
       "section_id": "papers",
-      "published_at": "2026-12-31T09:00:00+09:00",
-      "popularity": 240,
-      "upvotes": 108,
-      "score": 26.45,
-      "importance_score": 16.45,
-      "matched_keywords": [
-        "ai",
-        "reasoning",
-        "training"
-      ],
-      "engagement": {
-        "label": "Upvotes",
-        "value": 108
-      }
-    },
-    {
-      "id": "54e21179781d20375514b7db9b55704b",
-      "index": 3,
-      "title": "[AI 선정 2027 핫이슈] 'AI 반도체 2차 패권전쟁'·'피지컬 AI 현장 진입' 등",
-      "title_ko": null,
-      "summary": "〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 핫이슈 가운데 공통으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해는 AI 기술 경쟁이 단순한 기술 개발을 넘어 산업 현장의 생산성, 국가 경쟁력, 경제적 성과를 좌우하는 시기가 될 것이라고 내다봤다.",
-      "summary_ko": null,
-      "url": "https://www.etnews.com/20270101000045",
-      "source": "전자신문 IT",
-      "section": "📰 News",
-      "section_id": "news",
-      "published_at": "2027-01-01T09:54:18+09:00",
-      "popularity": 94,
+      "published_at": "2026-12-27T00:44:08+09:00",
+      "popularity": 99,
       "upvotes": 0,
-      "score": 21.86,
-      "importance_score": 18.32,
+      "score": 21.9,
+      "importance_score": 9.9,
       "matched_keywords": [
         "ai",
-        "gpt"
+        "agent",
+        "gpt",
+        "claude"
       ],
       "engagement": null
     },
     {
-      "id": "33ef43960b3a9242469bfb90139c9616",
-      "index": 4,
-      "title": "김성수 SK브로드밴드 사장 \"AI로 일하는 방식·사업 구조 혁신\"",
+      "id": "9875c4e72c8f192e942222baae5d5c4d",
+      "index": 3,
+      "title": "중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한",
       "title_ko": null,
-      "summary": "[지디넷코리아]김성수 SK브로드밴드 사장이 새해 인공지능(AI)으로 일하는 방식과 사업 구조를 바꾸고 미래 성장동력 발굴에 나서겠다고 밝혔다.김성수 사장은 1일 신년사를 통해 \"창립 30주년의 저력 위에 과감한 혁신을 더해, 새로운 30년을 여는 'New 브로드밴드'를 만들자\"고 말했다.김 사장은 지난해 어려운 경영 환경에서도 역대 최고 재무 성과를 거두고 중대재해·대형 장애·보안사고가 한…",
+      "summary": "중국이 AI 개발과 활용을 포괄적으로 규율하는 첫 종합 법률 초안을 공개했다.",
       "summary_ko": null,
-      "url": "https://zdnet.co.kr/view/?no=20270101110329",
-      "source": "ZDNet Korea",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219106",
+      "source": "AI Times",
       "section": "📰 News",
       "section_id": "news",
-      "published_at": "2027-01-01T11:55:28+09:00",
+      "published_at": "2027-01-02T11:03:52+09:00",
       "popularity": 100,
       "upvotes": 0,
-      "score": 19.88,
-      "importance_score": 19.77,
+      "score": 19.79,
+      "importance_score": 19.59,
       "matched_keywords": [
         "ai"
       ],
       "engagement": null
     },
     {
+      "id": "547fd4ddec212614b6b834877227655b",
+      "index": 4,
+      "title": "갤럭시S27 울트라·프로 모형 유출…확 달라진 후면 카메라 눈길",
+      "title_ko": null,
+      "summary": "[지디넷코리아]삼성전자가 다음 달 공개할 것으로 예상되는 플래그십 스마트폰 갤럭시S27 울트라와 갤럭시S27 프로의 모형 사진이 공개됐다.필리핀 IT 전문매체 잼온라인(Jam Online)은 갤럭시S27 울트라 화이트 색상과 갤럭시S27 프로 블랙 색상의 모형을 입수해 최근 보도했다.공개된 사진을 보면 두 모델 모두 전작인 갤럭시S26 울트라보다 한층 각진 디자인을 채택했다.",
+      "summary_ko": null,
+      "url": "https://zdnet.co.kr/view/?no=20270102080049",
+      "source": "ZDNet Korea",
+      "section": "📰 News",
+      "section_id": "news",
+      "published_at": "2027-01-02T10:12:08+09:00",
+      "popularity": 100,
+      "upvotes": 0,
+      "score": 19.61,
+      "importance_score": 19.23,
+      "matched_keywords": [
+        "모델"
+      ],
+      "engagement": null
+    },
+    {
       "id": "72458c0c11b27bcb135a493e4367b50d",
       "index": 5,
-      "title": "unicodef1wn/aiskilltree — AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine l",
-      "title_ko": "unicodef1wn/aiskilltree — AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine l",
-      "summary": "AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
-      "summary_ko": "AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
+      "title": "unicodef1wn/aiskilltree — AI learning roadmap with 76,767 resources across 76 skills. Explore AI agents, local LLMs, machine l",
+      "title_ko": "unicodef1wn/aiskilltree — AI learning roadmap with 76,767 resources across 76 skills. Explore AI agents, local LLMs, machine l",
+      "summary": "AI learning roadmap with 76,767 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
+      "summary_ko": "AI learning roadmap with 76,767 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
       "url": "https://github.com/unicodef1wn/aiskilltree",
       "source": "GitHub Trending",
       "section": "🔥 Trending",
       "section_id": "trending",
-      "published_at": "2027-01-01T08:43:57+09:00",
-      "popularity": 94,
-      "upvotes": 94,
-      "score": 34.16,
-      "importance_score": 24.37,
+      "published_at": "2027-01-02T04:11:05+09:00",
+      "popularity": 180,
+      "upvotes": 180,
+      "score": 35.55,
+      "importance_score": 24.91,
       "matched_keywords": [
         "ai",
         "llm",
@@ -323,52 +316,51 @@
       ],
       "engagement": {
         "label": "Stars",
-        "value": 94
+        "value": 180
       }
     },
     {
-      "id": "f8d73503732003ba3b023cb5cbb85507",
+      "id": "05540260b9082f14ee03cafb1445d840",
       "index": 6,
-      "title": "PRoX2011/PRoX-AI — Training and inference codebase for small LLMs trained from scratch",
-      "title_ko": "PRoX2011/PRoX-AI — Training and inference codebase for small LLMs trained from scratch",
-      "summary": "Training and inference codebase for small LLMs trained from scratch",
-      "summary_ko": "Training and inference codebase for small LLMs trained from scratch",
-      "url": "https://github.com/PRoX2011/PRoX-AI",
+      "title": "Aero-by-AI/demiurge — Give your AI agent the tools to open up another AI. Through MCP, it asks why a running Qwen4 35B pre",
+      "title_ko": "Aero-by-AI/demiurge — Give your AI agent the tools to open up another AI. Through MCP, it asks why a running Qwen4 35B pre",
+      "summary": "Give your AI agent the tools to open up another AI.",
+      "summary_ko": "Give your AI agent the tools to open up another AI.",
+      "url": "https://github.com/Aero-by-AI/demiurge",
       "source": "GitHub Trending",
       "section": "🔥 Trending",
       "section_id": "trending",
-      "published_at": "2026-12-28T17:08:33+09:00",
-      "popularity": 197,
-      "upvotes": 197,
+      "published_at": "2027-01-02T10:12:00+09:00",
+      "popularity": 124,
+      "upvotes": 124,
       "score": 32.51,
-      "importance_score": 18.51,
+      "importance_score": 26.12,
       "matched_keywords": [
         "ai",
-        "llm",
-        "inference",
-        "training"
+        "agent",
+        "mcp"
       ],
       "engagement": {
         "label": "Stars",
-        "value": 197
+        "value": 124
       }
     },
     {
-      "id": "33942d34d4501d9313c81f59dcfa6afc",
+      "id": "3c730cf637521b5c1595e3cc07322a8d",
       "index": 7,
-      "title": "kagent: AI 에이전트를 Kubernetes 리소스로 정의하고 샌드박스에서 실행하는 프레임워크",
+      "title": "Agent Substrate: 대기 중인 AI 에이전트를 스냅샷으로 저장하는 Kubernetes용 샌드박스 런타임",
       "title_ko": null,
-      "summary": "핵심 요약 kagent 는 AI 에이전트를 Kubernetes 리소스로 정의하고 실행하는 오픈소스 프레임워크입니다. Solo.io 가 처음 만들었고, 2025년 5월 Cloud Native Computing Foundation(CNCF)의 초기 단계인 Sandbox 프로젝트 로 채택되었습니다.",
+      "summary": "핵심 요약 Agent Substrate 는 Kubernetes에서 AI 에이전트를 격리해 실행하는 오픈소스 런타임입니다. 2026년 9월 Cloud Native Computing Foundation(CNCF)의 초기 단계인 Sandbox 프로젝트 로 채택되었고, 관리자 목록 에는 Google과 Solo.io 소속 개발자들이 올라 있습니다.",
       "summary_ko": null,
-      "url": "https://discuss.pytorch.kr/t/kagent-ai-kubernetes/13081",
+      "url": "https://discuss.pytorch.kr/t/agent-substrate-ai-kubernetes/13080",
       "source": "PyTorch Korea",
       "section": "💬 Community",
       "section_id": "community",
-      "published_at": "2027-01-01T09:30:16+09:00",
+      "published_at": "2027-01-02T10:00:30+09:00",
       "popularity": 100,
       "upvotes": 0,
-      "score": 22.38,
-      "importance_score": 18.76,
+      "score": 22.57,
+      "importance_score": 19.15,
       "matched_keywords": [
         "ai",
         "agent"
